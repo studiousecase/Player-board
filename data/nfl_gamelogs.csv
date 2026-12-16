@@ -1,0 +1,235 @@
+player,pos,date,week,opp,pass_cmp,pass_att,pass_yds,pass_td,pass_int,rush_att,rush_yds,rush_td,rec_tgt,rec,rec_yds,rec_td
+Joe Burrow,QB,2026-09-13,1,vs TB,25,35,254,1,1,5,20,0,,,,
+Joe Burrow,QB,2026-09-20,2,@ HOU,20,31,207,2,0,1,-1,0,,,,
+Joe Burrow,QB,2026-09-27,3,@ PIT,28,37,282,3,0,2,13,0,,,,
+Joe Burrow,QB,2026-10-04,4,vs JAX,39,54,428,1,2,3,6,1,,,,
+Joe Burrow,QB,2026-10-11,5,@ MIA,23,32,190,4,0,4,10,0,,,,
+Joe Burrow,QB,2026-10-25,7,@ BAL,22,30,292,4,0,2,12,0,,,,
+Jordan Love,QB,2026-09-13,1,@MIN,21,42,387,2,1,1,0,0,,,,
+Jordan Love,QB,2026-09-20,2,@NYJ,16,29,145,2,0,0,0,0,,,,
+Jordan Love,QB,2026-09-25,3,vs ATL,28,53,312,2,1,1,0,0,,,,
+Jordan Love,QB,2026-10-04,4,@TB,22,30,197,2,1,4,-8,0,,,,
+Jordan Love,QB,2026-10-11,5,vs CHI,25,31,367,2,0,1,6,0,,,,
+Jordan Love,QB,2026-10-19,6,vs DAL,23,41,276,1,1,4,12,1,,,,
+Jordan Love,QB,2026-10-25,7,@DET,27,45,274,2,1,0,0,0,,,,
+Jordan Love,QB,2026-10-30,8,vs CAR,30,41,288,3,1,0,0,0,,,,
+Jordan Love,QB,2026-11-08,9,@NE,23,29,372,3,0,1,13,1,,,,
+Jordan Love,QB,2026-11-15,10,vs MIN,17,27,220,1,1,1,0,0,,,,
+Jordan Love,QB,2026-11-26,12,@LAR,17,29,198,1,2,1,7,0,,,,
+Jordan Love,QB,2026-12-06,13,@NO,19,31,344,3,1,0,0,0,,,,
+Jordan Love,QB,2026-12-14,14,vs BUF,25,35,282,3,0,2,0,1,,,,
+Jared Goff,QB,2026-09-13,1,vs NO,26,39,206,2,0,2,2,0,,,,
+Jared Goff,QB,2026-09-18,2,@ BUF,26,38,327,4,0,3,7,0,,,,
+Jared Goff,QB,2026-09-27,3,vs NYJ,25,32,269,2,0,4,6,0,,,,
+Jared Goff,QB,2026-10-05,4,@ CAR,32,52,412,1,0,0,0,0,,,,
+Jared Goff,QB,2026-10-11,5,@ ARI,19,30,271,3,0,1,1,1,,,,
+Jared Goff,QB,2026-10-25,7,vs GB,22,32,303,2,0,2,-1,0,,,,
+Jared Goff,QB,2026-11-01,8,vs MIN,18,25,176,1,1,3,0,0,,,,
+Jared Goff,QB,2026-11-08,9,@ MIA,17,25,170,0,1,4,5,0,,,,
+Jared Goff,QB,2026-11-15,10,vs NE,20,31,303,3,2,1,3,0,,,,
+Jared Goff,QB,2026-11-22,11,vs TB,20,28,279,2,0,5,12,0,,,,
+Jared Goff,QB,2026-11-26,12,vs CHI,25,36,313,1,1,3,10,0,,,,
+Dak Prescott,QB,2026-09-14,1,@ NYG,22,34,175,2,1,2,14,0,,,,
+Dak Prescott,QB,2026-09-20,2,vs WSH,26,31,279,4,0,4,26,0,,,,
+Dak Prescott,QB,2026-09-27,3,vs BAL,25,40,276,1,0,4,19,0,,,,
+Dak Prescott,QB,2026-10-04,4,@ HOU,32,45,335,1,0,2,7,0,,,,
+Dak Prescott,QB,2026-10-09,5,vs TB,24,42,316,1,2,0,0,0,,,,
+Dak Prescott,QB,2026-10-19,6,@ GB,34,54,258,1,2,2,7,0,,,,
+Dak Prescott,QB,2026-10-27,7,@ PHI,15,27,212,3,0,2,8,0,,,,
+Dak Prescott,QB,2026-11-01,8,vs ARI,19,29,195,1,0,7,20,1,,,,
+Dak Prescott,QB,2026-11-08,9,@ IND,21,34,335,2,0,2,1,0,,,,
+Dak Prescott,QB,2026-11-15,10,vs SF,30,51,343,5,1,4,7,0,,,,
+Dak Prescott,QB,2026-11-22,11,vs TEN,28,33,325,4,0,4,9,1,,,,
+Dak Prescott,QB,2026-11-26,12,vs PHI,19,28,291,2,1,2,19,1,,,,
+Bryce Young,QB,2026-09-13,1,vs CHI,23,37,361,3,1,2,10,1,,,,
+Bryce Young,QB,2026-09-20,2,@ ATL,23,36,287,3,0,1,6,0,,,,
+Bryce Young,QB,2026-09-27,3,@ CLE,26,48,291,1,1,0,0,0,,,,
+Bryce Young,QB,2026-10-05,4,vs DET,29,41,329,2,0,3,3,0,,,,
+Bryce Young,QB,2026-10-18,6,@ PHI,20,39,281,2,0,3,6,0,,,,
+Bryce Young,QB,2026-10-25,7,vs TB,14,27,163,1,2,1,9,0,,,,
+CJ Stroud,QB,2026-09-13,1,vs BUF,26,38,274,2,0,2,15,0,,,,
+CJ Stroud,QB,2026-09-20,2,vs CIN,30,55,353,0,0,3,29,0,,,,
+CJ Stroud,QB,2026-09-27,3,@ IND,16,27,167,1,0,2,10,0,,,,
+CJ Stroud,QB,2026-10-04,4,vs DAL,21,31,347,2,0,2,12,0,,,,
+CJ Stroud,QB,2026-10-11,5,@ TEN,26,34,261,1,0,6,5,1,,,,
+CJ Stroud,QB,2026-10-18,6,vs JAX,24,34,312,3,1,1,5,0,,,,
+CJ Stroud,QB,2026-10-25,7,vs NYG,17,28,153,2,0,2,4,0,,,,
+CJ Stroud,QB,2026-11-08,9,@ LAC,21,35,384,5,1,2,20,0,,,,
+Patrick Mahomes,QB,2026-09-15,1,vs DEN,15,27,184,2,1,7,23,1,,,,
+Patrick Mahomes,QB,2026-09-21,2,vs IND,32,47,382,3,0,2,17,0,,,,
+Patrick Mahomes,QB,2026-09-27,3,@ MIA,20,24,246,2,1,1,1,0,,,,
+Patrick Mahomes,QB,2026-10-04,4,@ LV,15,30,225,2,0,2,0,0,,,,
+Patrick Mahomes,QB,2026-10-18,6,vs LAC,23,30,272,0,1,5,16,0,,,,
+Patrick Mahomes,QB,2026-10-26,7,@ SEA,19,33,165,0,1,2,14,0,,,,
+Patrick Mahomes,QB,2026-11-01,8,@ DEN,30,41,321,3,0,2,6,0,,,,
+Patrick Mahomes,QB,2026-11-08,9,vs NYJ,23,31,242,2,0,2,8,0,,,,
+Patrick Mahomes,QB,2026-11-15,10,@ ATL,22,35,348,5,0,2,15,0,,,,
+Patrick Mahomes,QB,2026-11-22,11,vs ARI,27,39,324,3,0,0,0,0,,,,
+Patrick Mahomes,QB,2026-11-27,12,@ BUF,16,29,174,0,0,3,2,0,,,,
+Jaxon Smith-Njigba,WR,2026-09-10,1,vs NE,,,,,,0,0,0,11,8,122,1
+Jaxon Smith-Njigba,WR,2026-09-20,2,@ ARI,,,,,,0,0,0,11,9,155,3
+Jaxon Smith-Njigba,WR,2026-09-27,3,@ WSH,,,,,,0,0,0,14,10,128,2
+Jaxon Smith-Njigba,WR,2026-10-04,4,vs LAC,,,,,,0,0,0,6,5,76,0
+Jaxon Smith-Njigba,WR,2026-10-11,5,vs SF,,,,,,1,16,0,8,5,102,1
+Jaxon Smith-Njigba,WR,2026-10-16,6,@ DEN,,,,,,0,0,0,16,12,134,0
+Jaxon Smith-Njigba,WR,2026-10-26,7,vs KC,,,,,,2,13,0,12,9,150,1
+Jaxon Smith-Njigba,WR,2026-11-03,8,vs CHI,,,,,,0,0,0,11,6,118,1
+Jaxon Smith-Njigba,WR,2026-11-08,9,vs ARI,,,,,,0,0,0,10,7,51,0
+Jaxon Smith-Njigba,WR,2026-11-15,10,@ LV,,,,,,0,0,0,10,8,171,1
+Jaxon Smith-Njigba,WR,2026-11-29,12,@ SF,,,,,,0,0,0,8,7,138,1
+Jaxon Smith-Njigba,WR,2026-12-08,13,vs DAL,,,,,,0,0,0,3,2,32,0
+CeeDee Lamb,WR,2026-09-14,1,@ NYG,,,,,,1,0,0,8,5,44,1
+CeeDee Lamb,WR,2026-09-20,2,vs WSH,,,,,,0,0,0,9,8,153,2
+CeeDee Lamb,WR,2026-09-27,3,vs BAL,,,,,,0,0,0,8,7,112,0
+CeeDee Lamb,WR,2026-10-04,4,@ HOU,,,,,,1,-6,0,21,17,189,1
+CeeDee Lamb,WR,2026-10-09,5,vs TB,,,,,,0,0,0,5,2,9,0
+CeeDee Lamb,WR,2026-10-19,6,@ GB,,,,,,0,0,0,18,9,70,0
+Ja'Marr Chase,WR,2026-09-13,1,vs TB,,,,,,0,0,0,4,2,12,0
+Ja'Marr Chase,WR,2026-09-20,2,@ HOU,,,,,,0,0,0,9,7,75,2
+Ja'Marr Chase,WR,2026-09-27,3,@ PIT,,,,,,0,0,0,12,9,98,1
+Ja'Marr Chase,WR,2026-10-04,4,vs JAX,,,,,,0,0,0,3,3,27,0
+Ja'Marr Chase,WR,2026-10-11,5,@ MIA,,,,,,0,0,0,10,6,77,1
+Ja'Marr Chase,WR,2026-10-25,7,@ BAL,,,,,,0,0,0,7,5,62,1
+Ja'Marr Chase,WR,2026-11-01,8,vs TEN,,,,,,0,0,0,16,11,141,1
+Ja'Marr Chase,WR,2026-11-08,9,vs ATL,,,,,,0,0,0,12,10,155,1
+Ja'Marr Chase,WR,2026-11-16,10,vs PIT,,,,,,0,0,0,14,11,231,0
+Ja'Marr Chase,WR,2026-11-24,11,@ WSH,,,,,,0,0,0,9,5,31,0
+Chris Olave,WR,2026-09-13,1,@ DET,,,,,,0,0,0,13,10,182,0
+Chris Olave,WR,2026-09-20,2,@ BAL,,,,,,0,0,0,10,8,86,1
+Chris Olave,WR,2026-09-27,3,vs LV,,,,,,0,0,0,13,9,107,0
+Chris Olave,WR,2026-10-06,4,vs ATL,,,,,,0,0,0,12,8,116,0
+Chris Olave,WR,2026-10-11,5,vs MIN,,,,,,0,0,0,6,4,46,0
+Chris Olave,WR,2026-10-18,6,@ NYG,,,,,,0,0,0,7,4,43,1
+Chris Olave,WR,2026-10-25,7,vs PIT,,,,,,0,0,0,10,6,56,0
+Chris Olave,WR,2026-11-08,9,vs CLE,,,,,,0,0,0,12,7,98,0
+Christian Watson,WR,2026-09-13,1,@MIN,,,,,,0,0,0,8,6,147,2
+Christian Watson,WR,2026-09-20,2,@NYJ,,,,,,0,0,0,11,4,41,1
+Christian Watson,WR,2026-09-25,3,vs ATL,,,,,,0,0,0,10,7,96,1
+Christian Watson,WR,2026-10-04,4,@TB,,,,,,0,0,0,3,3,47,0
+Christian Watson,WR,2026-10-11,5,vs CHI,,,,,,0,0,0,8,6,143,2
+Christian Watson,WR,2026-10-19,6,vs DAL,,,,,,0,0,0,8,3,64,0
+Christian Watson,WR,2026-10-25,7,@DET,,,,,,0,0,0,8,5,57,0
+Christian Watson,WR,2026-10-30,8,vs CAR,,,,,,0,0,0,10,8,113,0
+Christian Watson,WR,2026-11-08,9,@NE,,,,,,0,0,0,8,7,171,1
+Christian Watson,WR,2026-11-15,10,vs MIN,,,,,,0,0,0,5,3,37,0
+Christian Watson,WR,2026-11-26,12,@LAR,,,,,,0,0,0,4,4,65,1
+Christian Watson,WR,2026-12-06,13,@NO,,,,,,0,0,0,7,4,103,1
+Christian Watson,WR,2026-12-14,14,vs BUF,,,,,,0,0,0,11,6,48,1
+Matthew Golden,WR,2026-09-13,1,@ MIN,,,,,,0,0,0,12,6,95,0
+Matthew Golden,WR,2026-09-20,2,@ NYJ,,,,,,0,0,0,6,4,58,0
+Matthew Golden,WR,2026-09-25,3,vs ATL,,,,,,0,0,0,12,5,100,1
+Matthew Golden,WR,2026-10-04,4,@ TB,,,,,,1,6,0,7,3,21,1
+Matthew Golden,WR,2026-10-11,5,vs CHI,,,,,,0,0,0,7,6,123,0
+Matthew Golden,WR,2026-10-19,6,vs DAL,,,,,,0,0,0,13,6,104,1
+Matthew Golden,WR,2026-10-25,7,@ DET,,,,,,0,0,0,12,6,39,0
+Matthew Golden,WR,2026-10-30,8,vs CAR,,,,,,0,0,0,13,7,79,1
+Amon-Ra St. Brown,WR,2026-09-13,1,vs NO,,,,,,,,,14,10,67,2
+Amon-Ra St. Brown,WR,2026-09-18,2,@ BUF,,,,,,,,,13,9,142,2
+Amon-Ra St. Brown,WR,2026-09-27,3,vs NYJ,,,,,,,,,8,4,19,1
+Amon-Ra St. Brown,WR,2026-10-05,4,@ CAR,,,,,,,,,11,8,75,0
+Amon-Ra St. Brown,WR,2026-10-11,5,@ ARI,,,,,,,,,11,6,69,0
+Amon-Ra St. Brown,WR,2026-10-25,7,vs GB,,,,,,1,-1,0,11,9,153,0
+Zay Flowers,WR,2026-09-13,1,@ IND,,,,,,0,0,0,6,5,150,1
+Zay Flowers,WR,2026-09-27,3,vs DAL,,,,,,1,20,0,6,5,84,0
+Zay Flowers,WR,2026-10-04,4,vs TEN,,,,,,0,0,0,10,8,118,1
+Zay Flowers,WR,2026-10-12,5,@ ATL,,,,,,1,13,0,9,8,53,0
+Zay Flowers,WR,2026-10-18,6,@ CLE,,,,,,1,1,0,11,6,66,0
+Zay Flowers,WR,2026-10-25,7,vs CIN,,,,,,0,0,0,11,8,137,1
+James Cook,RB,2026-09-13,1,@ HOU,,,,,,13,57,0,4,3,12,0
+James Cook,RB,2026-09-18,2,vs DET,,,,,,21,135,1,3,1,4,0
+James Cook,RB,2026-09-27,3,vs LAC,,,,,,24,154,1,1,0,0,0
+James Cook,RB,2026-10-04,4,vs NE,,,,,,12,75,1,2,2,8,0
+James Cook,RB,2026-10-13,5,@ LAR,,,,,,25,111,2,1,1,7,0
+James Cook,RB,2026-10-18,6,@ LV,,,,,,22,95,1,3,3,58,0
+James Cook,RB,2026-11-01,8,vs BAL,,,,,,21,80,1,3,2,21,0
+James Cook,RB,2026-11-10,9,@ MIN,,,,,,31,107,1,1,0,0,0
+James Cook,RB,2026-11-15,10,@ NYJ,,,,,,18,157,1,1,0,0,0
+Chuba Hubbard,RB,2026-09-13,1,vs CHI,,,,,,10,49,1,3,3,38,1
+Chuba Hubbard,RB,2026-09-20,2,@ ATL,,,,,,12,53,0,2,2,11,1
+Chuba Hubbard,RB,2026-09-27,3,@ CLE,,,,,,19,82,0,4,4,28,0
+Chuba Hubbard,RB,2026-10-05,4,vs DET,,,,,,20,122,2,2,1,7,0
+Chuba Hubbard,RB,2026-10-18,6,@ PHI,,,,,,28,120,1,2,1,1,0
+Chuba Hubbard,RB,2026-10-25,7,vs TB,,,,,,7,33,0,5,4,27,0
+Chuba Hubbard,RB,2026-10-30,8,@ GB,,,,,,22,81,1,8,7,38,0
+Chuba Hubbard,RB,2026-11-08,9,vs DEN,,,,,,16,79,0,5,4,17,0
+Chuba Hubbard,RB,2026-11-15,10,@ NO,,,,,,27,92,2,5,5,80,0
+Chuba Hubbard,RB,2026-11-22,11,vs BAL,,,,,,27,120,2,0,0,0,0
+Chuba Hubbard,RB,2026-12-01,12,@ TB,,,,,,25,198,3,5,4,22,0
+Bucky Irving,RB,2026-09-13,1,@ CIN,,,,,,8,45,1,7,7,48,0
+Bucky Irving,RB,2026-09-20,2,vs CLE,,,,,,17,89,0,4,4,1,0
+Bucky Irving,RB,2026-09-27,3,vs MIN,,,,,,15,46,0,4,2,12,0
+Bucky Irving,RB,2026-10-04,4,vs GB,,,,,,16,61,0,0,0,0,0
+Bucky Irving,RB,2026-10-09,5,@ DAL,,,,,,21,165,1,3,2,10,1
+Bucky Irving,RB,2026-10-18,6,vs PIT,,,,,,19,46,0,3,2,3,0
+Bucky Irving,RB,2026-10-25,7,@ CAR,,,,,,24,106,2,2,1,4,0
+Bucky Irving,RB,2026-11-01,8,vs ATL,,,,,,27,170,1,0,0,0,0
+Bucky Irving,RB,2026-11-09,9,@ CHI,,,,,,20,97,2,5,4,28,0
+Bijan Robinson,RB,2026-09-13,1,@ PIT,,,,,,21,83,0,10,8,90,1
+Bijan Robinson,RB,2026-09-20,2,vs CAR,,,,,,16,72,0,4,3,9,0
+Bijan Robinson,RB,2026-09-25,3,@ GB,,,,,,29,194,2,2,2,19,0
+Bijan Robinson,RB,2026-10-06,4,@ NO,,,,,,19,145,2,2,1,2,0
+Bijan Robinson,RB,2026-10-12,5,vs BAL,,,,,,17,86,0,7,4,32,0
+Bijan Robinson,RB,2026-10-18,6,vs CHI,,,,,,9,61,0,2,2,-8,0
+Bijan Robinson,RB,2026-10-25,7,vs SF,,,,,,20,63,0,5,5,59,0
+Bijan Robinson,RB,2026-11-01,8,@ TB,,,,,,19,76,0,1,0,0,0
+Bijan Robinson,RB,2026-11-08,9,vs CIN,,,,,,19,100,1,7,6,47,0
+Bijan Robinson,RB,2026-11-15,10,vs KC,,,,,,16,71,1,5,4,6,0
+Bijan Robinson,RB,2026-11-29,12,@ MIN,,,,,,27,151,1,2,2,32,0
+Bijan Robinson,RB,2026-12-06,13,vs DET,,,,,,15,18,0,11,6,74,0
+Bijan Robinson,RB,2026-12-13,14,@ CLE,,,,,,8,31,0,4,3,23,1
+Jonathan Taylor,RB,2026-09-13,1,vs BAL,,,,,,19,98,2,4,3,23,0
+Jonathan Taylor,RB,2026-09-21,2,@ KC,,,,,,24,92,2,4,4,40,0
+Jonathan Taylor,RB,2026-09-27,3,vs HOU,,,,,,23,68,0,3,2,4,0
+Jonathan Taylor,RB,2026-10-04,4,vs WSH,,,,,,20,95,2,4,1,2,0
+Jonathan Taylor,RB,2026-10-11,5,@ PIT,,,,,,15,45,0,4,3,37,0
+Jonathan Taylor,RB,2026-10-18,6,vs TEN,,,,,,21,94,1,4,2,57,0
+Jonathan Taylor,RB,2026-10-25,7,@ MIN,,,,,,18,95,1,3,2,15,0
+Jonathan Taylor,RB,2026-11-01,8,@ JAX,,,,,,8,23,0,5,4,24,0
+Jonathan Taylor,RB,2026-11-08,9,vs DAL,,,,,,13,46,0,5,5,18,0
+Jonathan Taylor,RB,2026-11-15,10,vs MIA,,,,,,16,83,0,4,2,20,0
+Jonathan Taylor,RB,2026-11-20,11,@ HOU,,,,,,11,21,0,5,4,6,0
+Jonathan Taylor,RB,2026-11-29,12,vs NYG,,,,,,21,133,2,4,3,46,0
+Kenneth Walker,RB,2026-09-15,1,vs DEN,,,,,,23,173,1,6,3,18,1
+Kenneth Walker,RB,2026-09-21,2,vs IND,,,,,,24,117,0,10,6,61,0
+Kenneth Walker,RB,2026-09-27,3,@ MIA,,,,,,18,70,1,2,2,3,1
+Kenneth Walker,RB,2026-10-04,4,@ LV,,,,,,22,177,2,1,1,2,0
+Kenneth Walker,RB,2026-10-18,6,vs LAC,,,,,,19,128,2,3,2,11,0
+Kenneth Walker,RB,2026-10-26,7,@ SEA,,,,,,14,36,0,5,4,21,0
+Kenneth Walker,RB,2026-11-01,8,@ DEN,,,,,,21,69,0,5,4,15,0
+Kenneth Walker,RB,2026-11-08,9,vs NYJ,,,,,,18,102,1,4,4,41,2
+Kenneth Walker,RB,2026-12-04,13,@ LAR,,,,,,20,60,1,3,3,40,0
+Kenneth Walker,RB,2026-12-13,14,@ CIN,,,,,,19,59,0,4,3,16,0
+Tony Pollard,RB,2026-09-13,1,vs NYJ,,,,,,7,35,0,2,1,-1,0
+Tony Pollard,RB,2026-09-20,2,vs PHI,,,,,,14,64,0,1,1,1,0
+Tony Pollard,RB,2026-09-27,3,@ NYG,,,,,,17,74,0,4,4,22,0
+Tony Pollard,RB,2026-10-04,4,@ BAL,,,,,,16,48,1,4,2,2,0
+Tony Pollard,RB,2026-10-11,5,vs HOU,,,,,,14,52,0,1,0,0,0
+Tony Pollard,RB,2026-10-18,6,@ IND,,,,,,19,76,0,1,0,0,0
+Tony Pollard,RB,2026-10-25,7,vs CLE,,,,,,25,129,3,3,3,26,0
+Tony Pollard,RB,2026-11-01,8,@ CIN,,,,,,21,117,2,5,3,20,0
+Tony Pollard,RB,2026-11-15,10,vs JAX,,,,,,9,33,0,9,8,66,1
+Tony Pollard,RB,2026-11-22,11,@ DAL,,,,,,21,110,0,1,0,0,0
+Tony Pollard,RB,2026-11-29,12,@ JAX,,,,,,20,75,0,5,5,17,0
+Tony Pollard,RB,2026-12-06,13,vs WSH,,,,,,37,105,0,2,1,2,0
+Brock Purdy,QB,2026-09-11,1,vs LAR,25,34,205,3,1,5,29,0,,,,
+Brock Purdy,QB,2026-09-20,2,vs MIA,20,22,287,2,0,3,30,1,,,,
+Brock Purdy,QB,2026-09-27,3,vs ARI,15,27,297,4,0,2,34,0,,,,
+Brock Purdy,QB,2026-10-04,4,vs DEN,19,30,218,2,0,10,29,0,,,,
+Brock Purdy,QB,2026-10-11,5,@ SEA,19,29,189,2,1,5,6,0,,,,
+Brock Purdy,QB,2026-10-20,6,vs WSH,21,29,264,1,0,5,28,0,,,,
+Brock Purdy,QB,2026-10-25,7,@ ATL,27,40,288,1,2,2,5,0,,,,
+Brock Purdy,QB,2026-11-08,9,vs LV,17,25,232,2,1,7,40,1,,,,
+Brock Purdy,QB,2026-11-15,10,@ DAL,22,28,389,3,0,2,21,0,,,,
+Brock Purdy,QB,2026-11-23,11,vs MIN,21,26,255,3,0,0,0,0,,,,
+Jahmyr Gibbs,RB,2026-09-13,1,,,,,,,29,156,2,,5,30,0
+Jahmyr Gibbs,RB,2026-09-20,2,,,,,,,16,52,0,,6,61,1
+Jahmyr Gibbs,RB,2026-09-27,3,,,,,,,20,99,2,,7,65,1
+Jahmyr Gibbs,RB,2026-10-04,4,,,,,,,15,46,1,,4,31,0
+Jahmyr Gibbs,RB,2026-10-11,5,,,,,,,25,151,2,,5,56,0
+Jahmyr Gibbs,RB,2026-10-25,7,,,,,,,29,116,0,,5,27,0
+Jahmyr Gibbs,RB,2026-11-01,8,,,,,,,23,153,1,,2,15,0
+Jahmyr Gibbs,RB,2026-11-08,9,,,,,,,20,74,1,,0,0,0
+Jahmyr Gibbs,RB,2026-11-15,10,,,,,,,22,153,2,,7,99,0
+Jahmyr Gibbs,RB,2026-11-22,11,,,,,,,23,98,2,,4,20,0
+Jahmyr Gibbs,RB,2026-11-29,12,,,,,,,21,205,3,,5,47,0
+Jahmyr Gibbs,RB,2026-12-06,13,,,,,,,17,34,1,,5,91,0

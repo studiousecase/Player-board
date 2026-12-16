@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NBA &amp; NFL Player Probability Board</title>
+<style>
+:root{color-scheme:light dark;--color-bg:#fff;--color-fg:#1c1b19;--color-fg-muted:#6b6862;--color-panel:#f7f6f3;--color-border-line:#dcd9d2;--color-ok:#2e7d4f;--color-warn:#b26a00;--color-bad:#c0392b;--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;--cds-radius:8px;--cds-pad-lg:1.1em;--cds-font-weight-medium:500}
+@media(prefers-color-scheme:dark){:root{--color-bg:#171716;--color-fg:#eceae4;--color-fg-muted:#a09d95;--color-panel:#222220;--color-border-line:#3a3936;--color-ok:#5cb985;--color-warn:#e0a040;--color-bad:#ef7b6e}}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+select,input{font:inherit;color:inherit;background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:.3em .6em}
+button{font:inherit;color:inherit;cursor:pointer}
+#stamp{max-width:1200px;margin:0 auto;padding:.4em .6em 0;font-size:.8em;color:var(--color-fg-muted)}
+</style></head><body>
+<div id="stamp"></div>
+<script src="dash-shim.js"></script>
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.pb{--fs:clamp(15px,.9vw + 9px,21px);font-size:var(--fs);color:var(--color-fg);font-family:var(--font-anthropic-sans);line-height:1.4}
+.pb.studio{--fs:clamp(20px,1.7vw + 10px,36px)}
+.pb h1{font:400 calc(var(--fs)*1.9)/1.1 var(--font-anthropic-serif);margin:0 0 .2em}
+.pb h2{font-size:calc(var(--fs)*1.15);font-weight:var(--cds-font-weight-medium);margin:0 0 .5em}
+.pb .lede{color:var(--color-fg-muted);margin:.2em 0 1em}
+.pb .controls{display:flex;flex-wrap:wrap;gap:.6em 1.2em;align-items:center;margin:0 0 1em}
+.pb .grp{display:inline-flex;align-items:center;gap:.4em}
+.pb .seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.pb button{font:inherit;padding:.3em .9em;background:transparent;color:inherit;border:0;cursor:pointer}
+.pb .seg button[aria-pressed=true],.pb .btn[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg)}
+.pb .btn{border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.pb input[type=number],.pb select{font:inherit;padding:.3em .4em;background-color:var(--color-bg);color:inherit;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.pb input[type=number]{width:4.4em;text-align:center}
+.pb .grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:1.2em;align-items:start}
+@media(max-width:860px){.pb .grid{grid-template-columns:minmax(0,1fr)}}
+.pb .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0;margin-bottom:1.2em}
+.pb .scroll{max-height:70vh;overflow:auto}
+.pb table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.pb th{position:sticky;top:0;background:var(--color-panel);text-align:left;font-weight:500;color:var(--color-fg-muted);font-size:.8em;padding:.4em .6em;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.pb td{padding:.4em .6em;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.pb .num{text-align:right}
+.pb th.num{text-align:right}
+.pb #board tbody{counter-reset:r}
+.pb #board td.name::before{counter-increment:r;content:counter(r);display:inline-block;min-width:1.8em;color:var(--color-fg-muted);font-size:.8em}
+.pb tbody tr.pick{cursor:pointer}
+.pb tbody tr.sel{outline:2px solid var(--color-fg);outline-offset:-2px}
+.pb td.p{font-weight:600;background:linear-gradient(90deg,color-mix(in srgb,var(--color-ok) 38%,transparent) var(--p),transparent var(--p))}
+.pb td.low{color:var(--color-warn)}
+.pb .st-Out{color:var(--color-bad);font-weight:600}
+.pb .st-Doubtful,.pb .st-Questionable{color:var(--color-warn);font-weight:600}
+.pb .st-Probable,.pb .st-Available{color:var(--color-ok)}
+.pb .st-none{color:var(--color-fg-muted)}
+.pb .muted{color:var(--color-fg-muted);font-size:.85em;margin:.4em 0 0}
+.pb td.note{white-space:normal;min-width:9em;color:var(--color-fg-muted);font-size:.85em}
+.pb details p,.pb details li{color:var(--color-fg-muted);font-size:.9em}
+.pb{max-width:1200px;margin:0 auto;padding:0 .6em 2em}
+.pb .tabs{display:flex;gap:.4em;overflow-x:auto;position:sticky;top:0;z-index:5;background:var(--color-bg);padding:.5em 0;margin:0 0 .8em;border-bottom:1px solid var(--color-border-line);-webkit-overflow-scrolling:touch}
+.pb .tabs button{flex:0 0 auto;min-height:44px;padding:.4em 1.1em;border:1px solid var(--color-border-line);border-radius:999px;white-space:nowrap}
+.pb .tabs button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg)}
+.pb .controls{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:.7em .9em;gap:.7em 1.2em}
+.pb .seg button,.pb .btn,.pb input[type=number],.pb select,.pb input[type=search]{min-height:44px}
+.pb .btn{min-width:44px}
+.pb input[type=search]{font:inherit;padding:.3em .7em;background-color:var(--color-bg);color:inherit;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-width:12em;flex:1 1 12em}
+.pb input[type=checkbox]{width:1.3em;height:1.3em}
+.pb:not(.tab-board) #boardCard,.pb:not(.tab-board) .controls.bd{display:none}
+.pb:not(.tab-board):not(.tab-player) #ladderCard{display:none}
+.pb:not(.tab-injuries) #injCard{display:none}
+.pb:not(.tab-board):not(.tab-player) #logCard{display:none}
+.pb.tab-board #logCard{display:block}
+.pb td.hit{font-weight:700;background:color-mix(in srgb,var(--color-ok) 35%,transparent)}
+@media(max-width:860px){.pb.tab-board #logCard{display:none}.pb #gamelog th,.pb #gamelog td{padding:.5em .25em;font-size:.82em}.pb #gamelog thead{display:table-header-group}}
+.pb:not(.tab-auto) #autoCard{display:none}
+.pb:not(.tab-hitrate) #hrCard{display:none}
+.pb #hrtable td.name{white-space:normal;font-weight:600}
+@media(max-width:860px){.pb #hrtable th,.pb #hrtable td{padding:.55em .25em;font-size:.85em}}
+.pb #autogrp td.name{white-space:normal;font-weight:600}
+@media(max-width:860px){.pb #autogrp th,.pb #autogrp td{padding:.55em .25em;font-size:.85em}}
+.pb:not(.tab-groups) #groupCard,.pb:not(.tab-groups) #gpickCard{display:none}
+.pb #group td.name,.pb #gpick td.name{white-space:normal;font-weight:600}
+.pb #group tbody tr,.pb #gpick tbody tr{cursor:pointer}
+.pb .row-actions{display:flex;flex-wrap:wrap;gap:.6em;margin:.5em 0}
+.pb .row-actions .btn{padding:.3em 1em}
+@media(max-width:860px){.pb #group th,.pb #group td,.pb #gpick th,.pb #gpick td{padding:.55em .25em;font-size:.85em}}
+.pb:not(.tab-consistency) #consCard,.pb:not(.tab-consistency) #picksCard{display:none}
+.pb #cons td.name,.pb #picks td.name{white-space:normal;font-weight:600}
+.pb #cons tbody tr,.pb #picks tbody tr{cursor:pointer}
+@media(max-width:860px){.pb #cons th,.pb #cons td,.pb #picks th,.pb #picks td{padding:.55em .25em;font-size:.85em}.pb #cons td.name,.pb #picks td.name{white-space:normal}}
+.pb:not(.tab-history) #histCard{display:none}
+.pb:not(.tab-about) #method{display:none}
+.pb.tab-player #boardCard,.pb.tab-injuries #boardCard,.pb.tab-history #boardCard,.pb.tab-about #boardCard{display:none}
+.pb.tab-injuries .grid,.pb.tab-history .grid,.pb.tab-about .grid,.pb.tab-player .grid{grid-template-columns:minmax(0,1fr)}
+.pb #histCard{display:none}.pb.tab-history #histCard{display:block}
+.pb .lede{font-size:.95em}
+@media(max-width:860px){
+.pb{padding:0 .4em 2em}
+.pb h1{font-size:calc(var(--fs)*1.5)}
+.pb .controls{position:static}
+.pb .grp{flex:1 1 100%;justify-content:space-between}
+.pb .seg{width:100%}.pb .seg button{flex:1}
+.pb .scroll{max-height:none;overflow:visible}
+.pb #board thead{display:none}
+.pb #board,.pb #board tbody{display:block}
+.pb #board tbody tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 4.6em;column-gap:.5em;row-gap:.1em;padding:.7em .3em;border-bottom:1px solid var(--color-border-line);align-items:center}
+.pb #board tbody tr.sel{outline-offset:-1px;border-radius:8px}
+.pb #board td{display:block;border:0;padding:0;white-space:normal;text-align:left;font-size:.9em}
+.pb #board td:nth-child(1){grid-column:1/5;grid-row:1;font-size:1.05em;font-weight:600}
+.pb #board td:nth-child(6){grid-column:5;grid-row:1/4;text-align:center;font-size:1.35em;font-weight:700;background:none;border-radius:8px;padding:.25em 0;align-self:stretch;display:flex;align-items:center;justify-content:center;background:linear-gradient(0deg,color-mix(in srgb,var(--color-ok) 40%,transparent) var(--p),transparent var(--p))}
+.pb #board td:nth-child(6)::after{content:'%';font-size:.6em;margin-left:.1em}
+.pb #board td:nth-child(2){grid-column:1;grid-row:2;color:var(--color-fg-muted)}
+.pb #board td:nth-child(3){grid-column:2/5;grid-row:2}
+.pb #board td:nth-child(5){grid-column:1;grid-row:3}
+.pb #board td:nth-child(7){grid-column:2;grid-row:3}
+.pb #board td:nth-child(8){grid-column:3;grid-row:3}
+.pb #board td:nth-child(4){grid-column:4;grid-row:3}
+.pb #board td:nth-child(5)::before{content:'Avg ';color:var(--color-fg-muted)}
+.pb #board td:nth-child(7)::before{content:'Hit ';color:var(--color-fg-muted)}
+.pb #board td:nth-child(8)::before{content:'L5 ';color:var(--color-fg-muted)}
+.pb #board td:nth-child(4)::before{content:'GP ';color:var(--color-fg-muted)}
+.pb #board td:nth-child(10){grid-column:1/6;grid-row:4;color:var(--color-fg-muted)}
+.pb #board td:nth-child(10):empty{display:none}
+.pb #board td:nth-child(9){grid-column:4;grid-row:2;color:var(--color-fg-muted);text-align:right}
+.pb #board td:nth-child(9):empty{display:none}
+.pb #board td:nth-child(9)::before{content:'Min ';color:var(--color-fg-muted)}
+.pb #board td:nth-child(3){grid-column:2/4}
+.pb #board td.name::before{content:none}
+.pb.tab-board #ladderCard{display:none}
+.pb #hist thead,.pb #inj thead{display:none}
+.pb #hist td,.pb #inj td{padding:.5em .3em}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<div class="pb" id="pb">
+<h1 id="title">NBA &amp; NFL player probability board</h1>
+<p class="lede" id="headline"><span data-draw="sportWord">—</span>: <b data-draw="sum_out" data-source="summary" data-field="out" data-row="0">—</b> of <b data-draw="sum_tracked" data-source="summary" data-field="tracked" data-row="0">—</b> tracked players are listed Out and <b data-draw="sum_q" data-source="summary" data-field="quest" data-row="0">—</b> more are Questionable or Doubtful. Injury data: <span data-draw="sum_asof" data-source="summary" data-field="asof" data-row="0">—</span>.</p>
+<nav class="tabs" aria-label="Sections"><button type="button" data-tab="board" aria-pressed="true">Board</button><button type="button" data-tab="player" aria-pressed="false">Player</button><button type="button" data-tab="consistency" aria-pressed="false">Consistency</button><button type="button" data-tab="hitrate" aria-pressed="false">Hit rate</button><button type="button" data-tab="auto" aria-pressed="false">Auto group</button><button type="button" data-tab="groups" aria-pressed="false">Groups</button><button type="button" data-tab="injuries" aria-pressed="false">Injuries</button><button type="button" data-tab="history" aria-pressed="false">History</button><button type="button" data-tab="about" aria-pressed="false">About</button></nav>
+<div class="controls" id="controls">
+<div class="seg" role="group" aria-label="League"><button type="button" data-sport="nba" aria-pressed="true">NBA</button><button type="button" data-sport="nfl" aria-pressed="false">NFL</button></div>
+<label class="grp">Stat <select class="dash-select" data-draw="statSel" aria-label="Stat"></select></label>
+<div class="grp">At least <button type="button" class="btn" data-step="-1" aria-label="Lower the line">−</button><input type="number" class="pb-line" min="1" value="25" aria-label="Line"><button type="button" class="btn" data-step="1" aria-label="Raise the line">+</button></div>
+<label class="grp"><input type="search" class="pb-q" placeholder="Find a player or team" aria-label="Find a player or team"></label>
+<label class="grp"><input type="checkbox" class="pb-hide" checked> Hide players listed Out</label>
+<button type="button" class="btn" id="studioBtn" aria-pressed="false">Studio screen</button>
+</div>
+<div class="grid">
+<section class="card" id="boardCard">
+<h2 data-draw="boardTitle">—</h2>
+<div class="scroll"><table id="board" data-source="board" data-row-key="player"><thead><tr><th data-field="player">Player</th><th data-field="team">Team</th><th data-field="status">Status</th><th class="num" data-field="gp">GP</th><th class="num" data-field="avg">Avg / game</th><th class="num" data-field="prob">Chance %</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="l5">Last 5</th><th class="num" data-field="mpg">Min / game</th><th data-field="note">Injury note</th></tr></thead><tbody data-draw="boardBody"></tbody></table></div>
+<p class="muted">Chance is the probability of reaching the line in one game, if the player is active. GP in amber is a small sample (under 10 NBA games, under 6 NFL games). Click a row for that player's ladder.</p>
+</section>
+<div>
+<section class="card" id="ladderCard">
+<h2 data-draw="ladderTitle">—</h2>
+<p class="muted" data-draw="ladderStatus"></p>
+<table id="ladder" data-source="ladder" data-row-key="line"><thead><tr><th class="num" data-field="line">At least</th><th class="num" data-field="prob">Chance %</th></tr></thead><tbody data-draw="ladderBody"></tbody></table>
+</section>
+<section class="card" id="logCard">
+<h2 data-draw="logTitle">—</h2>
+<p class="muted" data-draw="logNote"></p>
+<div class="scroll"><table id="gamelog" data-source="plog" data-row-key="gid"><thead><tr><th data-field="date">Date</th><th data-field="opp">Opp</th><th class="num" data-field="c1" data-draw="glh1">—</th><th class="num" data-field="c2" data-draw="glh2">—</th><th class="num" data-field="c3" data-draw="glh3">—</th><th class="num" data-field="c4" data-draw="glh4">—</th><th class="num" data-field="c5" data-draw="glh5">—</th><th class="num" data-field="c6" data-draw="glh6">—</th><th class="num" data-field="c7" data-draw="glh7">—</th></tr></thead><tbody data-draw="logBody"></tbody></table></div>
+</section>
+<section class="card" id="injCard">
+<h2>Injury report</h2>
+<label class="grp"><input type="checkbox" class="pb-injall"> Show every report entry, not only tracked players</label>
+<div class="scroll"><table id="inj" data-source="injured" data-row-key="id"><thead><tr><th data-field="team">Team</th><th data-field="player">Player</th><th data-field="status">Status</th><th data-field="detail">Detail</th></tr></thead><tbody data-draw="injBody"></tbody></table></div>
+</section>
+</div>
+</div>
+<section class="card" id="histCard">
+<h2 data-draw="histTitle">—</h2>
+<p class="muted">Saved each week. Pick a week to see what the model said and, once games are played, who reached the line.</p>
+<p><label>Week <select data-draw="snapSel" aria-label="Week"></select></label></p>
+<p class="muted" data-draw="histSummary"></p>
+<div class="scroll"><table id="hist" data-source="histRows" data-row-key="rank"><thead><tr><th class="num" data-field="rank">#</th><th data-field="player">Player</th><th data-field="team">Team</th><th class="num" data-field="chance">Chance %</th><th data-field="result">Result</th></tr></thead><tbody data-draw="histBody"></tbody></table></div>
+</section>
+<script>
+dash.calc('snaps',{title:'Saved weeks',description:'Weeks with a saved snapshot for the chosen league.',inputs:['history'],fn:(h)=>{const P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',seen=new Map();for(const r of h){if(r.sport!==sp)continue;seen.set(r.snapshot,{snapshot:r.snapshot,week:r.week,date:r.snap_date})}return Array.from(seen.values())}});
+dash.calc('histRows',{title:'Snapshot rows',description:'Saved top chances for the chosen week and stat, with the actual result when known.',inputs:['history'],fn:(h)=>{const P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',all=h.filter(r=>r.sport===sp);if(!all.length)return [];const ids=Array.from(new Set(all.map(r=>r.snapshot))),id=ids.indexOf(P.snap)>=0?P.snap:ids[ids.length-1];return all.filter(r=>r.snapshot===id&&r.stat===P.stat).map(r=>{const line=Number(r.line),a=r.actual===''||r.actual==null?null:Number(r.actual);return {rank:Number(r.rank),player:r.player,team:r.team,chance:Number(r.chance),line:line,status:r.status,actual:a,hit:a==null?-1:(a>=line?1:0),result:a==null?'Not played yet':(a+(a>=line?' - reached':' - fell short'))}}).sort((x,y)=>x.rank-y.rank)}});
+</script>
+<script>
+(function(){
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+dash.draw('snapSel',function(sel){var d=dash.data('snaps'),P=dash.params();if(d.status!=='ok'){sel.replaceChildren();return}sel.replaceChildren.apply(sel,d.data.map(function(r){return new Option(r.week+' (saved '+r.date+')',r.snapshot)}));var ok=d.data.some(function(r){return r.snapshot===P.snap});sel.value=ok?P.snap:(d.data.length?d.data[d.data.length-1].snapshot:'');sel.onchange=function(){dash.setParams({snap:sel.value})}});
+dash.draw('histTitle',function(el){var P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',c=window.PBM&&window.PBM.cfg[sp][P.stat];el.textContent='History: top chances'+(c?' for '+c.label.toLowerCase():'')});
+dash.draw('histSummary',function(el){var d=dash.data('histRows');if(d.status!=='ok'||!d.data.length){el.textContent='';return}var done=d.data.filter(function(r){return r.hit>=0}),n=done.length;el.textContent=n?(done.filter(function(r){return r.hit===1}).length+' of '+n+' reached the line '+d.data[0].line+'+. Average chance given: '+(done.reduce(function(s,r){return s+r.chance},0)/n).toFixed(1)+'%.'):'Line '+d.data[0].line+'+. No results yet for this week.'});
+dash.draw('histBody',function(tb){var d=dash.data('histRows');if(d.status==='error'){tb.replaceChildren();return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.textContent='No saved snapshot for this stat yet.';tr.append(td);tb.replaceChildren(tr);return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr');tr.append(mk(String(r.rank),'num'),mk(r.player,'name'),mk(r.team),mk(String(r.chance),'num'),mk(r.result));return tr}))});
+})();
+</script>
+<script>
+(function(){
+var TABS=['board','player','consistency','hitrate','auto','groups','injuries','history','about'];
+function apply(){var P=dash.params(),t=TABS.indexOf(P.tab)>=0?P.tab:'board',root=document.getElementById('pb');if(!root)return;TABS.forEach(function(k){root.classList.toggle('tab-'+k,k===t)});document.querySelectorAll('[data-tab]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.tab===t))});document.querySelectorAll('.pb-q').forEach(function(i){if(document.activeElement!==i)i.value=P.q||''});document.querySelectorAll('.pb-cq').forEach(function(i){if(document.activeElement!==i)i.value=P.cq||''})}
+dash.onData(apply);
+document.querySelectorAll('[data-tab]').forEach(function(b){b.addEventListener('click',function(){dash.setParams({tab:b.dataset.tab});window.scrollTo(0,0)})});
+document.querySelectorAll('.pb-cq').forEach(function(i){var t;i.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){dash.setParams({cq:i.value})},250)})});
+document.querySelectorAll('.pb-q').forEach(function(i){var t;i.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){dash.setParams({q:i.value})},250)})});
+apply();
+})();
+</script>
+<section class="card" id="picksCard">
+<h2>My picks (up to 8)</h2>
+<p class="muted">Tap a player in the list below to add or remove them, using the league, stat and line chosen above. Each pick keeps its own stat and line.</p>
+<p class="lede" data-draw="picksSummary"></p>
+<div class="scroll"><table id="picks" data-source="picks" data-row-key="id"><thead><tr><th data-field="player">Player</th><th data-field="label">Pick</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="l5">Last 5</th><th data-field="status">Status</th></tr></thead><tbody data-draw="picksBody"></tbody></table></div>
+</section>
+<section class="card" id="consCard">
+<h2 data-draw="consTitle">—</h2>
+<label class="grp"><input type="search" class="pb-cq" placeholder="Find a player or team" aria-label="Find a player or team"></label>
+<p class="muted">Ranked by how often each player actually reached the line in his logged games, with a small adjustment so a short log can't beat a long one. Low and Median are his worst and typical game for this stat. Needs at least 8 NBA or 5 NFL logged games.</p>
+<div class="scroll"><table id="cons" data-source="consist" data-row-key="player"><thead><tr><th data-field="player">Player</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="pct">%</th><th class="num" data-field="l5">Last 5</th><th class="num" data-field="low">Low</th><th class="num" data-field="med">Median</th><th class="num" data-field="mpg">Min / game</th></tr></thead><tbody data-draw="consBody"></tbody></table></div>
+</section>
+<script>
+dash.calc('consist',{title:'Most consistent players',description:'Hit rate at the chosen line over logged games, adjusted for log length.',inputs:['nba_gamelogs','nfl_gamelogs','nba_players','nfl_players'],fn:(nbaL,nflL,nbaP,nflP)=>{const tmap=new Map(),mmap=new Map();nbaP.concat(nflP).forEach(r=>{tmap.set(window.PBM.key(r.player),r.team);if(isFinite(parseFloat(r.mpg)))mmap.set(window.PBM.key(r.player),Math.round(parseFloat(r.mpg)*10)/10)});const P=dash.params(),M=window.PBM,sp=P.sport==='nfl'?'nfl':'nba',cfg=M.cfg[sp][P.stat];if(!cfg)return [];const line=Number(P.line),minN=sp==='nba'?8:5,g=new Map();for(const r of (sp==='nba'?nbaL:nflL)){const v=parseFloat(r[cfg.col]);if(!isFinite(v))continue;const k=M.key(r.player);if(!g.has(k))g.set(k,{name:r.player,v:[]});g.get(k).v.push({d:r.date,x:v})}const picks=String(P.picks||'').split(';'),out=[];g.forEach((o)=>{if(o.v.length<minN)return;o.v.sort((a,b)=>a.d<b.d?-1:1);const xs=o.v.map(a=>a.x),n=xs.length,k=xs.filter(x=>x>=line).length,last=xs.slice(-5),k5=last.filter(x=>x>=line).length,s=xs.slice().sort((a,b)=>a-b),med=n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2;out.push({player:o.name,team:tmap.get(M.key(o.name))||'',hit:k+'/'+n,pct:Math.round(k/n*100),l5:k5+'/'+last.length,low:s[0],med:med,mpg:sp==='nba'&&mmap.has(M.key(o.name))?mmap.get(M.key(o.name)):'',score:(k+1)/(n+2),n:n,picked:picks.indexOf(sp+'|'+o.name+'|'+P.stat+'|'+line)>=0?1:0})});out.sort((a,b)=>b.score-a.score||b.n-a.n||b.low-a.low);return out}});
+dash.calc('picks',{title:'My picks',description:'The saved selection with each pick actual hit rate and injury status.',inputs:['nba_gamelogs','nfl_gamelogs','nba_injuries','nfl_injuries','nba_players','nfl_players'],fn:(nbaL,nflL,nbaI,nflI,nbaP,nflP)=>{const P=dash.params(),M=window.PBM,tmap=new Map();nbaP.concat(nflP).forEach(r=>tmap.set(M.key(r.player),r.team));const inj={nba:M.byName(nbaI),nfl:M.byName(nflI)},out=[];String(P.picks||'').split(';').filter(Boolean).slice(0,8).forEach(s=>{const f=s.split('|'),sp=f[0],name=f[1],st=f[2],line=Number(f[3]),cfg=M.cfg[sp]&&M.cfg[sp][st];if(!cfg)return;const xs=(sp==='nba'?nbaL:nflL).filter(r=>M.key(r.player)===M.key(name)&&isFinite(parseFloat(r[cfg.col]))).sort((a,b)=>a.date<b.date?-1:1).map(r=>parseFloat(r[cfg.col])),n=xs.length,k=xs.filter(x=>x>=line).length,last=xs.slice(-5),i=inj[sp].get(M.key(name));out.push({id:s,player:name,team:tmap.get(M.key(name))||'',label:cfg.label+' '+line+'+',hit:n?k+'/'+n:'no log',l5:n?last.filter(x=>x>=line).length+'/'+last.length:'—',status:i?i.status:'Not listed',score:n?(k+1)/(n+2):null})});return out}});
+</script>
+<script>
+(function(){
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function msg(tb,cols,t){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols;td.textContent=t;tr.append(td);tb.replaceChildren(tr)}
+function toggle(id){var P=dash.params(),a=String(P.picks||'').split(';').filter(Boolean),i=a.indexOf(id);if(i>=0)a.splice(i,1);else if(a.length<8)a.push(id);dash.setParams({picks:a.join(';')})}
+dash.draw('consTitle',function(el){var P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',c=window.PBM&&window.PBM.cfg[sp][P.stat];el.textContent='Most consistent at '+P.line+'+'+(c?' '+c.label.toLowerCase():'')});
+dash.draw('consBody',function(tb){var d0=dash.data('consist'),P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',cqs=String(P.cq||'').trim().toLowerCase(),d=d0.status==='ok'?{status:'ok',data:d0.data.filter(function(r){return !cqs||(r.player+' '+(r.team||'')).toLowerCase().indexOf(cqs)>=0})}:d0;if(d.status==='error'){msg(tb,6,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){msg(tb,6,'No player has enough logged games for this stat.');return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr');tr.className=r.picked?'sel':'';var p=mk(String(r.pct),'num p');p.style.setProperty('--p',Math.min(100,r.pct)+'%');tr.append(mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.hit,'num'),p,mk(r.l5,'num'),mk(String(r.low),'num'),mk(String(r.med),'num'),mk(String(r.mpg),'num'));tr.onclick=function(){toggle(sp+'|'+r.player+'|'+P.stat+'|'+Number(P.line))};return tr}))});
+dash.draw('picksBody',function(tb){var d=dash.data('picks');if(d.status==='error'){msg(tb,5,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){msg(tb,5,'Nothing picked yet.');return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr');tr.append(mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.label),mk(r.hit,'num'),mk(r.l5,'num'),mk(r.status,'st-'+(r.status==='Not listed'?'none':r.status)));tr.onclick=function(){toggle(r.id)};return tr}))});
+dash.draw('picksSummary',function(el){var d=dash.data('picks');if(d.status!=='ok'||!d.data.length){el.textContent='';return}var ok=d.data.filter(function(r){return r.score!=null}),prod=ok.reduce(function(a,r){return a*r.score},1),out=d.data.filter(function(r){return r.status==='Out'}).length;el.textContent=d.data.length+' picks. If every pick keeps to its own history and they are independent, all '+ok.length+' with a log would land together about '+(prod*100).toFixed(1)+'% of the time.'+(out?' '+out+' listed Out.':'')});
+})();
+</script>
+<section class="card" id="groupCard">
+<h2>My group (5 to 8 players per league)</h2>
+<p class="muted">Each player is shown with the stat he is most consistent in. Tap players below to add or remove them, or let the board build a group.</p>
+<div class="row-actions"><button type="button" class="btn pb-auto">Build best group of 8</button><button type="button" class="btn pb-clear">Clear</button></div>
+<p class="lede" data-draw="groupSummary"></p>
+<div class="scroll"><table id="group" data-source="group" data-row-key="id"><thead><tr><th data-field="player">Player</th><th data-field="stat">Most consistent</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="l5">Last 5</th><th class="num" data-field="low">Low</th><th data-field="status">Status</th></tr></thead><tbody data-draw="groupBody"></tbody></table></div>
+</section>
+<section class="card" id="gpickCard">
+<h2>Choose players</h2>
+<p class="muted">Shows the league selected at the top (NBA or NFL); each league keeps its own group. Most consistent stat = the stat with the steadiest game-to-game output (lowest spread relative to his average) among the main stats. The mark is the highest line he reached in at least 80% of his logged games.</p>
+<label class="grp"><input type="search" class="pb-gq" placeholder="Find a player or team" aria-label="Find a player or team"></label>
+<div class="scroll"><table id="gpick" data-source="gplayers" data-row-key="id"><thead><tr><th data-field="player">Player</th><th data-field="league">League</th><th data-field="stat">Most consistent</th><th class="num" data-field="hit">Hit rate</th><th data-field="status">Status</th></tr></thead><tbody data-draw="gpickBody"></tbody></table></div>
+</section>
+<script>
+(function(){
+var MINM={nba:{pts:10,reb:4,ast:3,tpm:1.5},nfl:{rec_yds:30,rec:3,rec_tgt:4,rush_yds:40,rush_att:10,pass_yds:150}};
+function build(nbaL,nflL,nbaI,nflI,nbaP,nflP){var M=window.PBM,inj={nba:M.byName(nbaI),nfl:M.byName(nflI)},tm=new Map(),out=[];nbaP.concat(nflP).forEach(function(r){tm.set(M.key(r.player),r.team)});['nba','nfl'].forEach(function(sp){var by=new Map(),minN=sp==='nba'?8:5;(sp==='nba'?nbaL:nflL).forEach(function(r){var k=M.key(r.player);if(!by.has(k))by.set(k,{name:r.player,rows:[]});by.get(k).rows.push(r)});by.forEach(function(o){o.rows.sort(function(a,b){return a.date<b.date?-1:1});var best=null;Object.keys(MINM[sp]).forEach(function(st){var c=M.cfg[sp][st],xs=[];o.rows.forEach(function(r){var v=parseFloat(r[c.col]);if(isFinite(v))xs.push(v)});var n=xs.length;if(n<minN)return;var mean=xs.reduce(function(a,b){return a+b},0)/n;if(mean<MINM[sp][st])return;var sd=Math.sqrt(xs.reduce(function(a,b){return a+(b-mean)*(b-mean)},0)/n),cv=sd/mean,step=(sp==='nba'&&(st==='pts'||st==='reb'||st==='ast'))?2:c.st,mx=Math.max.apply(null,xs),safe=0;for(var L=step;L<=mx;L+=step){if(xs.filter(function(x){return x>=L}).length/n>=0.8)safe=L;else break}if(!safe)return;var k=xs.filter(function(x){return x>=safe}).length,last=xs.slice(-5),cand={stat:st,label:c.label,mark:safe,k:k,n:n,hit:k+'/'+n,l5:last.filter(function(x){return x>=safe}).length+'/'+last.length,low:Math.min.apply(null,xs),cv:cv};if(!best||cand.cv<best.cv||(cand.cv===best.cv&&cand.n>best.n))best=cand});if(best){var i=inj[sp].get(M.key(o.name));out.push({id:sp+'|'+o.name,player:o.name,team:tm.get(M.key(o.name))||'',league:sp.toUpperCase(),stat:best.label+' '+best.mark+'+',hit:best.hit,l5:best.l5,low:best.low,status:i?i.status:'Not listed',score:(best.k+1)/(best.n+2),cv:Math.round(best.cv*1000)/1000})}})});out.sort(function(a,b){return a.cv-b.cv});return out}
+dash.calc('gplayers',{title:'Players and their steadiest stat',description:'Each logged player with the stat he is most consistent in and the mark he reaches at least 80% of the time.',inputs:['nba_gamelogs','nfl_gamelogs','nba_injuries','nfl_injuries','nba_players','nfl_players'],fn:function(a,b,c,d,e,f){var sel=String(dash.params().grp||'').split(';');return build(a,b,c,d,e,f).map(function(r){r.picked=sel.indexOf(r.id)>=0?1:0;return r})}});
+dash.calc('group',{title:'My group',description:'The chosen players, each with his steadiest stat.',inputs:['nba_gamelogs','nfl_gamelogs','nba_injuries','nfl_injuries','nba_players','nfl_players'],fn:function(a,b,c,d,e,f){var sp=dash.params().sport==='nfl'?'nfl':'nba',sel=String(dash.params().grp||'').split(';').filter(function(s){return s.indexOf(sp+'|')===0}),all=build(a,b,c,d,e,f),m=new Map(all.map(function(r){return [r.id,r]}));return sel.map(function(id){return m.get(id)}).filter(Boolean)}});
+})();
+</script>
+<script>
+(function(){
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function msg(tb,cols,t){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols;td.textContent=t;tr.append(td);tb.replaceChildren(tr)}
+function stc(s){return 'st-'+(s==='Not listed'?'none':s)}
+function toggle(id){var a=String(dash.params().grp||'').split(';').filter(Boolean),i=a.indexOf(id),lg=id.split('|')[0];if(i>=0)a.splice(i,1);else if(a.filter(function(s){return s.indexOf(lg+'|')===0}).length<8)a.push(id);dash.setParams({grp:a.join(';')})}
+dash.draw('groupBody',function(tb){var d=dash.data('group');if(d.status==='error'){msg(tb,6,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){msg(tb,6,'No players yet. Tap players below or build a group.');return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr');tr.append(mk(r.player+(r.team?' ('+r.team+')':' ('+r.league+')'),'name'),mk(r.stat),mk(r.hit,'num'),mk(r.l5,'num'),mk(String(r.low),'num'),mk(r.status,stc(r.status)));tr.onclick=function(){toggle(r.id)};return tr}))});
+dash.draw('gpickBody',function(tb){var d=dash.data('gplayers'),q=String(dash.params().gq||'').trim().toLowerCase();if(d.status==='error'){msg(tb,5,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}var lgs=dash.params().sport==='nfl'?'NFL':'NBA',rows=d.data.filter(function(r){return r.league===lgs&&(!q||(r.player+' '+(r.team||'')).toLowerCase().indexOf(q)>=0)});if(!rows.length){msg(tb,5,'No players match.');return}tb.replaceChildren.apply(tb,rows.map(function(r){var tr=document.createElement('tr');tr.className=r.picked?'sel':'';tr.append(mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.league),mk(r.stat),mk(r.hit,'num'),mk(r.status,stc(r.status)));tr.onclick=function(){toggle(r.id)};return tr}))});
+dash.draw('groupSummary',function(el){var d=dash.data('group');if(d.status!=='ok'||!d.data.length){el.textContent='';return}var prod=d.data.reduce(function(a,r){return a*r.score},1),out=d.data.filter(function(r){return r.status==='Out'}).length,n=d.data.length;el.textContent=n+' players'+(n<5?' (add at least '+(5-n)+' more for a group of 5)':'')+'. If every player reaches his mark as often as he has, and they are independent, all of them would land together about '+(prod*100).toFixed(1)+'% of the time.'+(out?' '+out+' listed Out.':'')});
+document.querySelectorAll('.pb-auto').forEach(function(b){b.addEventListener('click',function(){var d=dash.data('gplayers');if(d.status!=='ok')return;var sp=dash.params().sport==='nfl'?'nfl':'nba',ids=d.data.filter(function(r){return r.status!=='Out'&&r.league===sp.toUpperCase()}).slice(0,8).map(function(r){return r.id}),keep=String(dash.params().grp||'').split(';').filter(function(s){return s&&s.indexOf(sp+'|')!==0});dash.setParams({grp:keep.concat(ids).join(';')})})});
+document.querySelectorAll('.pb-clear').forEach(function(b){b.addEventListener('click',function(){dash.setParams({grp:''})})});
+document.querySelectorAll('.pb-gq').forEach(function(i){var t;i.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){dash.setParams({gq:i.value})},250)})});
+})();
+</script>
+<section class="card" id="hrCard">
+<h2 data-draw="hrTitle">—</h2>
+<p class="muted">Every player with logged games and every main stat, each at the highest mark he reached in at least 80% of his games, ranked by hit rate (a longer log wins a tie). A player can appear once for each stat. Same minimum marks as Auto group: points 10+, rebounds 4+, assists 2+, 3-pointers 1+, steals 1+, blocks 1+. Minutes per game is background for each row. Follows the league selected at the top and the Hide Out box.</p>
+<div class="controls" style="margin:.4em 0 .8em"><label class="grp">Stat <select class="pb-hs" data-draw="hrStat" aria-label="Filter by stat"></select></label><label class="grp"><input type="search" class="pb-cq" placeholder="Find a player or team" aria-label="Find a player or team"></label></div>
+<p class="lede" data-draw="hrNote"></p>
+<div class="scroll"><table id="hrtable" data-source="hitrate" data-row-key="id"><thead><tr><th class="num" data-field="rank">#</th><th data-field="player">Player</th><th data-field="mark">Stat and mark</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="pct">%</th><th class="num" data-field="l5">Last 5</th><th class="num" data-field="low">Low</th><th data-field="status">Status</th><th class="num" data-field="mpg">Min / game</th></tr></thead><tbody data-draw="hrBody"></tbody></table></div>
+</section>
+<script>
+(function(){
+var MINM={nba:{pts:10,reb:4,ast:3,tpm:1,stl:1,blk:1},nfl:{rec_yds:30,rec:3,rec_tgt:4,rush_yds:40,rush_att:10,pass_yds:150}};
+var MINMARK={nba:{pts:10,reb:4,ast:2,tpm:1,stl:1,blk:1},nfl:{rec_yds:30,rec:3,rec_tgt:4,rush_yds:40,rush_att:10,pass_yds:150}};
+dash.calc('hitrate',{title:'Hit rate ranking',description:'Every logged player and main stat at the highest mark reached in at least 80% of his games, ranked by hit rate.',inputs:['nba_gamelogs','nfl_gamelogs','nba_injuries','nfl_injuries','nba_players','nfl_players'],fn:function(nbaL,nflL,nbaI,nflI,nbaP,nflP){var M=window.PBM,P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',teams=new Map(),mins=new Map();(sp==='nba'?nbaP:nflP).forEach(function(r){teams.set(M.key(r.player),r.team);if(sp==='nba'&&isFinite(parseFloat(r.mpg)))mins.set(M.key(r.player),Math.round(parseFloat(r.mpg)*10)/10)});var inj=M.byName(sp==='nba'?nbaI:nflI),minN=sp==='nba'?8:5,by=new Map(),out=[];(sp==='nba'?nbaL:nflL).forEach(function(r){var k=M.key(r.player);if(!by.has(k))by.set(k,{name:r.player,rows:[]});by.get(k).rows.push(r)});by.forEach(function(o){o.rows.sort(function(a,b){return a.date<b.date?-1:1});var i=inj.get(M.key(o.name)),status=i?i.status:'Not listed';Object.keys(MINM[sp]).forEach(function(st){var c=M.cfg[sp][st],xs=[];o.rows.forEach(function(r){var v=parseFloat(r[c.col]);if(isFinite(v))xs.push(v)});var n=xs.length;if(n<minN)return;var mean=xs.reduce(function(a,b){return a+b},0)/n;if(mean<MINM[sp][st])return;var sd=Math.sqrt(xs.reduce(function(a,b){return a+(b-mean)*(b-mean)},0)/n),mx=Math.max.apply(null,xs),safe=0,stp=(sp==='nba'&&(st==='pts'||st==='reb'||st==='ast'))?2:c.st;for(var L=stp;L<=mx;L+=stp){if(xs.filter(function(x){return x>=L}).length/n>=0.8)safe=L;else break}if(!safe||safe<MINMARK[sp][st])return;var k=xs.filter(function(x){return x>=safe}).length,last=xs.slice(-5);out.push({id:sp+'|'+o.name+'|'+st,rank:0,player:o.name,team:teams.get(M.key(o.name))||'',stat:st,mark:c.label+' '+safe+'+',hit:k+'/'+n,pct:Math.round(k/n*100),l5:last.filter(function(x){return x>=safe}).length+'/'+last.length,low:Math.min.apply(null,xs),status:status,mpg:mins.has(M.key(o.name))?mins.get(M.key(o.name)):'',score:(k+1)/(n+2),n:n,cv:sd/mean})})});out.sort(function(a,b){return b.score-a.score||b.n-a.n||a.cv-b.cv});return out.map(function(r,i){r.rank=i+1;return r})}});
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function msg(tb,cols,t){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols;td.textContent=t;tr.append(td);tb.replaceChildren(tr)}
+function rowsNow(){var d=dash.data('hitrate'),P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',cqs=String(P.cq||'').trim().toLowerCase(),hs=MINM[sp][P.hs]?P.hs:'';return d.data.filter(function(r){return !(P.hide&&r.status==='Out')&&(!hs||r.stat===hs)&&(!cqs||(r.player+' '+(r.team||'')).toLowerCase().indexOf(cqs)>=0)})}
+dash.draw('hrTitle',function(el){el.textContent='Hit rate ranking: '+(dash.params().sport==='nfl'?'NFL':'NBA')+' players by their steadiest marks'});
+dash.draw('hrStat',function(sel){var M=window.PBM,P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',cur=MINM[sp][P.hs]?P.hs:'',o=[['','All stats']].concat(Object.keys(MINM[sp]).map(function(k){return [k,M.cfg[sp][k].label]}));sel.replaceChildren.apply(sel,o.map(function(x){var e=document.createElement('option');e.value=x[0];e.textContent=x[1];e.selected=x[0]===cur;return e}))});
+dash.draw('hrNote',function(el){var d=dash.data('hitrate');if(d.status!=='ok'){el.textContent='';return}var rows=rowsNow(),pl={};rows.forEach(function(r){pl[r.player]=1});el.textContent=rows.length?rows.length+' marks from '+Object.keys(pl).length+' players with logged games. Only players with game logs appear; more are added every day.':''});
+dash.draw('hrBody',function(tb){var d=dash.data('hitrate');if(d.status==='error'){msg(tb,9,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}var rows=rowsNow();if(!rows.length){msg(tb,9,'No marks match.');return}tb.replaceChildren.apply(tb,rows.slice(0,150).map(function(r,i){var tr=document.createElement('tr'),p=mk(String(r.pct),'num p');p.style.setProperty('--p',Math.min(100,r.pct)+'%');tr.append(mk(String(i+1),'num'),mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.mark),mk(r.hit,'num'),p,mk(r.l5,'num'),mk(String(r.low),'num'),mk(r.status,'st-'+(r.status==='Not listed'?'none':r.status)),mk(String(r.mpg),'num'));return tr}))});
+document.querySelectorAll('.pb-hs').forEach(function(s){s.addEventListener('change',function(){dash.setParams({hs:s.value})})});
+})();
+</script>
+<section class="card" id="autoCard">
+<h2 data-draw="autoTitle">—</h2>
+<p class="muted">No choosing needed. The board looks at every logged player and every main stat, finds the mark each reaches in at least 80% of his games, and ranks them by hit rate. It then takes up to 25 players, one stat per player, spreading them across the stats as evenly as the data allows (the same number on each stat where enough players qualify). Minimum marks keep it meaningful: points 10+, rebounds 4+, assists 2+, 3-pointers 1+, steals 1+, blocks 1+. Players listed Out are left out. Follows the league selected at the top.</p>
+<label class="grp"><input type="search" class="pb-cq" placeholder="Find a player or team" aria-label="Find a player or team"></label>
+<p class="lede" data-draw="autoSummary"></p>
+<div class="scroll"><table id="autogrp" data-source="autogrp" data-row-key="id"><thead><tr><th class="num" data-field="rank">#</th><th data-field="player">Player</th><th data-field="mark">Stat and mark</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="l5">Last 5</th><th class="num" data-field="low">Low</th><th data-field="status">Status</th><th class="num" data-field="mpg">Min / game</th></tr></thead><tbody data-draw="autoBody"></tbody></table></div>
+<h3 style="margin:1.4em 0 .3em">Most consistent 20 from this group</h3>
+<p class="muted">About 20 players from the list above, most consistent on top, ranked by hit rate. No more than 4 on the same stat where possible. Fewer show if fewer qualify.</p>
+<p class="lede" data-draw="autoTopSummary"></p>
+<div class="scroll"><table id="autotop" data-source="autogrp" data-row-key="id"><thead><tr><th class="num" data-field="rank">#</th><th data-field="player">Player</th><th data-field="mark">Stat and mark</th><th class="num" data-field="hit">Hit rate</th><th class="num" data-field="l5">Last 5</th><th class="num" data-field="low">Low</th><th data-field="status">Status</th><th class="num" data-field="mpg">Min / game</th></tr></thead><tbody data-draw="autoTopBody"></tbody></table></div>
+</section>
+<script>
+(function(){
+var MINM={nba:{pts:10,reb:4,ast:3,tpm:1,stl:1,blk:1},nfl:{rec_yds:30,rec:3,rec_tgt:4,rush_yds:40,rush_att:10,pass_yds:150}};
+var MINMARK={nba:{pts:10,reb:4,ast:2,tpm:1,stl:1,blk:1},nfl:{rec_yds:30,rec:3,rec_tgt:4,rush_yds:40,rush_att:10,pass_yds:150}};
+dash.calc('autogrp',{title:'Auto group',description:'The most consistent player-stat marks in the chosen league, at most 2 per stat and one per player.',inputs:['nba_gamelogs','nfl_gamelogs','nba_injuries','nfl_injuries','nba_players','nfl_players'],fn:function(nbaL,nflL,nbaI,nflI,nbaP,nflP){var M=window.PBM,P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',teams=new Map(),mins=new Map();(sp==='nba'?nbaP:nflP).forEach(function(r){teams.set(M.key(r.player),r.team);if(sp==='nba'&&isFinite(parseFloat(r.mpg)))mins.set(M.key(r.player),Math.round(parseFloat(r.mpg)*10)/10)});var inj=M.byName(sp==='nba'?nbaI:nflI),minN=sp==='nba'?8:5,by=new Map(),cands=[];(sp==='nba'?nbaL:nflL).forEach(function(r){var k=M.key(r.player);if(!by.has(k))by.set(k,{name:r.player,rows:[]});by.get(k).rows.push(r)});by.forEach(function(o){o.rows.sort(function(a,b){return a.date<b.date?-1:1});var i=inj.get(M.key(o.name)),status=i?i.status:'Not listed';if(status==='Out')return;Object.keys(MINM[sp]).forEach(function(st){var c=M.cfg[sp][st],xs=[];o.rows.forEach(function(r){var v=parseFloat(r[c.col]);if(isFinite(v))xs.push(v)});var n=xs.length;if(n<minN)return;var mean=xs.reduce(function(a,b){return a+b},0)/n;if(mean<MINM[sp][st])return;var sd=Math.sqrt(xs.reduce(function(a,b){return a+(b-mean)*(b-mean)},0)/n),mx=Math.max.apply(null,xs),safe=0,stp=(sp==='nba'&&(st==='pts'||st==='reb'||st==='ast'))?2:c.st;for(var L=stp;L<=mx;L+=stp){if(xs.filter(function(x){return x>=L}).length/n>=0.8)safe=L;else break}if(!safe||safe<MINMARK[sp][st])return;var k=xs.filter(function(x){return x>=safe}).length,last=xs.slice(-5);cands.push({id:sp+'|'+o.name+'|'+st,player:o.name,team:teams.get(M.key(o.name))||'',stat:st,mark:c.label+' '+safe+'+',hit:k+'/'+n,l5:last.filter(function(x){return x>=safe}).length+'/'+last.length,low:Math.min.apply(null,xs),status:status,mpg:mins.has(M.key(o.name))?mins.get(M.key(o.name)):'',score:(k+1)/(n+2),n:n,cv:sd/mean})})});cands.sort(function(a,b){return b.score-a.score||b.n-a.n||a.cv-b.cv});var stats=Object.keys(MINM[sp]),lists={},seen={},out=[],prog=true;stats.forEach(function(s){lists[s]=cands.filter(function(r){return r.stat===s})});while(out.length<25&&prog){prog=false;for(var si=0;si<stats.length&&out.length<25;si++){var l=lists[stats[si]];while(l.length&&seen[l[0].player])l.shift();if(l.length){var pr=l.shift();seen[pr.player]=1;out.push(pr);prog=true}}}out.sort(function(a,b){return b.score-a.score||b.n-a.n||a.cv-b.cv});var tc={},tn=0;out.forEach(function(r){r.top=0;if(tn<20&&(tc[r.stat]||0)<4){tc[r.stat]=(tc[r.stat]||0)+1;r.top=1;tn++}});out.forEach(function(r){if(!r.top&&tn<20){r.top=1;tn++}});return out.map(function(r,i){r.rank=i+1;return r})}});
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function msg(tb,cols,t){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols;td.textContent=t;tr.append(td);tb.replaceChildren(tr)}
+dash.draw('autoTitle',function(el){el.textContent='Auto group: most consistent '+(dash.params().sport==='nfl'?'NFL':'NBA')+' players across different stats'});
+dash.draw('autoBody',function(tb){var d0=dash.data('autogrp'),cqs=String(dash.params().cq||'').trim().toLowerCase(),d=d0.status==='ok'?{status:'ok',data:d0.data.filter(function(r){return !cqs||(r.player+' '+(r.team||'')).toLowerCase().indexOf(cqs)>=0})}:d0;if(d.status==='error'){msg(tb,7,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){msg(tb,7,'Not enough logged games yet.');return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr');tr.append(mk(String(r.rank),'num'),mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.mark),mk(r.hit,'num'),mk(r.l5,'num'),mk(String(r.low),'num'),mk(r.status,'st-'+(r.status==='Not listed'?'none':r.status)),mk(String(r.mpg),'num'));return tr}))});
+dash.draw('autoTopBody',function(tb){var d=dash.data('autogrp');if(d.status!=='ok'){tb.replaceChildren();return}var rows=d.data.filter(function(r){var cqs=String(dash.params().cq||'').trim().toLowerCase();return r.top&&(!cqs||(r.player+' '+(r.team||'')).toLowerCase().indexOf(cqs)>=0)});if(!rows.length){msg(tb,7,'Not enough logged games yet.');return}tb.replaceChildren.apply(tb,rows.map(function(r,i){var tr=document.createElement('tr');tr.append(mk(String(i+1),'num'),mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.mark),mk(r.hit,'num'),mk(r.l5,'num'),mk(String(r.low),'num'),mk(r.status,'st-'+(r.status==='Not listed'?'none':r.status)),mk(String(r.mpg),'num'));return tr}))});
+dash.draw('autoTopSummary',function(el){var d=dash.data('autogrp');if(d.status!=='ok'){el.textContent='';return}var rows=d.data.filter(function(r){return r.top});if(!rows.length){el.textContent='';return}var prod=rows.reduce(function(a,r){return a*r.score},1);el.textContent=rows.length+' players. If each reaches his mark as often as he has, and they are independent, all would land together '+(prod<0.01?'less than 1%':'about '+(prod*100).toFixed(1)+'%')+' of the time, so read the single rows more than the total.'});
+dash.draw('autoSummary',function(el){var d=dash.data('autogrp');if(d.status!=='ok'||!d.data.length){el.textContent='';return}var prod=d.data.reduce(function(a,r){return a*r.score},1);el.textContent=d.data.length+' players. If each reaches his mark as often as he has, and they are independent, all would land together '+(prod<0.01?'less than 1%':'about '+(prod*100).toFixed(1)+'%')+' of the time, so look at the single rows more than the total. Updated whenever the game logs refresh.'});
+})();
+</script>
+<script>
+(function(){
+var COLS={nba:[['min','MIN'],['pts','PTS'],['reb','REB'],['ast','AST'],['stl','STL'],['blk','BLK'],['tpm','3PM']],nfl:[['pass_yds','PASS YD'],['pass_td','PASS TD'],['rush_att','RUSH'],['rush_yds','RUSH YD'],['rec','REC'],['rec_yds','REC YD'],['td','TD']]};
+function val(r,c){if(c==='td'){var a=parseFloat(r.rush_td),b=parseFloat(r.rec_td);if(!isFinite(a)&&!isFinite(b))return null;return (isFinite(a)?a:0)+(isFinite(b)?b:0)}var v=parseFloat(r[c]);return isFinite(v)?v:null}
+dash.calc('plog',{title:'Game log for the selected player',description:'Every logged game for the player selected on the board, newest first.',inputs:['nba_gamelogs','nfl_gamelogs'],fn:function(nbaL,nflL){var P=dash.params(),M=window.PBM,sp=P.sport==='nfl'?'nfl':'nba';if(!P.player)return [];var k=M.key(P.player),cols=COLS[sp],line=Number(P.line);return (sp==='nba'?nbaL:nflL).filter(function(r){return M.key(r.player)===k}).sort(function(a,b){return a.date<b.date?1:-1}).map(function(r){var o={gid:r.date+'|'+(r.opp||''),date:r.date.slice(5).replace('-','/').replace(/^0/,''),opp:r.opp||'—',hl:0};cols.forEach(function(c,i){var v=val(r,c[0]);o['c'+(i+1)]=v==null?'—':v;if(c[0]===P.stat&&v!=null&&v>=line)o.hl=i+1});return o})}});
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+for(var h=1;h<=7;h++)(function(h){dash.draw('glh'+h,function(el){var sp=dash.params().sport==='nfl'?'nfl':'nba';el.textContent=COLS[sp][h-1][1]})})(h);
+dash.draw('logTitle',function(el){var P=dash.params();el.textContent=P.player?P.player+' game log':'Game log'});
+dash.draw('logNote',function(el){var P=dash.params(),d=dash.data('plog'),c=window.PBM&&window.PBM.cfg[P.sport==='nfl'?'nfl':'nba'][P.stat];if(!P.player){el.textContent='Pick a player on the board to see his games.';return}el.textContent=(d.status==='ok'&&d.data.length?d.data.length+' logged games, newest first.':'')+(c?' Shaded = reached '+P.line+'+ '+c.label.toLowerCase()+'.':'')+' Blank dash = not tracked for this player.'});
+dash.draw('logBody',function(tb){var d=dash.data('plog');if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=9;td.textContent=dash.params().player?'No game log for this player yet.':'No player selected.';tr.append(td);tb.replaceChildren(tr);return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr');tr.append(mk(r.date),mk(r.opp));for(var i=1;i<=7;i++)tr.append(mk(String(r['c'+i]),'num'+(r.hl===i?' hit':'')));return tr}))});
+})();
+</script>
+<details class="card" id="method"><summary>How these numbers are made</summary>
+<p>Each chance is a model estimate of the probability that a player reaches at least the chosen line in a single game, built from his season per-game average. Where a player has a game log (22 NBA, 23 NFL), the chance blends his actual hit rate with the model: (games at or above the line + 6 × model) ÷ (games logged + 6). Players without a log use the model alone, and Hit rate and Last 5 show a dash. It does not use opponent, minutes or usage changes, so treat it as a baseline, not a forecast of one game. Some NFL logs are cached weeks behind the season, so their games logged can be fewer than games played.</p>
+<p>Counting stats use a negative-binomial model, where the game-to-game spread is variance = average + k × average². Yardage uses a log-normal model with a fixed coefficient of variation. Touchdowns use a Poisson rate. The spread settings below are my assumptions, tuned to typical player variability.</p>
+<ul data-draw="cfgList"></ul>
+<p>Chances assume the player is active. Out players are hidden by default. Questionable and Doubtful players keep their chance but are flagged, because the model does not weigh the odds that they play.</p>
+<p>Coverage is about 158 NBA players (the leaders plus every regular rotation player at 24+ minutes a game) and the NFL season leaders in receiving, rushing and passing, not every player. Players outside the game-log group have season averages and model chances only, with no hit rate, last 5 or Consistency and Auto group spot. NBA stats: Basketball-Reference through Dec 14, top-line rows cross-checked with ESPN. NFL passing matches ESPN; NFL receiving and rushing come from season-leader lists through Week 14. NBA injuries: report compiled Dec 14, 7:59 AM ET. NFL injuries: NFL.com Week 14. Statuses move late, so confirm against the official report before tip-off or kickoff.</p>
+</details>
+</div>
+<script>
+(function(){
+function erf(x){var s=x<0?-1:1;x=Math.abs(x);var t=1/(1+0.3275911*x);var y=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x);return s*y}
+function Phi(z){return 0.5*(1+erf(z/Math.SQRT2))}
+function nbAtLeast(m,a,k){if(k<=0)return 1;if(!(m>0))return 0;var s=0,pmf,j;if(a<1e-6){pmf=Math.exp(-m);for(j=0;j<k;j++){s+=pmf;pmf*=m/(j+1)}}else{var r=1/a,p=r/(r+m);pmf=Math.pow(p,r);for(j=0;j<k;j++){s+=pmf;pmf*=(j+r)/(j+1)*(1-p)}}return Math.max(0,Math.min(1,1-s))}
+function lnAtLeast(m,cv,x){if(x<=0)return 1;if(!(m>0))return 0;var s2=Math.log(1+cv*cv),mu=Math.log(m)-s2/2;return 1-Phi((Math.log(Math.max(x-0.5,0.5))-mu)/Math.sqrt(s2))}
+var cfg={nba:{pts:{label:'Points',col:'pts',a:0.056,def:25,ls:5,st:1},reb:{label:'Rebounds',col:'reb',a:0.035,def:10,ls:2,st:1},ast:{label:'Assists',col:'ast',a:0.08,def:8,ls:2,st:1},tpm:{label:'3-pointers made',col:'tpm',a:0.08,def:3,ls:1,st:1},stl:{label:'Steals',col:'stl',a:0.15,def:2,ls:1,st:1},blk:{label:'Blocks',col:'blk',a:0.12,def:2,ls:1,st:1}},
+nfl:{rec_yds:{label:'Receiving yards',col:'rec_yds',tot:1,cv:0.72,def:60,ls:10,st:5},rec:{label:'Receptions',col:'rec',tot:1,a:0.06,def:5,ls:1,st:1},rec_tgt:{label:'Targets',col:'rec_tgt',tot:1,a:0.05,def:7,ls:1,st:1},rec_td:{label:'Receiving touchdowns',col:'rec_td',tot:1,a:0,def:1,ls:1,st:1},rush_yds:{label:'Rushing yards',col:'rush_yds',tot:1,cv:0.65,def:70,ls:10,st:5},rush_att:{label:'Rushing attempts',col:'rush_att',tot:1,a:0.03,def:15,ls:2,st:1},rush_td:{label:'Rushing touchdowns',col:'rush_td',tot:1,a:0,def:1,ls:1,st:1},pass_yds:{label:'Passing yards',col:'pass_yds',tot:1,cv:0.3,def:250,ls:25,st:10},pass_td:{label:'Passing touchdowns',col:'pass_td',tot:1,a:0.05,def:2,ls:1,st:1}}};
+function key(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[.'’]/g,'').replace(/[^a-z ]/g,' ').replace(/\b(jr|sr|ii|iii|iv)\b/g,'').replace(/\s+/g,' ').trim()}
+var RANK={Out:0,Doubtful:1,Questionable:2,Probable:3,Available:4};
+window.PBM={cfg:cfg,key:key,rank:RANK,
+mean:function(c,r){var v=parseFloat(r[c.col]);if(!isFinite(v))return null;if(c.tot){var g=parseFloat(r.gp);if(!(g>0))return null;return v/g}return v},
+p:function(c,m,line){return c.cv?lnAtLeast(m,c.cv,line):nbAtLeast(m,c.a,Math.ceil(line-1e-9))},
+byName:function(rows){var mp=new Map();rows.forEach(function(r){var k=key(r.player),o=mp.get(k);if(!o||(RANK[r.status]!=null?RANK[r.status]:9)<(RANK[o.status]!=null?RANK[o.status]:9))mp.set(k,r)});return mp},
+sport:function(P){return P.sport==='nfl'?'nfl':'nba'}};
+})();
+</script>
+<script>
+dash.calc('board',{title:'Chance of reaching the line',description:'Probability a player reaches at least the chosen line in one game, modelled from season per-game averages (see How these numbers are made).',inputs:['nba_players','nba_injuries','nfl_players','nfl_injuries','nba_gamelogs','nfl_gamelogs'],fn:(nbaP,nbaI,nflP,nflI,nbaL,nflL)=>{const P=dash.params(),M=window.PBM,sport=M.sport(P),cfg=M.cfg[sport][P.stat];if(!cfg)return [];const logs=new Map();for(const g of (sport==='nba'?nbaL:nflL)){const v=parseFloat(g[cfg.col]);if(!isFinite(v))continue;const k=M.key(g.player);if(!logs.has(k))logs.set(k,[]);logs.get(k).push({d:g.date,v:v})}const players=sport==='nba'?nbaP:nflP,inj=M.byName(sport==='nba'?nbaI:nflI),line=Number(P.line),low=sport==='nba'?10:6,out=[];const q=String(P.q||'').trim().toLowerCase();for(const r of players){if(q&&(String(r.player)+' '+String(r.team||'')).toLowerCase().indexOf(q)<0)continue;const m=M.mean(cfg,r);if(m==null)continue;const i=inj.get(M.key(r.player)),gp=Number(r.gp);const pm=M.p(cfg,m,line),lg=logs.get(M.key(r.player));let pr=pm,hit='—',l5='—';if(lg&&lg.length){lg.sort((a,b)=>a.d<b.d?-1:1);const n=lg.length,k=lg.filter(x=>x.v>=line).length,last=lg.slice(-5),k5=last.filter(x=>x.v>=line).length;pr=(k+6*pm)/(n+6);hit=k+'/'+n;l5=k5+'/'+last.length}out.push({player:r.player,team:r.team,status:i?i.status:'Not listed',gp:gp,avg:Math.round(m*100)/100,prob:Math.round(pr*1000)/10,hit:hit,l5:l5,mpg:(sport==='nba'&&isFinite(parseFloat(r.mpg)))?Math.round(parseFloat(r.mpg)*10)/10:'',note:i?(i.detail||i.injury||''):'',low:gp<low?1:0})}out.sort((a,b)=>b.prob-a.prob||b.avg-a.avg);return out}});
+dash.calc('ladder',{title:'Player ladder',description:'Chance the selected player reaches each nearby line, same model as the board.',inputs:['nba_players','nfl_players'],fn:(nbaP,nflP)=>{const P=dash.params(),M=window.PBM,sport=M.sport(P),cfg=M.cfg[sport][P.stat];if(!cfg||!P.player)return [];const r=(sport==='nba'?nbaP:nflP).find(x=>x.player===P.player);if(!r)return [];const m=M.mean(cfg,r);if(m==null)return [];const c=Math.round(m/cfg.ls)*cfg.ls,out=[];for(let i=-3;i<=4;i++){const line=c+i*cfg.ls;if(line>=1)out.push({line:line,prob:Math.round(M.p(cfg,m,line)*1000)/10})}return out}});
+dash.calc('injured',{title:'Injury report entries',description:'Every entry on the latest report for the chosen league, with whether the player is on the board.',inputs:['nba_players','nba_injuries','nfl_players','nfl_injuries'],fn:(nbaP,nbaI,nflP,nflI)=>{const P=dash.params(),M=window.PBM,sport=M.sport(P),names=new Set((sport==='nba'?nbaP:nflP).map(r=>M.key(r.player))),rows=(sport==='nba'?nbaI:nflI).map(r=>({id:r.team+'|'+r.player,team:r.team,player:r.player,status:r.status,detail:r.detail||[r.injury,r.practice].filter(Boolean).join(' - '),tracked:names.has(M.key(r.player))?1:0}));const rk=s=>M.rank[s]!=null?M.rank[s]:9;rows.sort((a,b)=>b.tracked-a.tracked||rk(a.status)-rk(b.status)||a.team.localeCompare(b.team)||a.player.localeCompare(b.player));return rows}});
+dash.calc('summary',{title:'Injury summary',description:'Counts of tracked players listed Out or Questionable/Doubtful on the latest report.',inputs:['nba_players','nba_injuries','nfl_players','nfl_injuries'],fn:(nbaP,nbaI,nflP,nflI)=>{const P=dash.params(),M=window.PBM,sport=M.sport(P),players=sport==='nba'?nbaP:nflP,injRows=sport==='nba'?nbaI:nflI,inj=M.byName(injRows),seen=new Set();let out=0,quest=0;for(const r of players){const k=M.key(r.player);if(seen.has(k))continue;seen.add(k);const i=inj.get(k);if(!i)continue;if(i.status==='Out')out++;else if(i.status==='Questionable'||i.status==='Doubtful')quest++}return [{tracked:seen.size,out:out,quest:quest,asof:injRows.length?injRows[0].as_of:''}]}});
+</script>
+<script>
+(function(){
+var M=window.PBM;
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function msg(tb,cols,t){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols;td.textContent=t;tr.append(td);tb.replaceChildren(tr)}
+function stCls(s){return 'st-'+(s==='Not listed'?'none':s)}
+var f={sum_out:'out',sum_tracked:'tracked',sum_q:'quest',sum_asof:'asof'};
+Object.keys(f).forEach(function(n){dash.draw(n,function(el){var d=dash.data('summary');el.textContent=d.status==='ok'&&d.data[0]?String(d.data[0][f[n]]):'—'})});
+dash.draw('sportWord',function(el){el.textContent=M.sport(dash.params())==='nfl'?'NFL':'NBA'});
+dash.draw('statSel',function(sel){var P=dash.params(),c=M.cfg[M.sport(P)];sel.replaceChildren.apply(sel,Object.keys(c).map(function(k){return new Option(c[k].label,k)}));sel.value=P.stat;sel.onchange=function(){var k=sel.value,sp=M.sport(dash.params());dash.setParams({stat:k,line:M.cfg[sp][k].def,player:''})}});
+dash.draw('boardTitle',function(el){var P=dash.params(),c=M.cfg[M.sport(P)][P.stat];el.textContent=c?'Chance of '+P.line+'+ '+c.label.toLowerCase()+' in a game':'Chance of reaching the line'});
+dash.draw('boardBody',function(tb){var d=dash.data('board'),P=dash.params();if(d.status==='error'){msg(tb,9,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}var rows=d.data.filter(function(r){return !(P.hide&&r.status==='Out')});if(!P.player&&rows.length)dash.setParams({player:rows[0].player});if(!rows.length){msg(tb,9,'No players for this stat.');return}tb.replaceChildren.apply(tb,rows.map(function(r){var tr=document.createElement('tr');tr.className='pick'+(r.player===P.player?' sel':'');var p=mk(String(r.prob),'num p');p.style.setProperty('--p',Math.min(100,r.prob)+'%');tr.append(mk(r.player,'name'),mk(r.team),mk(r.status,stCls(r.status)),mk(String(r.gp),'num'+(r.low?' low':'')),mk(String(r.avg),'num'),p,mk(r.hit,'num'),mk(r.l5,'num'),mk(r.mpg===''?'':String(r.mpg),'num'),mk(r.note,'note'));tr.onclick=function(){dash.setParams(window.matchMedia('(max-width:860px)').matches?{player:r.player,tab:'player'}:{player:r.player})};return tr}))});
+dash.draw('ladderTitle',function(el){var P=dash.params(),c=M.cfg[M.sport(P)][P.stat];el.textContent=P.player?P.player+(c?' · '+c.label.toLowerCase():''):'Player ladder'});
+dash.draw('ladderStatus',function(el){var P=dash.params(),b=dash.data('board'),r=b.status==='ok'?b.data.find(function(x){return x.player===P.player}):null;el.textContent=r?(r.status==='Not listed'?'Not on the injury report':r.status+(r.note?' · '+r.note:'')):''});
+dash.draw('ladderBody',function(tb){var d=dash.data('ladder');if(d.status==='error'){msg(tb,2,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){msg(tb,2,'No data for this player on this stat.');return}tb.replaceChildren.apply(tb,d.data.map(function(r){var tr=document.createElement('tr'),p=mk(String(r.prob),'num p');p.style.setProperty('--p',Math.min(100,r.prob)+'%');tr.append(mk(String(r.line),'num'),p);return tr}))});
+dash.draw('injBody',function(tb){var d=dash.data('injured'),P=dash.params();if(d.status==='error'){msg(tb,4,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}var rows=d.data.filter(function(r){return P.injAll||r.tracked});if(!rows.length){msg(tb,4,'No tracked players listed.');return}tb.replaceChildren.apply(tb,rows.map(function(r){var tr=document.createElement('tr');tr.append(mk(r.team),mk(r.player),mk(r.status,stCls(r.status)),mk(r.detail,'note'));return tr}))});
+dash.draw('cfgList',function(ul){var out=[];['nba','nfl'].forEach(function(sp){var c=M.cfg[sp];Object.keys(c).forEach(function(k){var x=c[k],li=document.createElement('li');li.textContent=sp.toUpperCase()+' '+x.label+': '+(x.cv?'log-normal, coefficient of variation '+x.cv:(x.a?'negative binomial, k = '+x.a:'Poisson'));out.push(li)})});ul.replaceChildren.apply(ul,out)});
+dash.onData(function(){var P=dash.params();document.querySelectorAll('[data-sport]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.sport===M.sport(P)))});document.querySelectorAll('.pb-line').forEach(function(i){if(document.activeElement!==i)i.value=P.line});document.querySelectorAll('.pb-hide').forEach(function(i){i.checked=!!P.hide});document.querySelectorAll('.pb-injall').forEach(function(i){i.checked=!!P.injAll})});
+document.querySelectorAll('[data-sport]').forEach(function(b){b.addEventListener('click',function(){var sp=b.dataset.sport,k=Object.keys(M.cfg[sp])[0];dash.setParams({sport:sp,stat:k,line:M.cfg[sp][k].def,player:''})})});
+document.querySelectorAll('.pb-line').forEach(function(i){i.addEventListener('change',function(){var n=Math.round(Number(i.value));if(n>=1)dash.setParams({line:n})})});
+document.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){var P=dash.params(),c=M.cfg[M.sport(P)][P.stat],n=Number(P.line)+Number(b.dataset.step)*(c?c.st:1);dash.setParams({line:Math.max(1,n)})})});
+document.querySelectorAll('.pb-hide').forEach(function(i){i.addEventListener('change',function(){dash.setParams({hide:i.checked})})});
+document.querySelectorAll('.pb-injall').forEach(function(i){i.addEventListener('change',function(){dash.setParams({injAll:i.checked})})});
+document.querySelectorAll('#studioBtn').forEach(function(b){b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));document.querySelectorAll('.pb').forEach(function(e){e.classList.toggle('studio',on)})})});
+})();
+</script>
+
+</body></html>
