@@ -1,7 +1,7 @@
 /* Minimal stand-in for the runtime the board was built on: loads the CSVs in /data,
    runs the page's calculations and drawings, and keeps filters in the URL hash. */
 (function(){
-var DS=['nba_players','nba_injuries','nfl_players','nfl_injuries','nba_gamelogs','nfl_gamelogs','nfl_gamelog_status','history'];
+var DS=['nba_players','nba_injuries','nfl_players','nfl_injuries','nba_gamelogs','nfl_gamelogs','nfl_gamelog_status','history','schedule'];
 var DEFAULTS={cq:'',gq:'',grp:'',hide:true,hs:'',injAll:false,line:25,picks:'',player:'',q:'',snap:'',sport:'nba',stat:'pts',tab:'board'};
 var data={},calcs=[],calcById={},draws={},cbs=[],results={},loaded=false,scheduled=false,running=false,again=false,dom=false;
 var params=Object.assign({},DEFAULTS);
