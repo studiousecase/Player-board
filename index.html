@@ -131,7 +131,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div class="pb" id="pb">
 <h1 id="title">NBA &amp; NFL player probability board</h1>
 <p class="lede" id="headline"><span data-draw="sportWord">—</span>: <b data-draw="sum_out" data-source="summary" data-field="out" data-row="0">—</b> of <b data-draw="sum_tracked" data-source="summary" data-field="tracked" data-row="0">—</b> tracked players are listed Out and <b data-draw="sum_q" data-source="summary" data-field="quest" data-row="0">—</b> more are Questionable or Doubtful. Injury data: <span data-draw="sum_asof" data-source="summary" data-field="asof" data-row="0">—</span>.</p>
-<nav class="tabs" aria-label="Sections"><button type="button" data-tab="board" aria-pressed="true">Board</button><button type="button" data-tab="player" aria-pressed="false">Player</button><button type="button" data-tab="consistency" aria-pressed="false">Consistency</button><button type="button" data-tab="hitrate" aria-pressed="false">Hit rate</button><button type="button" data-tab="auto" aria-pressed="false">Auto group</button><button type="button" data-tab="today" aria-pressed="false">Today</button><button type="button" data-tab="groups" aria-pressed="false">Groups</button><button type="button" data-tab="injuries" aria-pressed="false">Injuries</button><button type="button" data-tab="history" aria-pressed="false">History</button><button type="button" data-tab="about" aria-pressed="false">About</button></nav><button type="button" class="moreBtn" id="moreBtn" aria-pressed="false">More details</button><script>(function(){var b=document.getElementById("moreBtn"),r=b.closest(".pb")||document.body;function set(on){r.classList.toggle("more",on);b.setAttribute("aria-pressed",on);b.textContent=on?"Fewer details":"More details";try{localStorage.setItem("pbMore",on?"1":"0")}catch(e){}}var on=false;try{on=localStorage.getItem("pbMore")==="1"}catch(e){}set(on);b.addEventListener("click",function(){set(!r.classList.contains("more"))})})()</script>
+<nav class="tabs" aria-label="Sections"><button type="button" data-tab="board" aria-pressed="true">Board</button><button type="button" data-tab="player" aria-pressed="false">Player</button><button type="button" data-tab="consistency" aria-pressed="false">Consistency</button><button type="button" data-tab="hitrate" aria-pressed="false">Hit rate</button><button type="button" data-tab="auto" aria-pressed="false">Auto group</button><button type="button" data-tab="today" aria-pressed="false">Today</button><button type="button" data-tab="games" aria-pressed="false">NHL & College</button><button type="button" data-tab="groups" aria-pressed="false">Groups</button><button type="button" data-tab="injuries" aria-pressed="false">Injuries</button><button type="button" data-tab="history" aria-pressed="false">History</button><button type="button" data-tab="about" aria-pressed="false">About</button></nav><button type="button" class="moreBtn" id="moreBtn" aria-pressed="false">More details</button><script>(function(){var b=document.getElementById("moreBtn"),r=b.closest(".pb")||document.body;function set(on){r.classList.toggle("more",on);b.setAttribute("aria-pressed",on);b.textContent=on?"Fewer details":"More details";try{localStorage.setItem("pbMore",on?"1":"0")}catch(e){}}var on=false;try{on=localStorage.getItem("pbMore")==="1"}catch(e){}set(on);b.addEventListener("click",function(){set(!r.classList.contains("more"))})})()</script>
 <div class="controls" id="controls">
 <div class="seg" role="group" aria-label="League"><button type="button" data-sport="nba" aria-pressed="true">NBA</button><button type="button" data-sport="nfl" aria-pressed="false">NFL</button></div>
 <label class="grp">Stat <select class="dash-select" data-draw="statSel" aria-label="Stat"></select></label>
@@ -231,7 +231,7 @@ dash.draw('histBody',function(tb){var d=dash.data('histRows');if(d.status==='err
 </script>
 <script>
 (function(){
-var TABS=['board','player','consistency','hitrate','auto','today','groups','injuries','history','about'];
+var TABS=['board','player','consistency','hitrate','auto','today','games','groups','injuries','history','about'];
 function apply(){var P=dash.params(),t=TABS.indexOf(P.tab)>=0?P.tab:'board',root=document.getElementById('pb');if(!root)return;TABS.forEach(function(k){root.classList.toggle('tab-'+k,k===t)});document.querySelectorAll('[data-tab]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.tab===t))});document.querySelectorAll('.pb-q').forEach(function(i){if(document.activeElement!==i)i.value=P.q||''});document.querySelectorAll('.pb-cq').forEach(function(i){if(document.activeElement!==i)i.value=P.cq||''})}
 dash.onData(apply);
 document.querySelectorAll('[data-tab]').forEach(function(b){b.addEventListener('click',function(){dash.setParams({tab:b.dataset.tab});window.scrollTo(0,0)})});
@@ -328,6 +328,83 @@ dash.draw('hrLeadTitle',function(el){var q=String(dash.params().cq||'').trim();e
 dash.draw('hrLeadBody',function(tb){var d=dash.data('hitrate'),P=dash.params(),sp=P.sport==='nfl'?'nfl':'nba',q=String(P.cq||'').trim().toLowerCase();if(d.status==='error'){msg(tb,7,'Could not load this table.');return}if(d.status!=='ok'){tb.replaceChildren();return}var rows=d.data.filter(function(r){return !(P.hide&&r.status==='Out')&&hrMatch(r,sp,q)}),L=[];if(rows.length)L.push(['Overall best',rows[0]]);Object.keys(MINM[sp]).forEach(function(st){var r=rows.filter(function(x){return x.stat===st})[0];if(r)L.push([window.PBM.cfg[sp][st].label,r])});if(!L.length){msg(tb,7,'No matching players with logged games.');return}tb.replaceChildren.apply(tb,L.map(function(a,i){var r=a[1],tr=document.createElement('tr'),p=mk(String(r.pct),'num p');p.style.setProperty('--p',Math.min(100,r.pct)+'%');tr.append(mk(a[0],'name'),mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.mark),mk(r.hit,'num'),p,mk(r.l5,'num'),mk(r.status,'st-'+(r.status==='Not listed'?'none':r.status)));if(i===0)tr.style.fontWeight='700';return tr}))});
 document.addEventListener('input',function(e){var i=e.target;if(i&&i.classList&&i.classList.contains('pb-cq')){clearTimeout(window.__cqT);window.__cqT=setTimeout(function(){dash.setParams({cq:i.value})},250)}});
 document.querySelectorAll('.pb-hs').forEach(function(s){s.addEventListener('change',function(){dash.setParams({hs:s.value})})});
+})();
+</script>
+<section class="card" id="gamesCard">
+<h2 data-draw="gamesTitle">NHL and college basketball games</h2>
+<div class="seg" role="group" aria-label="League" id="gamesSeg"><button type="button" data-gs="nhl" aria-pressed="true">NHL</button><button type="button" data-gs="ncaam" aria-pressed="false">College basketball</button></div>
+<p class="muted" data-draw="gamesNote"></p>
+<div class="scroll"><table id="gamestable"><thead data-draw="gamesHead"></thead><tbody data-draw="gamesBody"></tbody></table></div>
+<p class="muted" data-draw="gamesFoot"></p>
+</section>
+<style>.pb:not(.tab-games) #gamesCard{display:none}.pb.tab-games #controls,.pb.tab-games .controls.bd{display:none}.pb #gamestable td.name{white-space:normal;font-weight:600}@media(max-width:860px){.pb #gamestable th,.pb #gamestable td{padding:.5em .2em;font-size:.76em;min-width:0}.pb #gamestable th.num{white-space:normal}.pb #gamestable td.name{min-width:7em}}</style>
+<script>
+(function(){
+function Phi(x){return 0.5*(1+erf(x/Math.SQRT2))}
+function erf(x){var s=x<0?-1:1;x=Math.abs(x);var t=1/(1+0.3275911*x),y=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x);return s*y}
+function pois(m,n){var a=[],p=Math.exp(-m);for(var i=0;i<n;i++){a.push(p);p*=m/(i+1)}return a}
+function shr(v,prior,k){var s=0;v.forEach(function(x){s+=x});return (s+prior*k)/(v.length+k)}
+function pct(x){return String(Math.round(Math.max(1,Math.min(99,x*100))))}
+function sd(a){var m=a.reduce(function(s,x){return s+x},0)/a.length;return Math.sqrt(a.reduce(function(s,x){return s+(x-m)*(x-m)},0)/a.length)}
+function short(n){var w=String(n).split(' ');return w.length>1&&/^(St\.|New|Los|San|Tampa|Las|Utah|Golden)$/.test(w[0])?n:(w.length>1?w.slice(0,-1).join(' '):n)}
+function nick(n){var m=String(n).match(/^(.*?)\s+(Hurricanes|Bruins|Maple Leafs|Red Wings|Blue Jackets|Golden Knights|Blackhawks|Avalanche|Canadiens|Islanders|Rangers|Mammoth|[A-Z][a-z]+)$/);return n}
+dash.calc('gamesCalc',{title:'Upcoming NHL and college games',description:'Chances for scheduled NHL and ranked college basketball games',inputs:['team_games'],fn:function(rows){
+var out={nhl:[],ncaam:[],last:{nhl:'',ncaam:''}};
+['nhl','ncaam'].forEach(function(sp){
+var R=rows.filter(function(r){return r.sport===sp}),fin=R.filter(function(r){return r.status==='final'}),by={},all=[];
+fin.forEach(function(r){var gf=+r.gf,ga=+r.ga;(by[r.team]=by[r.team]||[]).push({gf:gf,ga:ga});all.push({gf:gf,ga:ga});if(r.date>out.last[sp])out.last[sp]=r.date});
+if(!all.length)return;
+var L=all.reduce(function(s,x){return s+x.gf},0)/all.length;
+var tots=all.map(function(x){return x.gf+x.ga}),mars=all.map(function(x){return x.gf-x.ga}),sdT=sd(tots),sdM=sd(mars),mM=mars.reduce(function(s,x){return s+x},0)/mars.length,mT=tots.reduce(function(s,x){return s+x},0)/tots.length;
+var names=Object.keys(by),seen={};
+R.filter(function(r){return r.status==='scheduled'}).forEach(function(r){
+var A=r.team,B=r.opp,home=r.home==='1'?A:B,away=r.home==='1'?B:A;
+if(sp==='nhl'){if(r.home!=='1')return;
+var h=by[A]||[],a=by[B]||[];if(h.length<4||a.length<4)return;
+var K=12,hgf=shr(h.map(function(x){return x.gf}),L,K),hga=shr(h.map(function(x){return x.ga}),L,K),agf=shr(a.map(function(x){return x.gf}),L,K),aga=shr(a.map(function(x){return x.ga}),L,K);
+var mh=hgf*aga/L,ma=agf*hga/L,P=pois(mh,18),Q=pois(ma,18),over={},w=0,t=0,td=[0,0,0];
+[4.5,5.5,6.5].forEach(function(l){over[l]=0});
+for(var i=0;i<18;i++)for(var j=0;j<18;j++){var p=P[i]*Q[j];if(i>j)w+=p;else if(i===j)t+=p;[4.5,5.5,6.5].forEach(function(l){if(i+j>l)over[l]+=p})}
+function ge(D,k){var s=0;for(var i=k;i<D.length;i++)s+=D[i];return s}
+out.nhl.push({date:r.date,home:A,away:B,win:w+0.5*t,mh:mh,ma:ma,over:over,h:[2,3,4].map(function(k){return ge(P,k)}),a:[2,3,4].map(function(k){return ge(Q,k)}),n:Math.min(h.length,a.length)})}
+else{
+var key=r.date+'|'+[A,short(B)].sort().join('|');
+var oppFull=names.filter(function(n){return n===B||n.indexOf(B+' ')===0})[0];
+if(oppFull){var k2=r.date+'|'+[A,oppFull].sort().join('|');if(seen[k2])return;seen[k2]=1}
+var h=by[A]||[];if(h.length<4)return;
+var K=4,tA=shr(h.map(function(x){return x.gf+x.ga}),mT,K),mA=shr(h.map(function(x){return x.gf-x.ga}),mM,K),tot=tA,mar=mM,sdm=sdM,sdt=sdT,known=false;
+if(oppFull&&by[oppFull].length>=4){var o=by[oppFull];tot=(tA+shr(o.map(function(x){return x.gf+x.ga}),mT,K))/2;mar=0.5*(mA-shr(o.map(function(x){return x.gf-x.ga}),mM,K));sdm=Math.max(10,sdM*0.7);known=true}
+out.ncaam.push({date:r.date,team:A,opp:B,home:r.home==='1',tot:tot,mar:mar,sdm:sdm,sdt:sdt,known:known,n:h.length})}
+});
+out[sp].sort(function(x,y){return x.date<y.date?-1:x.date>y.date?1:0})});
+return out}});
+var st={sp:'nhl'};
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function th(t,c){var e=document.createElement('th');e.textContent=t;if(c)e.className=c;return e}
+function today(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function fmt(d){var p=d.split('-');var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return m[+p[1]-1]+' '+(+p[2])}
+function bar(txt,v){var c=mk(txt,'num p');c.style.setProperty('--p',Math.min(100,v*100)+'%');return c}
+function render(){var d=dash.data('gamesCalc'),sp=st.sp;
+document.querySelectorAll('#gamesSeg button').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-gs')===sp))});
+var head=document.querySelector('[data-draw="gamesHead"]'),body=document.querySelector('[data-draw="gamesBody"]'),note=document.querySelector('[data-draw="gamesNote"]'),foot=document.querySelector('[data-draw="gamesFoot"]');
+if(!head||!body)return;
+if(d.status!=='ok'){body.replaceChildren();note.textContent=d.status==='error'?'Could not load the games.':'Loading…';return}
+var list=d.data[sp]||[],t0=today(),up=list.filter(function(g){return g.date>=t0}),dates=[];up.forEach(function(g){if(dates.indexOf(g.date)<0)dates.push(g.date)});
+var keep=dates.slice(0,3);up=up.filter(function(g){return keep.indexOf(g.date)>=0});
+var tr=document.createElement('tr');
+if(sp==='nhl'){['Game','Date'].forEach(function(x){tr.append(th(x))});['Home win %','Exp. goals','Over 4.5','Over 5.5','Over 6.5','Home 2+','Home 3+','Away 2+','Away 3+'].forEach(function(x){tr.append(th(x,'num'))})}
+else{['Game','Date'].forEach(function(x){tr.append(th(x))});['Win %','Exp. total','Over 140','Over 150','Over 160','Win by 5+','By 10+','By 15+'].forEach(function(x){tr.append(th(x,'num'))})}
+head.replaceChildren(tr);
+note.textContent=up.length?(sp==='nhl'?'Next games, from each team’s goals scored and allowed this season. “Over 5.5” is the chance both teams’ goals combined go over 5.5; “Home 3+” is the home team scoring 3 or more. Data through '+fmt(d.data.last.nhl)+'.':'Win % and “Win by” are for the first team listed. “Over 150” is both teams’ points combined. Ranked teams only: opponents who are not ranked are treated as an average team, so these are rougher. Data through '+fmt(d.data.last.ncaam)+'.'):'No games on the schedule from today on. The next data refresh adds them.';
+body.replaceChildren.apply(body,up.map(function(g){var r=document.createElement('tr');
+if(sp==='nhl'){r.append(mk(g.away+' at '+g.home,'name'),mk(fmt(g.date)),bar(pct(g.win),g.win),mk(g.mh.toFixed(1)+' – '+g.ma.toFixed(1),'num'),bar(pct(g.over[4.5]),g.over[4.5]),bar(pct(g.over[5.5]),g.over[5.5]),bar(pct(g.over[6.5]),g.over[6.5]),bar(pct(g.h[0]),g.h[0]),bar(pct(g.h[1]),g.h[1]),bar(pct(g.a[0]),g.a[0]),bar(pct(g.a[1]),g.a[1]))}
+else{var w=Phi(g.mar/g.sdm),by=function(m){return 1-Phi((m-0.5-g.mar)/g.sdm)},ov=function(l){return 1-Phi((l-g.tot)/g.sdt)};
+r.append(mk(g.team+(g.home?' vs ':' at ')+g.opp,'name'),mk(fmt(g.date)),bar(pct(w),w),mk(Math.round(g.tot)+'','num'),bar(pct(ov(140)),ov(140)),bar(pct(ov(150)),ov(150)),bar(pct(ov(160)),ov(160)),bar(pct(by(5)),by(5)),bar(pct(by(10)),by(10)),bar(pct(by(15)),by(15)))}
+return r}));
+if(!up.length){body.replaceChildren()}
+foot.textContent=sp==='nhl'?'Hockey scoring is hard to predict. In past games this model was only slightly better than using the league average, so treat these as rough: a 60% here is closer to a coin flip than a lock.':'Few games are logged for each ranked team so far, so these ranges are wide. Win margins were not predicted better by team history than by the ranked-team average.'}
+dash.draw('gamesTitle',function(el){render()});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#gamesSeg button');if(b){st.sp=b.getAttribute('data-gs');render()}});
 })();
 </script>
 <section class="card" id="autoCard">
