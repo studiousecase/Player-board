@@ -363,10 +363,10 @@ if(sp==='nhl'){if(r.home!=='1')return;
 var h=by[A]||[],a=by[B]||[];if(h.length<4||a.length<4)return;
 var K=12,hgf=shr(h.map(function(x){return x.gf}),L,K),hga=shr(h.map(function(x){return x.ga}),L,K),agf=shr(a.map(function(x){return x.gf}),L,K),aga=shr(a.map(function(x){return x.ga}),L,K);
 var mh=hgf*aga/L,ma=agf*hga/L,P=pois(mh,18),Q=pois(ma,18),over={},w=0,t=0,td=[0,0,0];
-[4.5,5.5,6.5].forEach(function(l){over[l]=0});
-for(var i=0;i<18;i++)for(var j=0;j<18;j++){var p=P[i]*Q[j];if(i>j)w+=p;else if(i===j)t+=p;[4.5,5.5,6.5].forEach(function(l){if(i+j>l)over[l]+=p})}
+var b2=0;[4.5,5.5,6.5].forEach(function(l){over[l]=0});
+for(var i=0;i<18;i++)for(var j=0;j<18;j++){var p=P[i]*Q[j];if(i-j>=2)b2+=p;if(i>j)w+=p;else if(i===j)t+=p;[4.5,5.5,6.5].forEach(function(l){if(i+j>l)over[l]+=p})}
 function ge(D,k){var s=0;for(var i=k;i<D.length;i++)s+=D[i];return s}
-out.nhl.push({date:r.date,home:A,away:B,win:w+0.5*t,mh:mh,ma:ma,over:over,h:[2,3,4].map(function(k){return ge(P,k)}),a:[2,3,4].map(function(k){return ge(Q,k)}),n:Math.min(h.length,a.length)})}
+out.nhl.push({date:r.date,home:A,away:B,win:w+0.5*t,b2:b2,mh:mh,ma:ma,over:over,h:[2,3,4].map(function(k){return ge(P,k)}),a:[2,3,4].map(function(k){return ge(Q,k)}),n:Math.min(h.length,a.length)})}
 else{
 var key=r.date+'|'+[A,short(B)].sort().join('|');
 var oppFull=names.filter(function(n){return n===B||n.indexOf(B+' ')===0})[0];
@@ -392,17 +392,17 @@ if(d.status!=='ok'){body.replaceChildren();note.textContent=d.status==='error'?'
 var list=d.data[sp]||[],t0=today(),up=list.filter(function(g){return g.date>=t0}),dates=[];up.forEach(function(g){if(dates.indexOf(g.date)<0)dates.push(g.date)});
 var keep=dates.slice(0,3);up=up.filter(function(g){return keep.indexOf(g.date)>=0});
 var tr=document.createElement('tr');
-if(sp==='nhl'){['Game','Date'].forEach(function(x){tr.append(th(x))});['Home win %','Exp. goals','Over 4.5','Over 5.5','Over 6.5','Home 2+','Home 3+','Away 2+','Away 3+'].forEach(function(x){tr.append(th(x,'num'))})}
-else{['Game','Date'].forEach(function(x){tr.append(th(x))});['Win %','Exp. total','Over 140','Over 150','Over 160','Win by 5+','By 10+','By 15+'].forEach(function(x){tr.append(th(x,'num'))})}
+if(sp==='nhl'){['Game','Date'].forEach(function(x){tr.append(th(x))});['Home win %','Home by 2+','Exp. goals','Home 3+','Away 3+'].forEach(function(x){tr.append(th(x,'num'))})}
+else{['Game','Date'].forEach(function(x){tr.append(th(x))});['Exp. total','Over 140','Over 150','Over 160'].forEach(function(x){tr.append(th(x,'num'))})}
 head.replaceChildren(tr);
-note.textContent=up.length?(sp==='nhl'?'Next games, from each team’s goals scored and allowed this season. “Over 5.5” is the chance both teams’ goals combined go over 5.5; “Home 3+” is the home team scoring 3 or more. Data through '+fmt(d.data.last.nhl)+'.':'Win % and “Win by” are for the first team listed. “Over 150” is both teams’ points combined. Ranked teams only: opponents who are not ranked are treated as an average team, so these are rougher. Data through '+fmt(d.data.last.ncaam)+'.'):'No games on the schedule from today on. The next data refresh adds them.';
+note.textContent=up.length?(sp==='nhl'?'Next games, from each team’s goals scored and allowed this season. “Home by 2+” is the home team winning by two goals or more; “Home 3+” is the home team scoring 3 or more. Data through '+fmt(d.data.last.nhl)+'.':'“Over 150” is both teams’ points combined. Ranked teams only: opponents who are not ranked are treated as an average team, so these are rougher. Data through '+fmt(d.data.last.ncaam)+'.'):'No games on the schedule from today on. The next data refresh adds them.';
 body.replaceChildren.apply(body,up.map(function(g){var r=document.createElement('tr');
-if(sp==='nhl'){r.append(mk(g.away+' at '+g.home,'name'),mk(fmt(g.date)),bar(pct(g.win),g.win),mk(g.mh.toFixed(1)+' – '+g.ma.toFixed(1),'num'),bar(pct(g.over[4.5]),g.over[4.5]),bar(pct(g.over[5.5]),g.over[5.5]),bar(pct(g.over[6.5]),g.over[6.5]),bar(pct(g.h[0]),g.h[0]),bar(pct(g.h[1]),g.h[1]),bar(pct(g.a[0]),g.a[0]),bar(pct(g.a[1]),g.a[1]))}
+if(sp==='nhl'){r.append(mk(g.away+' at '+g.home,'name'),mk(fmt(g.date)),bar(pct(g.win),g.win),bar(pct(g.b2),g.b2),mk(g.mh.toFixed(1)+' – '+g.ma.toFixed(1),'num'),bar(pct(g.h[1]),g.h[1]),bar(pct(g.a[1]),g.a[1]))}
 else{var w=Phi(g.mar/g.sdm),by=function(m){return 1-Phi((m-0.5-g.mar)/g.sdm)},ov=function(l){return 1-Phi((l-g.tot)/g.sdt)};
-r.append(mk(g.team+(g.home?' vs ':' at ')+g.opp,'name'),mk(fmt(g.date)),bar(pct(w),w),mk(Math.round(g.tot)+'','num'),bar(pct(ov(140)),ov(140)),bar(pct(ov(150)),ov(150)),bar(pct(ov(160)),ov(160)),bar(pct(by(5)),by(5)),bar(pct(by(10)),by(10)),bar(pct(by(15)),by(15)))}
+r.append(mk(g.team+(g.home?' vs ':' at ')+g.opp,'name'),mk(fmt(g.date)),mk(Math.round(g.tot)+'','num'),bar(pct(ov(140)),ov(140)),bar(pct(ov(150)),ov(150)),bar(pct(ov(160)),ov(160)))}
 return r}));
 if(!up.length){body.replaceChildren()}
-foot.textContent=sp==='nhl'?'Hockey scoring is hard to predict. In past games this model was only slightly better than using the league average, so treat these as rough: a 60% here is closer to a coin flip than a lock.':'Few games are logged for each ranked team so far, so these ranges are wide. Win margins were not predicted better by team history than by the ranked-team average.'}
+foot.textContent=sp==='nhl'?'Hockey is mostly luck. Only the numbers that beat the league average in past games are shown, and even those only by a little. Game totals did not beat it, so they are left out.':'Only game totals are shown. Win and win-by-margin chances did not beat a simple average in past games, so they are left out. Few games are logged per ranked team so far, so totals are rough.'}
 dash.draw('gamesTitle',function(el){render()});
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#gamesSeg button');if(b){st.sp=b.getAttribute('data-gs');render()}});
 })();
