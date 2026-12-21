@@ -349,6 +349,22 @@ document.querySelectorAll('.pb-fq').forEach(function(i){var t;i.addEventListener
 dash.onData(function(){document.querySelectorAll('.pb-fq').forEach(function(i){if(document.activeElement!==i)i.value=dash.params().fq||''})});
 })();
 </script>
+<style>.pb:not(.tab-today) #gamesCard{display:none}.pb #gamesCard td.name{white-space:normal;font-weight:600}</style>
+<section class="card" id="gamesCard">
+<h2>Today's games</h2>
+<p class="lede" data-draw="gamesNote"></p>
+<div class="scroll"><table id="gamestab"><thead><tr><th>Time</th><th>Away</th><th>Home</th></tr></thead><tbody data-draw="gamesBody"></tbody></table></div>
+</section>
+<script>
+(function(){
+function mins(t){var m=/(\d+):(\d+)\s*(AM|PM)/i.exec(t||'');if(!m)return 9999;var h=parseInt(m[1],10)%12;if(/PM/i.test(m[3]))h+=12;return h*60+parseInt(m[2],10)}
+dash.calc('todaygames',{title:"Today's games",description:'One row per game on the schedule for the chosen league, in start-time order.',inputs:['schedule'],fn:function(sch){var sp=dash.params().sport==='nfl'?'nfl':'nba',out=[];(sch||[]).forEach(function(r){if(r.sport===sp&&String(r.home)==='1')out.push({date:r.date,home:r.team,away:r.opp,time:r.time,m:mins(r.time)})});out.sort(function(a,b){return a.m-b.m||(a.home<b.home?-1:1)});return out}});
+function td(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function msg(tb,t){var tr=document.createElement('tr'),c=document.createElement('td');c.colSpan=3;c.textContent=t;tr.append(c);tb.replaceChildren(tr)}
+dash.draw('gamesNote',function(el){var d=dash.data('todaygames');if(d.status!=='ok'||!d.data.length){el.textContent='';return}var dt=new Date(d.data[0].date+'T12:00:00'),s=isNaN(dt)?d.data[0].date:dt.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'});el.textContent=s+' \u00b7 '+d.data.length+' game'+(d.data.length===1?'':'s')+' \u00b7 times are Eastern'});
+dash.draw('gamesBody',function(tb){var d=dash.data('todaygames');if(d.status==='error'){msg(tb,'Could not load the schedule.');return}if(d.status!=='ok'){tb.replaceChildren();return}if(!d.data.length){msg(tb,'No games on the schedule for this league today.');return}tb.replaceChildren.apply(tb,d.data.map(function(g){var tr=document.createElement('tr');tr.append(td(String(g.time).replace(/\s*ET$/,''),'name'),td(g.away),td(g.home));return tr}))});
+})();
+</script>
 <style>.pb:not(.tab-today) #topCard{display:none}.pb #topCard td.name{white-space:normal;font-weight:600}@media(max-width:860px){.pb #topCard th,.pb #topCard td{padding:.55em .25em;font-size:.85em}}</style>
 <section class="card" id="topCard">
 <h2>Highest chance today</h2>
