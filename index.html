@@ -445,6 +445,24 @@ dash.draw('alNote',function(el){var b=build();if(!b){el.textContent='';return}if
 dash.draw('alBody',function(tb){var b=build();if(!b){tb.replaceChildren();return}tb.replaceChildren.apply(tb,b.pick.map(function(r,i){var tr=document.createElement('tr'),pc=mk(Math.round(r.ch*100)+'%','num p');pc.style.setProperty('--p',Math.min(100,r.ch*100)+'%');tr.append(mk(String(i+1),'num'),mk(r.player+(r.team?' ('+r.team+')':''),'name'),mk(r.game),mk(r.mark),pc,mk(r.hit,'num'),mk(r.l5,'num'),mk(r.status,'st-'+(r.status==='Not listed'?'none':r.status)));return tr}))});
 })();
 </script>
+<style>.pb:not(.tab-accuracy) #liveCard{display:none}.pb #liveCard td.name{white-space:normal;font-weight:600}@media(max-width:860px){.pb #liveCard th,.pb #liveCard td{padding:.55em .25em;font-size:.85em}}</style>
+<section class="card" id="liveCard">
+<h2>Live record: picks graded after the games</h2>
+<p class="muted">Each game day the page\u2019s picks are saved before the games, using only earlier games: the Highest chance list (shown with the top-end correction) and the Long shots list. After the box scores are in, each pick is marked reached or missed. Nothing is changed afterwards. A pick for a player who did not play is counted as Didn\u2019t play and left out of the scores. Picks still waiting for results are shown as Waiting. This is the real test: the numbers below can\u2019t be tuned to fit, because the picks were fixed first.</p>
+<div class="scroll"><table id="livetab"><thead><tr><th>List</th><th class="num">Graded</th><th class="num">Predicted</th><th class="num">Actually reached</th><th class="num">Gap</th><th class="num">Waiting</th><th class="num">Didn\u2019t play</th></tr></thead><tbody data-draw="liveBody"></tbody></table></div>
+<h3>By day</h3>
+<div class="scroll"><table id="livedays"><thead><tr><th>Day</th><th>List</th><th class="num">Graded</th><th class="num">Reached</th><th class="num">Predicted</th></tr></thead><tbody data-draw="liveDays"></tbody></table></div>
+</section>
+<script>
+(function(){
+function mk(t,c){var e=document.createElement('td');e.textContent=t;if(c)e.className=c;return e}
+function pc(x){return Math.round(x*1000)/10+'%'}
+var KN={top:'Highest chance',long:'Long shots'};
+dash.calc('liverecord',{title:'Live record',description:'Saved picks graded against real results.',inputs:['ledger'],fn:function(L){var sp=dash.params().sport==='nfl'?'nfl':'nba',rows=(L||[]).filter(function(r){return r.sport===sp}),sum={},days={};rows.forEach(function(r){var s=sum[r.kind]||(sum[r.kind]={g:0,p:0,y:0,w:0,d:0});if(r.result==='0'||r.result==='1'){s.g++;s.p+=parseFloat(r.chance);s.y+=parseInt(r.result,10);var k=r.date+'|'+r.kind,o=days[k]||(days[k]={date:r.date,kind:r.kind,g:0,p:0,y:0});o.g++;o.p+=parseFloat(r.chance);o.y+=parseInt(r.result,10)}else if(r.result==='dnp')s.d++;else s.w++});var out={sum:[],days:[]};['top','long'].forEach(function(k){if(sum[k])out.sum.push({kind:k,g:sum[k].g,p:sum[k].g?sum[k].p/sum[k].g:0,y:sum[k].g?sum[k].y/sum[k].g:0,w:sum[k].w,d:sum[k].d})});Object.keys(days).sort().reverse().forEach(function(k){out.days.push(days[k])});return [out]}});
+dash.draw('liveBody',function(tb){var d=dash.data('liverecord');if(d.status!=='ok'){tb.replaceChildren();return}var l=d.data[0].sum;if(!l.length){var tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=7;td.textContent='No picks saved for this league yet. They are saved each game day.';tr.append(td);tb.replaceChildren(tr);return}tb.replaceChildren.apply(tb,l.map(function(r){var tr=document.createElement('tr'),g=Math.round((r.y-r.p)*1000)/10;tr.append(mk(KN[r.kind],'name'),mk(String(r.g),'num'),mk(r.g?pc(r.p):'\u2014','num'),mk(r.g?pc(r.y):'\u2014','num'),mk(r.g?(g>0?'+':'')+g+' pts':'\u2014','num'),mk(String(r.w),'num'),mk(String(r.d),'num'));return tr}))});
+dash.draw('liveDays',function(tb){var d=dash.data('liverecord');if(d.status!=='ok'){tb.replaceChildren();return}var l=d.data[0].days.slice(0,14);if(!l.length){tb.replaceChildren();return}tb.replaceChildren.apply(tb,l.map(function(r){var tr=document.createElement('tr');tr.append(mk(r.date,'name'),mk(KN[r.kind]),mk(String(r.g),'num'),mk(r.y+'/'+r.g,'num'),mk(pc(r.p/r.g),'num'));return tr}))});
+})();
+</script>
 <style>.pb:not(.tab-accuracy) #accCard{display:none}.pb #accCard td.name{white-space:normal;font-weight:600}@media(max-width:860px){.pb #accCard th,.pb #accCard td{padding:.55em .25em;font-size:.85em}}</style>
 <section class="card" id="accCard">
 <h2>Accuracy: the model against real results</h2>
