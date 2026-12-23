@@ -24,6 +24,7 @@ AJ Dybantsa,2026-12-14,@ BOS,34,15,4,4,1,0,3
 AJ Dybantsa,2026-12-16,@ BOS,32,19,5,4,0,0,1
 AJ Dybantsa,2026-12-18,vs NY,36,18,6,2,0,0,3
 AJ Dybantsa,2026-12-20,@ BKN,37,10,9,6,3,1,0
+AJ Dybantsa,2026-12-22,vs TOR,35,23,6,5,1,1,1
 Aaron Gordon,2026-10-22,@ OKC,29,20,6,1,2,1,3
 Aaron Gordon,2026-10-24,vs NO,37,7,5,4,2,0,1
 Aaron Gordon,2026-10-26,vs GS,25,7,4,2,1,0,0
@@ -122,6 +123,34 @@ Ace Bailey,2026-12-12,vs DEN,18,8,3,0,1,0,0
 Ace Bailey,2026-12-14,vs MIN,33,17,3,2,1,0,3
 Ace Bailey,2026-12-16,@ CHI,30,14,1,1,1,0,1
 Ace Bailey,2026-12-18,@ BOS,30,18,3,5,1,0,3
+Alex Sarr,2026-10-21,vs MIL,24,6,9,2,0,0,0
+Alex Sarr,2026-10-23,vs TOR,25,7,4,5,2,0,1
+Alex Sarr,2026-10-24,@ CHI,23,10,2,3,0,3,0
+Alex Sarr,2026-10-26,@ CHA,26,12,6,1,0,2,0
+Alex Sarr,2026-10-28,@ CLE,26,18,4,2,4,1,2
+Alex Sarr,2026-10-30,vs CHA,29,3,8,0,0,0,1
+Alex Sarr,2026-11-04,vs ATL,23,11,9,1,2,1,0
+Alex Sarr,2026-11-06,@ ATL,30,13,8,3,2,2,1
+Alex Sarr,2026-11-07,@ OKC,28,15,14,1,0,0,1
+Alex Sarr,2026-11-09,@ DET,25,4,8,0,1,1,0
+Alex Sarr,2026-11-11,@ IND,25,5,8,0,0,0,1
+Alex Sarr,2026-11-12,vs DET,44,30,9,2,2,1,4
+Alex Sarr,2026-11-15,vs HOU,27,25,9,2,0,3,3
+Alex Sarr,2026-11-16,vs MEM,31,6,4,1,0,2,1
+Alex Sarr,2026-11-18,@ TOR,22,13,2,3,0,3,3
+Alex Sarr,2026-11-20,@ CHI,20,3,3,0,1,1,1
+Alex Sarr,2026-11-22,vs ORL,26,10,9,2,2,1,2
+Alex Sarr,2026-11-24,vs BOS,24,7,2,0,0,1,1
+Alex Sarr,2026-11-28,vs ORL,29,9,4,1,0,1,1
+Alex Sarr,2026-11-30,@ CHA,21,9,5,0,0,1,1
+Alex Sarr,2026-12-03,@ MIA,29,4,6,2,1,0,1
+Alex Sarr,2026-12-06,@ NY,19,2,5,2,0,0,0
+Alex Sarr,2026-12-10,vs IND,29,6,5,2,0,4,0
+Alex Sarr,2026-12-12,vs CHA,27,13,4,4,0,3,1
+Alex Sarr,2026-12-14,@ BOS,31,17,4,2,0,2,3
+Alex Sarr,2026-12-16,@ BOS,18,5,8,1,0,1,0
+Alex Sarr,2026-12-18,vs NY,29,18,5,2,1,2,3
+Alex Sarr,2026-12-20,@ BKN,28,11,9,2,1,2,2
 Alperen Sengun,2026-10-21,vs DAL,30,23,10,5,0,0,2
 Alperen Sengun,2026-10-23,@ SA,36,29,7,7,0,1,2
 Alperen Sengun,2026-10-24,@ ATL,33,17,10,7,1,0,1
@@ -147,6 +176,7 @@ Alperen Sengun,2026-12-10,@ LAC,33,21,10,11,0,0,0
 Alperen Sengun,2026-12-13,@ CHI,33,18,8,11,1,0,0
 Alperen Sengun,2026-12-16,vs MIL,26,15,6,5,3,1,0
 Alperen Sengun,2026-12-18,@ MEM,34,25,5,7,0,1,1
+Alperen Sengun,2026-12-20,@ TOR,36,26,10,7,2,1,2
 Amen Thompson,2026-10-21,vs DAL,33,16,10,4,1,0,1
 Amen Thompson,2026-10-23,@ SA,36,20,10,4,2,2,1
 Amen Thompson,2026-10-24,@ ATL,39,17,11,6,1,0,0
@@ -174,6 +204,7 @@ Amen Thompson,2026-12-13,@ CHI,38,31,7,1,0,1,2
 Amen Thompson,2026-12-14,vs NY,42,26,17,6,0,1,2
 Amen Thompson,2026-12-16,vs MIL,21,10,4,5,1,0,1
 Amen Thompson,2026-12-18,@ MEM,32,16,5,4,0,1,1
+Amen Thompson,2026-12-20,@ TOR,31,4,8,1,0,0,1
 Andrew Nembhard,2026-10-21,@ NO,34,18,2,9,1,0,0
 Andrew Nembhard,2026-10-23,vs DAL,32,16,2,5,1,0,1
 Andrew Nembhard,2026-10-25,@ BKN,30,14,1,3,1,0,4
@@ -219,6 +250,7 @@ Anthony Black,2026-12-10,vs CHI,25,5,4,6,1,0,1
 Anthony Black,2026-12-12,@ PHI,30,10,8,6,1,0,2
 Anthony Black,2026-12-14,vs PHI,31,26,3,8,1,0,5
 Anthony Black,2026-12-16,vs CLE,31,7,3,1,2,1,0
+Anthony Black,2026-12-18,@ BKN,33,9,5,5,4,1,1
 Anthony Davis,2026-10-21,vs MIL,34,34,12,4,2,1,1
 Anthony Davis,2026-10-23,vs TOR,32,9,9,0,1,2,0
 Anthony Davis,2026-10-24,@ CHI,31,19,6,5,1,0,0
@@ -244,6 +276,7 @@ Anthony Davis,2026-12-12,vs CHA,32,12,11,2,3,3,0
 Anthony Davis,2026-12-14,@ BOS,33,25,13,1,0,0,0
 Anthony Davis,2026-12-16,@ BOS,38,31,19,3,1,1,1
 Anthony Davis,2026-12-20,@ BKN,35,23,9,3,3,3,0
+Anthony Davis,2026-12-22,vs TOR,33,15,16,1,0,3,1
 Anthony Edwards,2026-10-21,@ MIA,33,45,10,3,2,1,9
 Anthony Edwards,2026-10-23,@ ORL,33,15,4,4,4,0,2
 Anthony Edwards,2026-10-24,vs TOR,28,26,1,3,0,0,2
@@ -295,6 +328,7 @@ Austin Reaves,2026-12-14,vs NO,36,31,3,10,0,0,1
 Austin Reaves,2026-12-16,@ MIN,39,35,10,4,0,0,5
 Austin Reaves,2026-12-18,@ MIN,38,35,6,8,1,1,6
 Austin Reaves,2026-12-19,@ DEN,36,27,4,8,2,1,4
+Austin Reaves,2026-12-21,vs IND,37,16,2,6,0,0,0
 Ayo Dosunmu,2026-10-21,@ MIA,29,16,5,3,0,0,1
 Ayo Dosunmu,2026-10-23,@ ORL,27,14,7,10,1,1,1
 Ayo Dosunmu,2026-10-25,vs TOR,23,9,3,3,0,0,1
@@ -351,6 +385,8 @@ Bam Adebayo,2026-12-12,vs NY,31,11,14,2,0,0,0
 Bam Adebayo,2026-12-14,@ CHI,35,30,7,1,0,1,2
 Bam Adebayo,2026-12-16,@ MEM,38,30,5,1,2,0,2
 Bam Adebayo,2026-12-18,vs LAC,36,18,10,4,1,1,2
+Bam Adebayo,2026-12-19,vs SAC,34,30,15,2,3,1,2
+Bam Adebayo,2026-12-21,vs CHI,36,24,8,0,1,1,0
 Brandin Podziemski,2026-10-23,vs MEM,33,18,2,3,3,1,2
 Brandin Podziemski,2026-10-26,@ DEN,33,18,7,5,1,0,3
 Brandin Podziemski,2026-10-28,@ MIN,32,8,5,6,0,0,0
@@ -375,6 +411,7 @@ Brandin Podziemski,2026-12-10,vs DEN,33,23,7,7,1,0,3
 Brandin Podziemski,2026-12-12,@ CLE,37,24,6,6,1,0,4
 Brandin Podziemski,2026-12-14,@ MEM,30,4,6,5,0,0,1
 Brandin Podziemski,2026-12-16,@ IND,31,26,4,4,3,0,2
+Brandin Podziemski,2026-12-18,@ TOR,37,14,6,4,1,0,2
 Brandon Ingram,2026-11-23,@ HOU,27,16,7,4,0,0,0
 Brandon Ingram,2026-11-25,@ MEM,26,18,5,4,0,0,2
 Brandon Ingram,2026-11-27,vs NO,32,15,5,3,3,0,0
@@ -411,6 +448,21 @@ Brandon Miller,2026-12-14,vs TOR,33,23,4,4,2,1,2
 Brandon Miller,2026-12-16,vs LAC,32,23,13,6,0,1,1
 Brandon Miller,2026-12-18,vs OKC,17,7,5,4,0,0,1
 Brandon Miller,2026-12-19,vs POR,38,18,2,4,1,0,2
+Brandon Miller,2026-12-21,vs PHI,31,14,5,3,0,0,2
+CJ McCollum,2026-10-21,@ ORL,25,19,2,3,0,0,4
+CJ McCollum,2026-10-23,@ CHA,22,13,1,1,0,1,2
+CJ McCollum,2026-10-24,vs HOU,30,17,2,1,0,0,1
+CJ McCollum,2026-10-26,@ HOU,30,20,1,3,4,0,4
+CJ McCollum,2026-10-28,vs MIA,20,13,2,1,0,0,1
+CJ McCollum,2026-10-29,vs CLE,31,5,3,8,2,0,0
+CJ McCollum,2026-10-31,@ NO,24,14,2,2,1,0,2
+CJ McCollum,2026-11-02,@ IND,32,13,9,12,1,1,2
+CJ McCollum,2026-11-04,@ WSH,25,15,5,5,2,0,2
+CJ McCollum,2026-11-06,vs WSH,23,4,3,4,0,1,0
+CJ McCollum,2026-11-07,vs BKN,21,9,4,3,2,2,1
+CJ McCollum,2026-11-09,vs LAL,24,21,0,4,0,1,3
+CJ McCollum,2026-11-13,@ CHI,32,20,5,5,0,1,2
+CJ McCollum,2026-11-15,@ MIL,30,20,4,2,4,0,1
 Cade Cunningham,2026-10-20,vs BOS,35,22,4,8,1,1,1
 Cade Cunningham,2026-10-23,@ MIA,30,16,2,8,1,3,2
 Cade Cunningham,2026-10-25,@ PHI,33,26,8,8,2,2,3
@@ -553,6 +605,7 @@ Cooper Flagg,2026-12-14,vs MIL,38,35,7,11,2,1,2
 Cooper Flagg,2026-12-16,@ BKN,41,35,7,13,4,1,1
 Cooper Flagg,2026-12-17,@ PHI,39,19,13,13,1,2,1
 Cooper Flagg,2026-12-19,vs CHI,33,48,7,8,3,2,2
+Cooper Flagg,2026-12-22,@ GS,37,29,8,7,1,2,3
 Damian Lillard,2026-10-21,vs PHX,24,25,3,6,1,0,6
 Damian Lillard,2026-10-23,@ SAC,33,19,5,2,2,0,2
 Damian Lillard,2026-10-27,@ LAL,31,21,5,4,0,0,4
@@ -756,6 +809,7 @@ De'Andre Hunter,2026-12-10,vs MIN,37,25,4,1,1,0,3
 De'Andre Hunter,2026-12-13,vs NO,34,14,2,1,1,0,3
 De'Andre Hunter,2026-12-16,@ OKC,33,14,7,1,0,1,4
 De'Andre Hunter,2026-12-18,@ NO,36,12,6,3,0,1,2
+De'Andre Hunter,2026-12-19,@ MIA,38,18,4,3,1,0,3
 Dejounte Murray,2026-10-21,vs IND,34,23,3,7,2,3,2
 Dejounte Murray,2026-10-23,@ UTAH,30,16,6,6,3,0,0
 Dejounte Murray,2026-10-24,@ DEN,35,22,6,6,2,1,1
@@ -795,6 +849,7 @@ Deni Avdija,2026-12-12,vs ATL,35,25,8,11,3,1,3
 Deni Avdija,2026-12-15,vs DEN,37,25,3,6,1,2,1
 Deni Avdija,2026-12-17,@ IND,36,22,10,7,0,0,1
 Deni Avdija,2026-12-19,@ CHA,40,16,12,9,0,0,2
+Deni Avdija,2026-12-21,@ BKN,32,12,6,6,1,0,0
 Derrick Jones Jr.,2026-10-21,vs SAC,26,8,6,5,1,0,1
 Derrick Jones Jr.,2026-10-23,@ LAL,35,16,4,1,2,0,3
 Derrick Jones Jr.,2026-10-25,@ OKC,30,11,6,1,0,0,3
@@ -845,6 +900,8 @@ Derrick White,2026-12-08,@ ATL,32,16,1,5,1,1,2
 Derrick White,2026-12-11,vs SA,36,19,4,2,1,0,4
 Derrick White,2026-12-13,@ BKN,36,22,0,4,1,0,3
 Derrick White,2026-12-14,vs WSH,31,23,4,9,1,0,3
+Derrick White,2026-12-18,vs UTAH,27,11,6,5,2,2,3
+Derrick White,2026-12-20,vs DET,36,16,5,7,0,1,3
 Desmond Bane,2026-10-21,vs ATL,33,18,5,2,2,0,3
 Desmond Bane,2026-10-23,vs MIN,27,5,2,0,1,0,1
 Desmond Bane,2026-10-25,@ NY,35,22,6,2,0,2,4
@@ -871,6 +928,7 @@ Desmond Bane,2026-12-14,vs PHI,28,18,3,4,2,0,4
 Desmond Bane,2026-12-16,vs CLE,31,22,3,3,0,0,7
 Desmond Bane,2026-12-18,@ BKN,37,12,5,4,1,2,2
 Desmond Bane,2026-12-19,@ ATL,35,22,2,4,0,1,5
+Desmond Bane,2026-12-21,vs SAC,27,30,2,2,2,0,7
 Devin Booker,2026-10-21,@ POR,29,23,4,2,1,1,0
 Devin Booker,2026-10-24,vs GS,36,43,7,7,0,1,2
 Devin Booker,2026-10-26,@ OKC,34,3,2,7,0,0,0
@@ -898,6 +956,8 @@ Devin Booker,2026-12-12,vs MIN,36,22,0,3,1,0,1
 Devin Booker,2026-12-14,vs ATL,33,33,1,2,0,0,4
 Devin Booker,2026-12-16,@ DET,36,40,4,4,2,0,2
 Devin Booker,2026-12-18,@ MIL,36,34,7,6,0,0,6
+Devin Booker,2026-12-20,@ MEM,39,35,9,5,2,0,1
+Devin Booker,2026-12-21,@ MIN,37,40,4,7,1,0,3
 Devin Vassell,2026-10-20,vs OKC,31,7,3,1,0,0,1
 Devin Vassell,2026-10-23,vs HOU,34,10,4,2,3,0,2
 Devin Vassell,2026-10-24,@ DAL,32,11,4,6,2,0,1
@@ -1031,6 +1091,7 @@ Donovan Mitchell,2026-12-15,vs SA,36,23,6,7,4,0,2
 Donovan Mitchell,2026-12-16,@ ORL,34,18,3,7,1,0,3
 Donovan Mitchell,2026-12-18,@ DET,35,26,3,3,1,0,2
 Donovan Mitchell,2026-12-20,vs UTAH,37,28,2,4,3,0,5
+Donovan Mitchell,2026-12-21,vs NY,35,18,4,7,0,0,2
 Duncan Robinson,2026-10-20,vs BOS,28,21,2,2,1,0,5
 Duncan Robinson,2026-10-23,@ MIA,28,17,1,2,2,0,5
 Duncan Robinson,2026-10-25,@ PHI,32,21,3,3,0,0,5
@@ -1188,6 +1249,7 @@ Giannis Antetokounmpo,2026-12-14,@ CHI,33,28,13,10,1,1,0
 Giannis Antetokounmpo,2026-12-16,@ MEM,34,12,20,3,1,2,0
 Giannis Antetokounmpo,2026-12-18,vs LAC,32,30,14,6,1,1,0
 Giannis Antetokounmpo,2026-12-20,vs SAC,33,33,10,6,3,6,1
+Giannis Antetokounmpo,2026-12-21,vs CHI,29,24,9,4,0,1,1
 Grayson Allen,2026-10-21,@ BKN,29,21,3,4,0,0,5
 Grayson Allen,2026-10-23,vs ATL,20,11,2,3,0,0,3
 Grayson Allen,2026-10-24,vs MIA,34,20,3,5,1,0,4
@@ -1233,6 +1295,33 @@ Immanuel Quickley,2026-12-14,@ CHA,32,17,5,2,0,0,0
 Immanuel Quickley,2026-12-16,vs SA,28,9,5,6,0,0,1
 Immanuel Quickley,2026-12-18,vs GS,38,30,1,6,0,0,4
 Immanuel Quickley,2026-12-20,vs HOU,29,18,1,7,2,0,4
+Isaiah Hartenstein,2026-10-20,@ SA,17,4,3,3,1,1,0
+Isaiah Hartenstein,2026-10-22,vs DEN,23,6,6,2,0,1,0
+Isaiah Hartenstein,2026-10-25,vs LAC,27,12,12,1,1,0,0
+Isaiah Hartenstein,2026-10-26,vs PHX,26,15,13,3,0,0,0
+Isaiah Hartenstein,2026-10-28,@ DAL,26,10,14,3,0,0,0
+Isaiah Hartenstein,2026-10-31,@ HOU,25,10,7,0,3,0,0
+Isaiah Hartenstein,2026-11-02,@ CLE,28,5,14,4,2,0,0
+Isaiah Hartenstein,2026-11-04,vs CLE,26,3,12,4,2,0,0
+Isaiah Hartenstein,2026-11-06,@ MEM,26,2,6,7,1,1,0
+Isaiah Hartenstein,2026-11-07,vs WSH,18,2,14,6,2,0,0
+Isaiah Hartenstein,2026-11-10,@ POR,24,7,9,5,0,1,0
+Isaiah Hartenstein,2026-11-11,@ POR,34,20,11,6,2,0,0
+Isaiah Hartenstein,2026-11-13,@ LAC,30,21,16,6,1,0,0
+Isaiah Hartenstein,2026-11-15,@ SAC,18,3,11,2,0,0,0
+Isaiah Hartenstein,2026-11-18,vs ATL,27,6,17,6,0,1,0
+Isaiah Hartenstein,2026-11-20,vs NO,28,5,8,4,1,2,0
+Isaiah Hartenstein,2026-11-22,@ MIA,23,2,8,4,1,0,0
+Isaiah Hartenstein,2026-11-23,@ IND,30,18,9,3,0,1,0
+Isaiah Hartenstein,2026-11-25,vs MIN,31,8,16,6,2,0,0
+Isaiah Hartenstein,2026-11-28,@ MIL,32,2,12,4,1,0,0
+Isaiah Hartenstein,2026-11-30,@ BKN,33,6,13,1,2,1,0
+Isaiah Hartenstein,2026-12-02,vs BKN,26,2,11,3,0,0,0
+Isaiah Hartenstein,2026-12-06,vs LAL,30,8,13,0,1,1,0
+Isaiah Hartenstein,2026-12-10,@ PHX,29,10,12,2,0,2,0
+Isaiah Hartenstein,2026-12-18,@ CHA,30,11,5,4,1,0,1
+Isaiah Hartenstein,2026-12-20,@ ATL,30,10,16,3,1,1,0
+Isaiah Hartenstein,2026-12-22,vs DET,34,19,12,2,0,0,2
 Ja Morant,2026-10-21,vs PHX,23,14,5,8,3,0,2
 Ja Morant,2026-10-23,@ SAC,27,12,3,7,1,0,1
 Ja Morant,2026-10-27,@ LAL,31,23,0,4,0,0,1
@@ -1271,6 +1360,7 @@ Ja'Kobe Walter,2026-12-13,@ OKC,36,21,6,1,0,0,3
 Ja'Kobe Walter,2026-12-14,@ CHA,30,2,3,2,2,0,0
 Ja'Kobe Walter,2026-12-16,vs SA,32,12,2,4,1,1,3
 Ja'Kobe Walter,2026-12-18,vs GS,34,16,8,3,1,0,3
+Ja'Kobe Walter,2026-12-20,vs HOU,32,17,3,2,2,0,3
 Jabari Smith Jr.,2026-10-21,vs DAL,36,30,5,1,2,0,4
 Jabari Smith Jr.,2026-10-23,@ SA,34,7,5,1,2,2,1
 Jabari Smith Jr.,2026-10-24,@ ATL,33,14,5,3,0,1,2
@@ -1327,6 +1417,7 @@ Jaden McDaniels,2026-12-12,@ PHX,30,11,4,4,0,0,1
 Jaden McDaniels,2026-12-14,@ UTAH,39,21,13,7,0,0,2
 Jaden McDaniels,2026-12-16,vs LAL,39,15,5,4,1,2,1
 Jaden McDaniels,2026-12-18,vs LAL,39,24,8,4,3,2,2
+Jaden McDaniels,2026-12-21,vs PHX,32,13,4,0,1,1,1
 Jaime Jaquez Jr.,2026-10-21,@ WSH,31,22,7,2,0,0,1
 Jaime Jaquez Jr.,2026-10-23,vs CHI,35,19,11,5,0,0,2
 Jaime Jaquez Jr.,2026-10-24,@ PHI,27,21,8,4,0,0,2
@@ -1351,6 +1442,31 @@ Jaime Jaquez Jr.,2026-12-02,vs NY,21,4,3,3,0,0,0
 Jaime Jaquez Jr.,2026-12-06,@ UTAH,25,19,8,3,0,0,1
 Jaime Jaquez Jr.,2026-12-10,vs TOR,32,20,7,5,1,0,2
 Jaime Jaquez Jr.,2026-12-12,@ MEM,31,22,0,3,0,1,3
+Jakob Poeltl,2026-10-21,vs CHI,22,3,6,0,1,1,0
+Jakob Poeltl,2026-10-23,@ WSH,27,6,9,2,1,1,0
+Jakob Poeltl,2026-10-25,@ MIN,19,0,1,0,0,0,0
+Jakob Poeltl,2026-10-28,vs ORL,10,2,2,0,0,0,0
+Jakob Poeltl,2026-10-30,vs ORL,23,12,11,3,1,0,0
+Jakob Poeltl,2026-11-04,@ DEN,19,8,5,1,0,0,0
+Jakob Poeltl,2026-11-06,@ MIL,31,19,11,2,3,1,0
+Jakob Poeltl,2026-11-09,vs MEM,31,18,7,2,1,4,0
+Jakob Poeltl,2026-11-11,vs BOS,32,6,9,1,0,1,0
+Jakob Poeltl,2026-11-12,@ PHI,25,9,5,3,1,0,0
+Jakob Poeltl,2026-11-15,vs NY,17,11,5,1,1,0,0
+Jakob Poeltl,2026-11-17,vs NY,18,3,6,1,1,0,0
+Jakob Poeltl,2026-11-18,vs WSH,29,8,9,5,3,1,0
+Jakob Poeltl,2026-11-20,@ DET,32,10,9,3,0,2,0
+Jakob Poeltl,2026-11-23,vs MIL,28,15,10,3,1,1,0
+Jakob Poeltl,2026-11-27,vs BKN,35,17,9,2,3,0,0
+Jakob Poeltl,2026-11-29,vs DEN,27,6,7,3,2,2,0
+Jakob Poeltl,2026-12-01,@ HOU,28,11,8,2,0,1,0
+Jakob Poeltl,2026-12-02,@ SA,30,16,10,5,0,1,0
+Jakob Poeltl,2026-12-07,vs CHA,34,18,10,2,1,3,0
+Jakob Poeltl,2026-12-10,@ MIL,23,10,9,0,2,0,0
+Jakob Poeltl,2026-12-13,@ OKC,33,14,13,1,1,2,0
+Jakob Poeltl,2026-12-14,@ CHA,29,10,1,0,1,0,0
+Jakob Poeltl,2026-12-16,vs SA,30,24,4,1,1,1,0
+Jakob Poeltl,2026-12-18,vs GS,15,8,5,0,1,1,0
 Jalen Brunson,2026-10-20,vs PHI,34,21,5,3,0,0,1
 Jalen Brunson,2026-10-23,@ BOS,37,19,2,4,0,2,2
 Jalen Brunson,2026-10-25,vs ORL,32,28,3,4,2,1,1
@@ -1378,6 +1494,7 @@ Jalen Brunson,2026-12-10,@ CHA,37,22,1,5,2,0,1
 Jalen Brunson,2026-12-12,@ MIA,37,24,3,6,2,0,2
 Jalen Brunson,2026-12-14,@ HOU,36,17,3,3,0,2,1
 Jalen Brunson,2026-12-16,@ NO,39,25,1,12,0,0,1
+Jalen Brunson,2026-12-18,@ WSH,37,28,1,4,0,0,2
 Jalen Johnson,2026-10-21,@ ORL,28,20,14,6,0,0,0
 Jalen Johnson,2026-10-23,@ CHA,29,19,7,8,3,1,0
 Jalen Johnson,2026-10-24,vs HOU,38,26,9,16,2,0,2
@@ -1452,6 +1569,7 @@ James Harden,2026-12-15,vs SA,36,24,5,9,0,0,3
 James Harden,2026-12-16,@ ORL,33,26,4,7,3,0,4
 James Harden,2026-12-18,@ DET,36,13,7,7,1,3,3
 James Harden,2026-12-20,vs UTAH,34,22,4,8,0,0,2
+James Harden,2026-12-21,vs NY,35,17,2,7,1,1,3
 Jaylen Brown,2026-10-20,@ NY,35,19,8,6,1,1,2
 Jaylen Brown,2026-10-22,vs CLE,38,21,8,4,1,0,1
 Jaylen Brown,2026-10-24,vs MIL,35,27,3,5,3,0,3
@@ -1469,6 +1587,7 @@ Jaylen Brown,2026-11-16,@ BKN,33,31,13,4,1,1,3
 Jaylen Brown,2026-11-23,vs POR,29,20,2,4,2,0,1
 Jaylen Brown,2026-11-25,vs MIA,17,6,1,1,0,0,0
 Jaylen Brown,2026-12-17,vs DAL,25,6,3,2,0,0,0
+Jaylen Brown,2026-12-21,@ CHA,32,25,3,2,1,1,1
 Jayson Tatum,2026-10-20,@ DET,38,13,4,11,0,0,0
 Jayson Tatum,2026-10-23,vs NY,37,36,9,7,3,0,3
 Jayson Tatum,2026-10-26,vs CHI,28,23,7,6,1,0,2
@@ -1495,6 +1614,7 @@ Jayson Tatum,2026-12-11,vs SA,41,14,18,7,0,0,0
 Jayson Tatum,2026-12-13,@ BKN,38,36,6,11,1,0,5
 Jayson Tatum,2026-12-16,vs WSH,40,36,7,6,2,0,4
 Jayson Tatum,2026-12-18,vs UTAH,30,35,6,11,2,0,7
+Jayson Tatum,2026-12-20,vs DET,36,35,9,4,1,1,4
 Jeremiah Fears,2026-10-21,vs IND,21,8,3,1,0,0,1
 Jeremiah Fears,2026-10-23,@ UTAH,24,7,0,1,1,0,1
 Jeremiah Fears,2026-10-24,@ DEN,23,10,6,2,1,0,0
@@ -1523,6 +1643,9 @@ Jeremiah Fears,2026-12-10,@ BKN,24,4,2,2,0,0,0
 Jeremiah Fears,2026-12-13,@ SAC,23,12,5,4,0,1,2
 Jeremiah Fears,2026-12-14,@ LAL,30,14,1,5,0,1,2
 Jeremiah Fears,2026-12-16,vs NY,29,12,5,5,1,0,1
+Jeremiah Fears,2026-12-18,vs SAC,34,8,7,5,0,0,0
+Jeremiah Fears,2026-12-20,vs SA,37,12,3,2,0,0,2
+Jeremiah Fears,2026-12-21,vs MEM,36,16,3,5,6,1,0
 Joel Embiid,2026-10-20,@ NY,33,13,11,6,2,3,2
 Joel Embiid,2026-10-22,vs CLE,34,24,7,1,0,0,1
 Joel Embiid,2026-10-24,vs MIL,36,28,11,10,1,0,0
@@ -1620,6 +1743,7 @@ Josh Hart,2026-12-12,@ MIA,32,2,5,1,1,0,0
 Josh Hart,2026-12-14,@ HOU,27,4,7,9,1,0,0
 Josh Hart,2026-12-16,@ NO,35,18,4,2,0,0,5
 Josh Hart,2026-12-18,@ WSH,32,5,7,8,2,0,1
+Josh Hart,2026-12-21,@ CLE,35,9,8,4,2,1,2
 Jrue Holiday,2026-10-21,vs PHX,21,8,4,1,2,0,0
 Jrue Holiday,2026-10-23,@ SAC,26,12,1,8,1,1,3
 Jrue Holiday,2026-10-27,@ LAL,30,22,4,3,1,0,2
@@ -1697,6 +1821,7 @@ Julius Randle,2026-12-14,@ DET,35,25,11,1,0,0,3
 Julius Randle,2026-12-16,vs DAL,35,28,5,3,2,0,2
 Julius Randle,2026-12-18,vs ORL,37,24,9,3,0,0,3
 Julius Randle,2026-12-20,vs WSH,38,15,8,8,0,0,2
+Julius Randle,2026-12-21,vs POR,22,10,5,1,0,0,1
 Karl-Anthony Towns,2026-10-20,vs PHI,24,19,12,1,1,2,3
 Karl-Anthony Towns,2026-10-23,@ BOS,37,22,10,3,0,0,2
 Karl-Anthony Towns,2026-10-25,vs ORL,33,22,14,4,1,1,0
@@ -1723,6 +1848,7 @@ Karl-Anthony Towns,2026-12-12,@ MIA,31,15,15,1,0,1,0
 Karl-Anthony Towns,2026-12-14,@ HOU,28,17,13,2,0,0,0
 Karl-Anthony Towns,2026-12-16,@ NO,36,16,11,4,0,1,1
 Karl-Anthony Towns,2026-12-18,@ WSH,33,23,15,4,0,0,2
+Karl-Anthony Towns,2026-12-21,@ CLE,36,22,19,6,0,1,2
 Keegan Murray,2026-10-21,@ LAC,28,2,4,0,1,0,0
 Keegan Murray,2026-10-23,vs POR,26,12,2,1,1,0,0
 Keegan Murray,2026-11-08,vs MIA,23,10,1,2,2,1,0
@@ -1739,6 +1865,7 @@ Keegan Murray,2026-11-30,vs NO,34,14,7,1,0,1,1
 Keegan Murray,2026-12-02,@ PHX,30,6,5,3,2,1,0
 Keegan Murray,2026-12-06,@ DEN,36,17,6,2,1,1,5
 Keegan Murray,2026-12-10,vs MIN,38,15,9,2,2,1,2
+Keegan Murray,2026-12-16,@ OKC,12,0,0,0,0,0,0
 Kevin Durant,2026-10-21,vs DAL,37,30,6,3,1,1,2
 Kevin Durant,2026-10-23,@ SA,37,20,7,5,0,0,2
 Kevin Durant,2026-10-24,@ ATL,37,22,4,2,0,1,3
@@ -1767,6 +1894,33 @@ Kevin Durant,2026-12-13,@ CHI,38,26,3,6,1,1,1
 Kevin Durant,2026-12-14,vs NY,37,27,9,3,0,1,2
 Kevin Durant,2026-12-16,vs MIL,30,21,1,3,1,0,0
 Kevin Durant,2026-12-18,@ MEM,29,16,1,3,2,0,0
+Kevin Huerter,2026-10-20,vs BOS,18,3,3,2,0,0,1
+Kevin Huerter,2026-10-23,@ MIA,20,5,6,2,1,1,1
+Kevin Huerter,2026-10-25,@ PHI,26,9,3,2,1,0,1
+Kevin Huerter,2026-10-27,@ NY,16,7,1,0,1,1,1
+Kevin Huerter,2026-10-28,vs CHA,19,3,2,3,1,0,1
+Kevin Huerter,2026-10-30,@ BKN,24,8,1,3,1,0,2
+Kevin Huerter,2026-11-02,@ CHA,20,9,2,3,1,0,3
+Kevin Huerter,2026-11-04,vs PHI,20,8,0,0,0,2,2
+Kevin Huerter,2026-11-08,vs LAL,35,24,5,5,2,5,4
+Kevin Huerter,2026-11-09,vs WSH,33,12,2,3,1,1,0
+Kevin Huerter,2026-11-12,@ WSH,24,11,1,0,1,0,1
+Kevin Huerter,2026-11-14,@ MIA,38,20,4,7,1,3,2
+Kevin Huerter,2026-11-17,@ SA,36,9,7,1,0,0,0
+Kevin Huerter,2026-11-18,@ NO,36,11,1,7,1,1,1
+Kevin Huerter,2026-11-20,vs TOR,36,20,3,3,1,0,4
+Kevin Huerter,2026-11-22,@ ATL,30,2,3,1,1,0,0
+Kevin Huerter,2026-11-24,@ ORL,32,13,6,5,1,0,1
+Kevin Huerter,2026-11-27,vs MIL,24,6,2,5,0,2,0
+Kevin Huerter,2026-11-29,vs ORL,27,12,2,3,0,1,2
+Kevin Huerter,2026-12-02,vs MEM,26,6,8,5,0,0,0
+Kevin Huerter,2026-12-05,vs BOS,31,9,4,3,1,0,1
+Kevin Huerter,2026-12-10,@ PHI,31,9,7,3,1,0,1
+Kevin Huerter,2026-12-13,@ IND,25,10,1,2,0,2,2
+Kevin Huerter,2026-12-14,vs BKN,19,8,1,3,1,0,0
+Kevin Huerter,2026-12-16,vs PHX,22,10,3,3,2,0,1
+Kevin Huerter,2026-12-18,vs CLE,34,17,2,6,1,0,3
+Kevin Huerter,2026-12-20,@ BOS,29,15,2,6,2,1,3
 Keyonte George,2026-10-21,@ MEM,29,22,3,5,1,0,4
 Keyonte George,2026-10-23,vs NO,32,19,1,10,1,0,3
 Keyonte George,2026-10-25,vs LAL,33,24,9,10,1,0,2
@@ -1796,6 +1950,30 @@ Keyonte George,2026-12-14,vs MIN,38,25,2,8,0,0,3
 Keyonte George,2026-12-16,@ CHI,28,17,2,2,0,0,4
 Keyonte George,2026-12-18,@ BOS,27,9,1,5,1,0,0
 Keyonte George,2026-12-20,@ CLE,36,21,6,12,3,0,2
+Kyle Kuzma,2026-10-21,@ WSH,27,5,6,3,3,0,1
+Kyle Kuzma,2026-10-23,vs CHI,30,14,9,4,0,0,2
+Kyle Kuzma,2026-10-24,@ PHI,35,14,12,3,0,0,0
+Kyle Kuzma,2026-10-26,vs IND,29,17,7,3,0,0,4
+Kyle Kuzma,2026-10-28,vs HOU,18,4,6,1,1,0,0
+Kyle Kuzma,2026-10-31,vs CLE,23,14,3,3,1,0,2
+Kyle Kuzma,2026-11-02,@ MIN,22,2,2,3,1,0,0
+Kyle Kuzma,2026-11-04,@ BOS,27,6,5,4,1,0,1
+Kyle Kuzma,2026-11-06,vs TOR,32,13,4,3,2,0,1
+Kyle Kuzma,2026-11-08,vs BOS,31,27,4,0,1,1,6
+Kyle Kuzma,2026-11-10,@ NY,26,5,5,3,0,1,1
+Kyle Kuzma,2026-11-11,vs LAL,24,9,1,1,2,1,1
+Kyle Kuzma,2026-11-13,@ ORL,31,14,4,2,2,1,1
+Kyle Kuzma,2026-11-15,vs ATL,22,14,6,2,0,0,3
+Kyle Kuzma,2026-11-18,@ MIA,30,26,5,1,2,1,2
+Kyle Kuzma,2026-11-21,@ PHI,33,12,5,1,0,0,2
+Kyle Kuzma,2026-11-23,@ TOR,32,18,5,3,0,0,2
+Kyle Kuzma,2026-11-25,vs BKN,31,13,3,2,0,0,3
+Kyle Kuzma,2026-11-27,@ DET,30,11,3,3,0,1,3
+Kyle Kuzma,2026-11-30,vs SA,26,18,9,2,0,1,2
+Kyle Kuzma,2026-12-02,vs NY,30,23,8,4,0,2,3
+Kyle Kuzma,2026-12-06,@ UTAH,16,4,0,0,0,1,0
+Kyle Kuzma,2026-12-10,vs TOR,26,10,2,2,0,0,1
+Kyle Kuzma,2026-12-18,vs PHX,34,17,5,5,0,1,1
 Kyrie Irving,2026-10-21,@ HOU,24,15,4,2,1,0,1
 Kyrie Irving,2026-10-23,@ IND,25,24,1,3,1,1,5
 Kyrie Irving,2026-10-26,@ MIA,33,18,6,6,2,0,2
@@ -1845,6 +2023,7 @@ Kyshawn George,2026-12-14,@ BOS,31,5,9,4,1,0,0
 Kyshawn George,2026-12-16,@ BOS,29,9,2,1,4,0,0
 Kyshawn George,2026-12-18,vs NY,34,18,6,6,0,3,2
 Kyshawn George,2026-12-20,@ BKN,33,18,3,1,0,1,3
+Kyshawn George,2026-12-22,vs TOR,37,23,5,3,1,1,2
 LaMelo Ball,2026-10-21,@ MIA,29,21,2,6,2,0,5
 LaMelo Ball,2026-10-23,@ ORL,23,12,5,5,2,0,2
 LaMelo Ball,2026-10-25,vs TOR,17,15,1,8,2,0,4
@@ -1951,6 +2130,7 @@ Luka Doncic,2026-12-02,@ NO,38,45,12,11,5,1,7
 Luka Doncic,2026-12-06,@ OKC,37,27,10,8,1,0,3
 Luka Doncic,2026-12-16,@ MIN,35,42,4,4,0,0,8
 Luka Doncic,2026-12-18,@ MIN,37,42,8,11,1,0,6
+Luka Doncic,2026-12-21,vs IND,36,39,6,7,0,1,5
 Michael Porter Jr.,2026-10-21,vs CHA,34,26,7,1,3,0,5
 Michael Porter Jr.,2026-10-24,@ CLE,33,28,9,1,4,0,4
 Michael Porter Jr.,2026-10-25,vs IND,21,10,0,0,2,0,0
@@ -1977,6 +2157,8 @@ Michael Porter Jr.,2026-12-13,@ SAC,34,28,7,1,1,0,3
 Michael Porter Jr.,2026-12-14,@ LAL,33,13,2,1,1,1,3
 Michael Porter Jr.,2026-12-16,vs NY,31,15,5,1,0,1,3
 Michael Porter Jr.,2026-12-18,vs SAC,31,24,6,3,0,1,4
+Michael Porter Jr.,2026-12-20,vs SA,30,12,11,3,1,0,0
+Michael Porter Jr.,2026-12-21,vs MEM,31,11,10,4,1,0,2
 Moussa Diabate,2026-10-21,@ BKN,34,17,8,3,5,0,0
 Moussa Diabate,2026-10-23,vs ATL,21,5,8,1,1,1,0
 Moussa Diabate,2026-10-24,vs MIA,22,4,5,1,2,0,0
@@ -1998,6 +2180,27 @@ Moussa Diabate,2026-12-07,@ TOR,31,19,11,2,2,1,0
 Moussa Diabate,2026-12-10,vs NY,36,15,9,3,1,0,0
 Moussa Diabate,2026-12-12,@ WSH,30,11,10,1,2,1,0
 Moussa Diabate,2026-12-14,vs TOR,26,10,16,2,0,2,0
+Moussa Diabate,2026-12-16,vs LAC,25,10,10,0,0,0,0
+Moussa Diabate,2026-12-18,vs OKC,16,7,4,0,1,0,0
+Myles Turner,2026-10-21,@ WSH,32,11,5,3,0,1,2
+Myles Turner,2026-10-23,vs CHI,30,12,3,1,0,5,2
+Myles Turner,2026-10-24,@ PHI,20,0,5,1,0,1,0
+Myles Turner,2026-10-26,vs IND,28,6,9,4,1,4,0
+Myles Turner,2026-10-28,vs HOU,22,4,2,2,1,2,0
+Myles Turner,2026-10-31,vs CLE,24,10,7,2,1,2,1
+Myles Turner,2026-11-02,@ MIN,31,13,5,2,0,5,3
+Myles Turner,2026-11-04,@ BOS,36,12,9,6,2,2,4
+Myles Turner,2026-11-06,vs TOR,24,0,7,0,1,2,0
+Myles Turner,2026-11-08,vs BOS,24,3,6,7,0,1,0
+Myles Turner,2026-11-10,@ NY,27,3,3,2,0,1,1
+Myles Turner,2026-11-13,@ ORL,31,14,11,3,2,0,4
+Myles Turner,2026-11-15,vs ATL,23,8,7,1,0,1,1
+Myles Turner,2026-11-18,@ MIA,21,4,5,4,0,3,0
+Myles Turner,2026-11-21,@ PHI,26,5,6,5,1,4,1
+Myles Turner,2026-11-23,@ TOR,28,27,11,1,0,2,5
+Myles Turner,2026-11-25,vs BKN,26,3,6,2,1,3,1
+Myles Turner,2026-11-27,@ DET,29,7,12,1,0,2,1
+Myles Turner,2026-11-28,vs OKC,15,8,3,1,0,2,1
 Naz Reid,2026-10-21,@ BKN,33,20,11,7,0,0,4
 Naz Reid,2026-10-23,vs ATL,25,17,6,2,1,0,3
 Naz Reid,2026-10-24,vs MIA,37,23,9,0,0,2,5
@@ -2078,6 +2281,7 @@ Nikola Jokic,2026-12-12,@ UTAH,30,19,5,10,3,0,0
 Nikola Jokic,2026-12-15,@ POR,34,30,5,6,1,0,1
 Nikola Jokic,2026-12-17,vs ATL,39,29,11,9,2,1,2
 Nikola Jokic,2026-12-19,vs LAL,37,18,4,7,1,0,1
+Nikola Jokic,2026-12-21,@ LAC,29,13,8,12,2,0,1
 Norman Powell,2026-10-21,@ TOR,22,15,5,1,2,0,2
 Norman Powell,2026-10-23,@ MIL,33,25,4,1,0,0,2
 Norman Powell,2026-10-24,vs WSH,33,18,2,3,4,0,3
@@ -2143,6 +2347,8 @@ Onyeka Okongwu,2026-12-08,vs BOS,37,19,14,8,0,0,5
 Onyeka Okongwu,2026-12-12,@ POR,25,22,5,3,0,0,2
 Onyeka Okongwu,2026-12-14,@ PHX,28,18,5,2,1,2,4
 Onyeka Okongwu,2026-12-17,@ DEN,29,17,8,2,2,3,3
+Onyeka Okongwu,2026-12-19,vs ORL,26,9,8,3,0,0,1
+Onyeka Okongwu,2026-12-20,vs OKC,36,28,10,5,2,1,6
 P.J. Washington,2026-10-21,@ HOU,31,10,4,2,0,1,2
 P.J. Washington,2026-10-23,@ IND,33,20,13,0,0,3,2
 P.J. Washington,2026-10-24,vs SA,36,12,4,2,0,0,0
@@ -2194,6 +2400,7 @@ Pascal Siakam,2026-12-13,vs DET,30,19,5,3,2,2,2
 Pascal Siakam,2026-12-16,vs GS,23,14,2,2,0,1,1
 Pascal Siakam,2026-12-17,vs POR,36,18,1,3,0,1,1
 Pascal Siakam,2026-12-20,@ LAC,36,24,5,3,0,0,2
+Pascal Siakam,2026-12-21,@ LAL,36,22,5,2,0,1,2
 Paul George,2026-10-20,@ DET,31,38,5,3,5,0,7
 Paul George,2026-10-23,vs NY,34,15,7,2,2,0,3
 Paul George,2026-10-26,vs CHI,25,16,5,2,0,0,3
@@ -2216,6 +2423,8 @@ Paul George,2026-12-05,@ DET,34,16,10,3,0,0,0
 Paul George,2026-12-08,@ ATL,34,9,5,3,3,0,1
 Paul George,2026-12-11,vs SA,37,22,6,5,1,0,4
 Paul George,2026-12-14,vs WSH,25,10,3,6,1,0,2
+Paul George,2026-12-18,vs UTAH,22,23,1,1,3,0,5
+Paul George,2026-12-20,vs DET,32,30,4,2,1,0,6
 Pelle Larsson,2026-10-21,vs MIN,24,2,3,4,1,1,0
 Pelle Larsson,2026-10-23,vs DET,29,7,2,1,1,0,1
 Pelle Larsson,2026-10-24,@ CHA,36,15,7,4,1,0,1
@@ -2377,6 +2586,22 @@ Shai Gilgeous-Alexander,2026-12-13,vs TOR,36,32,1,4,2,0,0
 Shai Gilgeous-Alexander,2026-12-16,vs SAC,30,27,5,5,1,0,2
 Shai Gilgeous-Alexander,2026-12-18,@ CHA,35,20,2,4,2,2,2
 Shai Gilgeous-Alexander,2026-12-20,@ ATL,38,34,6,6,2,1,0
+Stephen Curry,2026-10-21,@ LAL,21,23,2,1,2,0,2
+Stephen Curry,2026-10-23,vs MEM,30,24,2,4,0,0,3
+Stephen Curry,2026-10-26,@ DEN,27,24,3,3,2,0,3
+Stephen Curry,2026-10-28,@ MIN,32,44,8,6,2,0,6
+Stephen Curry,2026-10-30,vs LAL,31,31,4,6,1,1,8
+Stephen Curry,2026-11-02,vs PHX,33,34,6,7,1,0,5
+Stephen Curry,2026-11-05,vs MIA,28,29,1,4,1,0,6
+Stephen Curry,2026-11-07,vs ORL,36,41,6,6,0,0,5
+Stephen Curry,2026-11-09,vs NO,21,25,5,2,0,0,4
+Stephen Curry,2026-11-11,@ HOU,6,3,0,0,0,0,1
+Stephen Curry,2026-12-07,@ NO,31,47,2,3,0,0,9
+Stephen Curry,2026-12-10,vs DEN,27,23,1,6,2,1,6
+Stephen Curry,2026-12-12,@ CLE,30,24,4,2,0,0,3
+Stephen Curry,2026-12-14,@ MEM,33,40,4,3,0,1,8
+Stephen Curry,2026-12-18,@ TOR,34,19,7,7,0,0,2
+Stephen Curry,2026-12-20,@ MIL,31,31,2,6,1,0,6
 Stephon Castle,2026-10-20,vs OKC,28,24,7,1,0,0,5
 Stephon Castle,2026-10-23,vs HOU,33,15,7,5,1,0,3
 Stephon Castle,2026-10-24,@ DAL,28,19,4,8,3,0,3
@@ -2406,6 +2631,8 @@ Stephon Castle,2026-12-13,vs LAC,40,17,6,6,2,1,1
 Stephon Castle,2026-12-15,@ CLE,36,23,6,14,2,0,3
 Stephon Castle,2026-12-16,@ TOR,28,21,2,8,1,1,0
 Stephon Castle,2026-12-18,vs CHI,36,15,4,10,3,1,2
+Stephon Castle,2026-12-20,@ NO,32,16,4,9,2,1,2
+Stephon Castle,2026-12-21,vs MIL,31,25,3,6,1,0,4
 Toumani Camara,2026-10-21,vs PHX,23,18,2,3,0,0,4
 Toumani Camara,2026-10-23,@ SAC,27,19,2,1,2,0,5
 Toumani Camara,2026-10-27,@ LAL,24,12,1,1,1,0,4
@@ -2463,6 +2690,7 @@ Trae Young,2026-12-14,@ BOS,31,17,3,6,0,0,2
 Trae Young,2026-12-16,@ BOS,36,17,2,12,1,0,0
 Trae Young,2026-12-18,vs NY,33,13,2,10,2,0,2
 Trae Young,2026-12-20,@ BKN,37,21,3,9,0,0,5
+Trae Young,2026-12-22,vs TOR,34,12,4,11,1,0,1
 Trey Murphy III,2026-10-21,vs IND,32,11,4,1,0,0,2
 Trey Murphy III,2026-10-23,@ UTAH,31,9,6,3,1,0,1
 Trey Murphy III,2026-10-24,@ DEN,37,26,6,4,1,0,4
@@ -2482,6 +2710,7 @@ Trey Murphy III,2026-12-10,@ BKN,34,22,5,2,1,0,5
 Trey Murphy III,2026-12-13,vs BOS,34,12,4,3,0,0,2
 Trey Murphy III,2026-12-16,vs DAL,33,19,5,3,0,1,4
 Trey Murphy III,2026-12-18,vs ORL,35,13,5,2,2,1,3
+Trey Murphy III,2026-12-20,vs WSH,33,22,0,2,2,0,5
 Tristan da Silva,2026-10-21,vs ATL,28,14,2,3,1,1,4
 Tristan da Silva,2026-10-23,vs MIN,29,5,3,1,1,0,1
 Tristan da Silva,2026-10-25,@ NY,27,19,2,2,0,1,5
@@ -2550,6 +2779,14 @@ Tyler Herro,2026-12-10,vs TOR,38,25,5,7,0,0,5
 Tyler Herro,2026-12-12,@ MEM,32,17,1,4,1,0,3
 Tyler Herro,2026-12-14,@ DAL,27,8,2,5,0,0,2
 Tyler Herro,2026-12-16,@ HOU,28,15,2,1,0,1,3
+Tyrese Haliburton,2026-10-21,@ NO,34,23,2,12,1,0,2
+Tyrese Haliburton,2026-10-23,vs DAL,32,18,6,7,1,2,0
+Tyrese Haliburton,2026-10-25,@ BKN,31,24,4,10,2,0,4
+Tyrese Haliburton,2026-10-26,@ MIL,35,22,6,9,1,1,4
+Tyrese Haliburton,2026-12-01,@ CLE,16,12,2,6,0,0,2
+Tyrese Haliburton,2026-12-07,vs MIA,21,33,3,4,1,1,6
+Tyrese Haliburton,2026-12-10,@ WSH,26,14,2,8,0,1,2
+Tyrese Haliburton,2026-12-16,vs GS,19,13,2,7,0,1,2
 Tyrese Maxey,2026-10-20,@ NY,40,28,4,5,3,3,2
 Tyrese Maxey,2026-10-22,vs CLE,42,32,3,6,2,0,2
 Tyrese Maxey,2026-10-24,vs MIL,36,26,4,4,0,0,4
@@ -2577,6 +2814,7 @@ Tyrese Maxey,2026-12-10,vs DET,33,19,4,4,0,2,0
 Tyrese Maxey,2026-12-12,vs ORL,34,29,1,2,3,1,0
 Tyrese Maxey,2026-12-14,@ ORL,31,15,3,2,0,1,1
 Tyrese Maxey,2026-12-17,vs DAL,33,31,2,4,0,0,5
+Tyrese Maxey,2026-12-21,@ CHA,36,18,1,3,0,2,1
 VJ Edgecombe,2026-10-20,@ NY,35,9,4,1,1,0,0
 VJ Edgecombe,2026-10-22,vs CLE,33,11,7,6,3,0,1
 VJ Edgecombe,2026-10-24,vs MIL,30,17,13,2,1,2,5
@@ -2660,6 +2898,7 @@ Walker Kessler,2026-12-14,vs NO,34,10,10,2,2,6,0
 Walker Kessler,2026-12-16,@ MIN,34,7,12,4,0,4,0
 Walker Kessler,2026-12-18,@ MIN,30,12,8,3,0,2,0
 Walker Kessler,2026-12-19,@ DEN,35,12,13,0,1,3,0
+Walker Kessler,2026-12-21,vs IND,34,17,20,3,0,3,0
 Wendell Carter Jr.,2026-10-21,vs ATL,31,22,7,0,2,0,1
 Wendell Carter Jr.,2026-10-23,vs MIN,29,20,9,1,0,2,3
 Wendell Carter Jr.,2026-10-25,@ NY,33,9,10,2,1,1,0
@@ -2686,6 +2925,7 @@ Wendell Carter Jr.,2026-12-12,@ PHI,31,6,10,1,0,1,0
 Wendell Carter Jr.,2026-12-14,vs PHI,26,7,7,0,1,0,1
 Wendell Carter Jr.,2026-12-16,vs CLE,21,11,8,0,0,0,3
 Wendell Carter Jr.,2026-12-19,@ ATL,35,7,10,2,1,0,1
+Wendell Carter Jr.,2026-12-21,vs SAC,26,15,7,2,0,2,0
 Yaxel Lendeborg,2026-10-21,@ LAL,29,12,3,2,1,0,1
 Yaxel Lendeborg,2026-10-23,vs MEM,37,18,13,6,3,0,1
 Yaxel Lendeborg,2026-10-24,@ PHX,36,26,9,5,0,1,6
@@ -2714,6 +2954,7 @@ Yaxel Lendeborg,2026-12-14,@ MEM,33,12,8,3,0,0,2
 Yaxel Lendeborg,2026-12-16,@ IND,29,15,5,4,0,0,1
 Yaxel Lendeborg,2026-12-18,@ TOR,29,6,2,6,0,2,0
 Yaxel Lendeborg,2026-12-20,@ MIL,34,26,6,4,0,2,2
+Yaxel Lendeborg,2026-12-21,@ MIL,34,26,6,4,0,2,2
 Zach LaVine,2026-10-21,@ LAC,34,28,4,4,0,0,3
 Zach LaVine,2026-10-23,vs POR,39,22,5,1,2,1,3
 Zach LaVine,2026-10-25,vs MEM,40,37,2,5,2,0,3
@@ -2734,6 +2975,7 @@ Zach LaVine,2026-12-13,vs NO,32,20,8,3,1,1,3
 Zach LaVine,2026-12-16,@ OKC,29,14,3,2,2,0,4
 Zach LaVine,2026-12-18,@ NO,27,24,2,0,0,0,5
 Zach LaVine,2026-12-20,@ MIA,34,19,4,3,2,2,3
+Zach LaVine,2026-12-21,@ ORL,18,7,1,2,0,1,1
 Zion Williamson,2026-10-21,vs IND,32,22,3,3,3,0,2
 Zion Williamson,2026-10-23,@ UTAH,33,23,5,2,3,0,0
 Zion Williamson,2026-10-24,@ DEN,33,17,1,2,2,2,0
@@ -2760,4 +3002,5 @@ Zion Williamson,2026-12-13,@ SAC,35,23,3,3,0,3,0
 Zion Williamson,2026-12-14,@ LAL,34,24,5,3,0,2,2
 Zion Williamson,2026-12-16,vs NY,36,28,5,2,0,1,0
 Zion Williamson,2026-12-18,vs SAC,36,20,6,3,0,0,0
-Jalen Brunson,2026-12-18,@ WSH,37,28,1,4,0,0,2
+Zion Williamson,2026-12-20,vs SA,40,17,4,3,1,2,1
+Zion Williamson,2026-12-21,vs MEM,29,8,3,0,3,1,0
