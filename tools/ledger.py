@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Pick ledger: log the board's picks before games, grade them after.
-  python3 tools/ledger.py log YYYY-MM-DD     add that day's picks (uses only games before that date)
+  python3 tools/ledger.py log YYYY-MM-DD [nba|nfl]     add that day's picks (uses only games before that date)
   python3 tools/ledger.py grade              fill in results for logged picks once box scores are in data/
   python3 tools/ledger.py summary            print the running record
 Reads/writes data/ledger.csv. Same rules as the Today and Long shots tabs."""
@@ -47,10 +47,10 @@ def load_ledger():
 def save_ledger(rows):
     with open(os.path.join(D,'ledger.csv'),'w',newline='',encoding='utf-8') as h:
         w=csv.DictWriter(h,FIELDS);w.writeheader();[w.writerow({k:r.get(k,'') for k in FIELDS}) for r in rows]
-def log(day):
+def log(day,only=None):
     sch=[r for r in rd('schedule.csv') if r['date']==day]
     rows=load_ledger();have={(r['date'],r['sport'],r['kind']) for r in rows}
-    for sp in ('nba','nfl'):
+    for sp in ((only,) if only else ('nba','nfl')):
         teams={r['team'] for r in sch if r['sport']==sp}
         if not teams:continue
         pl={key(r['player']):r for r in rd(sp+'_players.csv')}
@@ -123,6 +123,6 @@ def summary():
             if g:print(kind,sp,'n=%d predicted %.1f%% actual %.1f%%'%(len(g),100*sum(float(r['chance']) for r in g)/len(g),100*sum(int(r['result']) for r in g)/len(g)))
 if __name__=='__main__':
     c=sys.argv[1] if len(sys.argv)>1 else ''
-    if c=='log':log(sys.argv[2])
+    if c=='log':log(sys.argv[2],sys.argv[3] if len(sys.argv)>3 else None)
     elif c=='grade':grade()
     else:summary()
