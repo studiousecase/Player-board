@@ -7,8 +7,8 @@ Reads/writes data/ledger.csv. Same rules as the Today and Long shots tabs."""
 import csv,math,sys,os,re,unicodedata,collections
 D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','data')
 CFG={'nba':{'pts':dict(label='Points',a=.056,ls=5,st=1),'reb':dict(label='Rebounds',a=.035,ls=2,st=1),'ast':dict(label='Assists',a=.08,ls=2,st=1),'tpm':dict(label='3-pointers made',a=.08,ls=1,st=1),'stl':dict(label='Steals',a=.15,ls=1,st=1),'blk':dict(label='Blocks',a=.12,ls=1,st=1)},
-'nfl':{'rec_yds':dict(label='Receiving yards',tot=1,cv=.72,st=5),'rec':dict(label='Receptions',tot=1,a=.06,st=1),'rec_tgt':dict(label='Targets',tot=1,a=.05,st=1),'rush_yds':dict(label='Rushing yards',tot=1,cv=.65,st=5),'rush_att':dict(label='Rushing attempts',tot=1,a=.03,st=1),'pass_yds':dict(label='Passing yards',tot=1,cv=.3,st=10)}}
-MM={'nba':{'pts':10,'reb':4,'ast':2,'tpm':1,'stl':1,'blk':1},'nfl':{'rec_yds':30,'rec':3,'rec_tgt':4,'rush_yds':40,'rush_att':10,'pass_yds':150}}
+'nfl':{'rec_yds':dict(label='Receiving yards',tot=1,cv=.72,st=5),'rec':dict(label='Receptions',tot=1,a=.06,st=1),'rush_yds':dict(label='Rushing yards',tot=1,cv=.65,st=5),'rush_att':dict(label='Rushing attempts',tot=1,a=.03,st=1),'pass_yds':dict(label='Passing yards',tot=1,cv=.3,st=10)}}
+MM={'nba':{'pts':10,'reb':4,'ast':2,'tpm':1,'stl':1,'blk':1},'nfl':{'rec_yds':30,'rec':3,'rush_yds':40,'rush_att':10,'pass_yds':150}}
 RANK={'Out':0,'Doubtful':1,'Questionable':2,'Probable':3,'Available':4}
 FIELDS=['date','sport','kind','player','team','stat','mark','chance','status','result','actual']
 def key(s):
