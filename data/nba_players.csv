@@ -2,20 +2,20 @@ player,team,pos,gp,mpg,pts,reb,ast,stl,blk,tpm,tpa,tov,src
 Luka Doncic,LAL,PG,24,36.4,36.5,6.7,7.8,1.7,0.5,4.8,13.4,4.8,BR
 Anthony Edwards,MIN,SG,4,33.8,33.2,4.8,3.5,2.0,0.8,4.5,11.3,3.5,BR
 Victor Wembanyama,SAS,C,28,31.7,31.9,12.5,3.1,1.3,3.8,2.1,6.3,2.2,BR
-Shai Gilgeous-Alexander,OKC,PG,27,34.3,30.9,4.2,5.2,0.9,0.9,2.2,6.1,2.0,BR
+Shai Gilgeous-Alexander,OKC,PG,28,34.4,30.9,4.1,5.1,1.0,0.9,2.1,6.0,2.0,BR
 Stephen Curry,GSW,PG,16,28.0,28.9,3.6,4.1,0.8,0.2,4.8,9.9,1.9,BR
 Scottie Barnes,TOR,PF,20,35.0,28.1,6.8,5.6,1.6,1.2,0.9,3.2,2.8,BR
 Jayson Tatum,BOS,SF,26,35.0,27.7,7.2,6.9,1.0,0.6,3.2,8.8,3.5,BR
 Giannis Antetokounmpo,MIA,PF,27,32.2,27.4,12.7,5.3,1.0,1.4,0.5,2.0,3.1,BR
-Cooper Flagg,DAL,SF,26,35.0,26.6,6.8,7.7,2.2,1.0,1.5,5.0,3.5,BR
+Cooper Flagg,DAL,SF,27,35.1,26.7,6.9,7.7,2.1,1.0,1.6,5.1,3.5,BR
 Devin Booker,PHX,SG,29,35.3,26.5,3.1,5.1,1.0,0.2,2.2,6.3,2.5,BR
 Jamal Murray,DEN,PG,26,36.0,25.6,4.4,5.5,1.3,1.0,3.0,7.1,2.4,BR
 Jalen Brunson,NYK,PG,28,35.3,25.4,2.9,6.0,0.8,0.3,2.4,6.9,2.1,BR
 Austin Reaves,LAL,SG,23,36.3,25.4,4.0,5.2,1.0,0.3,2.5,6.9,3.2,BR
 Donovan Mitchell,CLE,SG,29,34.1,25.1,4.3,5.2,1.6,0.4,2.6,7.4,2.8,BR
 Franz Wagner,ORL,SF,23,35.6,24.7,6.8,7.7,1.1,0.4,1.1,4.5,3.7,BR
-Anthony Davis,WAS,PF,25,34.6,24.7,11.1,2.6,1.2,1.5,0.6,2.0,1.8,BR
-Darius Acuff Jr.,SAC,PG,28,36.5,24.5,3.5,7.2,0.8,0.3,2.8,8.8,3.3,BR
+Anthony Davis,WAS,PF,26,34.6,24.3,11.3,2.5,1.2,1.6,0.6,1.9,1.8,BR
+Darius Acuff Jr.,SAC,PG,28,36.5,24.5,3.5,7.1,0.8,0.3,2.8,8.8,3.3,BR
 Paolo Banchero,ORL,PF,2,33.5,24.5,6.5,7.5,1.0,0.0,1.5,3.0,4.0,BR
 Tyrese Maxey,PHI,PG,28,35.1,24.3,3.2,5.2,1.1,0.5,2.1,6.5,1.8,BR
 Cade Cunningham,DET,PG,15,34.8,24.2,5.1,8.3,1.3,0.9,1.9,6.1,3.3,BR
@@ -38,7 +38,7 @@ Michael Porter Jr.,BKN,SF,22,33.9,20.3,7.0,1.9,1.1,0.3,3.4,8.4,2.2,BR
 Joel Embiid,PHI,C,21,31.9,20.1,8.8,4.3,1.1,1.0,0.5,2.9,2.8,BR
 Bam Adebayo,MIA,C,29,33.5,20.1,8.7,3.3,1.7,0.7,1.0,3.4,1.6,BR
 Tyrese Haliburton,IND,PG,8,26.6,19.9,3.4,7.9,0.8,0.8,2.8,6.4,2.0,BR
-RJ Barrett,TOR,SF,19,33.5,19.8,6.1,4.2,0.6,0.4,1.4,5.2,2.2,BR
+RJ Barrett,TOR,SF,20,33.5,19.3,6.1,4.2,0.6,0.4,1.4,5.1,2.3,BR
 Jalen Johnson,ATL,PF,21,33.0,19.7,8.9,6.2,0.8,0.5,0.9,3.9,3.3,BR
 Zach LaVine,SAC,SG,21,31.8,19.5,3.7,2.5,1.0,0.6,2.8,6.7,2.2,BR
 Darius Garland,LAC,PG,27,32.2,19.5,2.1,7.0,0.7,0.2,2.3,6.3,3.8,BR
@@ -51,25 +51,25 @@ James Harden,CLE,PG,28,33.8,19.0,4.6,6.6,0.9,0.5,2.9,7.1,3.0,BR
 Brandon Miller,CHA,SF,26,31.4,18.9,4.7,3.0,0.9,0.7,2.6,9.3,2.4,BR
 Caleb Wilson,CHI,PF,10,30.8,18.9,6.2,1.9,1.8,0.9,2.3,7.1,2.7,BR
 Paul George,BOS,PF,23,30.0,18.9,4.9,3.8,1.9,0.3,3.1,7.7,2.7,BR
-Yaxel Lendeborg,GSW,SF,28,31.9,18.8,7.2,4.0,0.9,0.8,1.8,5.1,3.0,BR
+Yaxel Lendeborg,GSW,SF,29,32.0,18.6,7.1,4.1,0.9,0.8,1.7,5.1,2.9,BR
 Coby White,CHA,PG,20,26.2,18.7,2.6,4.3,0.8,0.3,2.6,7.1,2.8,BR
 Ja Morant,POR,PG,14,29.9,18.2,2.9,5.4,1.0,0.1,1.7,4.7,2.9,BR
 Ayo Dosunmu,MIN,SG,30,33.0,18.1,4.2,3.5,1.2,0.4,2.1,5.0,2.2,BR
 Stephon Castle,SAS,SG,30,31.5,18.0,5.3,6.9,1.2,0.5,2.4,6.2,2.7,BR
 LeBron James,PHI,PF,23,32.9,17.8,6.4,6.5,1.0,0.6,1.8,4.4,2.4,BR
 Cedric Coward,MEM,SG,30,29.7,17.7,8.0,3.5,1.3,0.5,2.6,6.5,2.5,BR
-Trae Young,WAS,PG,29,34.1,17.4,2.6,8.9,1.1,0.2,2.4,6.6,2.8,BR
+Trae Young,WAS,PG,30,34.1,17.3,2.6,9.0,1.1,0.2,2.3,6.6,2.8,BR
 Dillon Brooks,PHX,SF,27,29.1,17.3,3.4,2.3,0.6,0.1,2.0,4.7,1.7,BR
 Jaden McDaniels,MIN,PF,29,34.2,17.3,6.6,3.8,1.4,0.9,1.6,4.1,2.4,BR
 Trey Murphy III,NOP,SF,16,32.9,17.3,4.8,2.8,1.6,0.3,2.5,6.8,1.6,BR
 Ajay Mitchell,OKC,SG,25,28.9,17.2,3.5,4.0,1.0,0.3,1.0,3.1,1.7,BR
-Immanuel Quickley,TOR,PG,25,32.4,17.2,3.8,7.2,0.8,0.0,2.5,7.4,1.6,BR
+Immanuel Quickley,TOR,PG,26,32.6,18.0,3.7,7.2,0.8,0.0,2.6,7.6,1.5,BR
 Lauri Markkanen,UTA,PF,14,30.1,17.1,6.2,1.8,0.6,0.6,3.2,9.0,1.6,BR
-Kyshawn George,WAS,SG,29,33.6,17.1,4.8,4.3,1.0,1.3,2.4,6.1,2.7,BR
+Kyshawn George,WAS,SG,30,33.7,17.3,4.8,4.2,1.0,1.2,2.4,6.1,2.8,BR
 Naz Reid,CHA,C,28,33.2,17.0,8.6,2.5,0.9,0.6,2.3,6.8,2.9,BR
-AJ Dybantsa,WAS,SF,25,34.6,16.8,7.4,3.1,1.0,0.4,1.1,3.8,2.4,BR
+AJ Dybantsa,WAS,SF,26,34.6,17.1,7.4,3.2,1.0,0.5,1.1,3.8,2.4,BR
 Amen Thompson,HOU,SF,28,32.6,16.6,7.0,3.2,0.9,0.6,0.6,1.4,1.7,BR
-Brandin Podziemski,GSW,SG,26,33.1,16.6,4.9,3.8,1.0,0.3,2.7,6.8,2.0,BR
+Brandin Podziemski,GSW,SG,27,33.1,17.0,4.9,4.1,1.0,0.3,2.9,6.9,1.9,BR
 Evan Mobley,CLE,PF,19,32.4,16.5,7.9,3.3,0.5,0.9,1.8,3.9,1.7,BR
 Brandon Ingram,LAC,SF,12,29.2,16.3,4.8,4.0,0.9,0.6,1.3,4.2,3.0,BR
 OG Anunoby,NYK,PF,23,33.6,16.3,5.6,2.2,1.2,0.8,2.2,6.5,1.7,BR
@@ -78,10 +78,10 @@ Jalen Green,NOP,SG,8,30.5,16.0,3.9,3.9,1.3,0.5,1.9,6.1,1.5,BR
 Matas Buzelis,CHI,SF,29,28.2,15.8,4.8,2.0,0.4,1.1,2.1,5.7,2.1,BR
 Darryn Peterson,UTA,SG,27,30.6,15.6,4.0,3.9,1.2,0.9,1.6,5.3,2.0,BR
 Davion Mitchell,MIA,PG,28,35.2,15.4,2.6,8.9,1.1,0.5,2.0,5.0,2.8,BR
-Duncan Robinson,DET,SF,21,30.1,15.4,2.0,2.3,1.1,0.2,3.3,8.4,1.0,BR
-Daniss Jenkins,DET,PG,28,31.6,15.3,3.3,4.4,1.0,0.1,2.4,5.9,2.0,BR
+Duncan Robinson,DET,SF,22,30.2,15.7,2.1,2.3,1.1,0.2,3.4,8.4,1.1,BR
+Daniss Jenkins,DET,PG,29,31.8,15.5,3.3,4.4,0.9,0.1,2.5,6.0,1.9,BR
 Miles Bridges,PHX,PF,29,29.8,15.3,6.6,2.8,1.0,0.5,1.8,5.1,1.1,BR
-Jared McCain,OKC,SG,28,28.6,15.3,2.9,1.7,0.8,0.2,2.4,6.9,1.3,BR
+Jared McCain,OKC,SG,29,28.7,15.3,2.9,1.7,0.8,0.2,2.4,7.0,1.3,BR
 Jabari Smith Jr.,HOU,PF,29,31.6,15.1,6.4,1.9,0.6,0.8,2.1,5.4,0.9,BR
 De'Andre Hunter,SAC,SF,26,34.2,15.0,4.7,2.1,0.6,0.3,2.2,5.3,1.6,BR
 Mikel Brown Jr.,BKN,PG,24,26.4,15.0,2.4,3.8,0.8,0.1,2.7,6.6,2.1,BR
@@ -102,7 +102,7 @@ Cam Spencer,MEM,PG,31,26.0,13.8,3.4,5.9,1.1,0.2,2.2,4.6,2.0,BR
 Aaron Wiggins,ATL,SG,26,25.7,13.7,3.3,2.2,0.9,0.3,2.7,6.8,1.6,BR
 Payton Pritchard,BOS,PG,26,28.5,13.7,2.8,4.3,0.7,0.1,2.3,6.4,1.4,BR
 Terrence Shannon Jr.,MIN,SG,23,24.8,13.7,3.0,3.0,0.5,0.0,1.5,3.7,1.7,BR
-Isaiah Joe,DET,SG,17,26.2,13.6,2.5,2.9,1.4,0.2,2.7,7.4,1.2,BR
+Isaiah Joe,DET,SG,18,26.4,13.7,2.3,3.2,1.3,0.2,2.8,7.3,1.1,BR
 Jrue Holiday,POR,PG,24,28.3,13.6,4.0,4.7,1.4,0.3,2.3,5.9,2.1,BR
 Derrick White,BOS,PG,27,30.4,13.6,3.3,5.2,1.1,0.6,2.1,6.0,1.6,BR
 Andrew Nembhard,IND,SG,25,32.7,13.4,2.6,7.6,0.8,0.2,1.9,5.2,2.6,BR
@@ -122,7 +122,7 @@ Quentin Grimes,LAL,SG,27,29.3,12.7,3.0,3.0,0.7,0.3,1.9,4.7,1.7,BR
 Kyle Kuzma,MIL,PF,25,27.6,12.7,4.9,2.5,0.7,0.4,1.7,5.1,1.5,BR
 Fred VanVleet,HOU,PG,24,29.6,12.7,2.7,5.8,1.5,0.4,2.7,7.3,1.0,BR
 Ryan Rollins,MIL,PG,29,25.8,12.6,4.2,4.3,1.3,0.3,1.8,5.0,2.4,BR
-John Collins,DET,PF,28,26.1,12.5,5.7,1.0,0.7,0.8,1.7,3.9,1.5,BR
+John Collins,DET,PF,29,26.2,12.7,5.7,1.0,0.7,0.9,1.7,3.9,1.6,BR
 Christian Braun,DEN,SG,26,32.5,12.4,4.5,2.6,1.6,0.3,1.5,4.2,1.2,BR
 Devin Vassell,SAS,SG,28,31.4,12.3,3.8,3.0,1.7,0.5,1.8,5.3,0.8,BR
 Brayden Burries,MIL,SG,31,24.7,12.3,5.6,2.8,1.1,0.1,1.2,3.8,1.4,BR
@@ -131,37 +131,37 @@ Wendell Carter Jr.,ORL,C,27,31.4,12.0,8.7,1.4,0.9,0.8,0.9,2.7,1.4,BR
 Ivica Zubac,IND,C,24,25.9,11.8,10.3,1.9,0.2,0.5,0.0,0.0,1.6,BR
 Scoot Henderson,POR,PG,29,25.3,11.8,2.7,2.0,0.7,0.2,1.6,5.4,1.9,BR
 Landry Shamet,NYK,SG,27,28.4,11.6,2.4,1.9,0.6,0.1,2.6,5.7,0.9,BR
-Ja'Kobe Walter,TOR,SG,28,31.4,11.5,3.9,2.1,1.1,0.2,2.2,6.3,0.9,BR
-Ausar Thompson,DET,SF,27,30.0,11.4,8.6,5.6,1.5,1.1,0.0,0.2,2.3,BR
+Ja'Kobe Walter,TOR,SG,29,31.3,11.3,3.9,2.1,1.1,0.2,2.1,6.2,0.9,BR
+Ausar Thompson,DET,SF,28,30.0,11.5,8.5,5.9,1.5,1.1,0.0,0.2,2.2,BR
 Peyton Watson,CLE,SF,25,27.2,11.3,4.2,2.0,0.9,1.4,1.2,4.0,1.6,BR
 Mikal Bridges,NYK,SF,29,29.9,11.2,3.8,2.9,1.1,0.6,1.6,4.9,1.3,BR
 Pelle Larsson,MIA,SG,25,28.1,11.2,3.4,3.0,1.0,0.1,1.2,3.2,1.9,BR
 Donovan Clingan,POR,C,29,27.4,11.1,10.9,2.1,0.6,2.0,0.8,2.2,1.3,BR
-Paul Reed,DET,C,22,24.9,11.0,6.8,2.0,1.3,0.9,0.4,0.8,1.4,BR
+Paul Reed,DET,C,23,24.7,11.0,6.8,2.0,1.3,0.9,0.3,0.8,1.4,BR
 Keegan Murray,SAC,PF,17,30.6,10.8,4.6,1.5,0.9,0.6,1.2,4.2,1.2,BR
 Derrick Jones Jr.,LAC,SF,24,27.8,10.8,4.4,1.1,1.1,0.8,1.5,3.5,1.1,BR
-Collin Murray-Boyles,TOR,PF,22,24.0,10.8,5.3,2.0,1.6,1.4,0.5,1.7,1.8,BR
+Collin Murray-Boyles,TOR,PF,23,24.5,11.3,5.5,2.0,1.7,1.4,0.5,1.7,1.7,BR
 Tari Eason,HOU,PF,29,24.1,10.7,5.8,1.7,1.0,1.0,1.2,3.3,1.4,BR
 Josh Giddey,CHI,PG,27,28.8,10.6,6.6,8.9,0.5,0.5,1.1,4.0,3.1,BR
 Julian Champagnie,SAS,SF,31,28.6,10.6,4.8,1.6,0.7,0.5,2.6,7.1,0.7,BR
 Jakob Poeltl,TOR,C,25,26.0,10.6,7.2,1.7,1.0,0.9,0.0,0.0,1.4,BR
 Collin Gillespie,PHX,PG,25,25.6,10.4,3.3,3.9,1.4,0.1,2.3,6.2,1.7,BR
-Alex Sarr,WAS,C,28,26.3,10.4,6.2,1.6,0.7,1.4,1.2,3.5,1.1,BR
-Kevin Huerter,DET,SG,27,27.0,10.2,3.0,3.2,0.9,0.7,1.4,4.4,1.7,BR
+Alex Sarr,WAS,C,29,26.3,10.5,6.1,1.6,0.7,1.4,1.2,3.4,1.1,BR
+Kevin Huerter,DET,SG,28,27.0,10.1,3.0,3.1,0.9,0.7,1.4,4.3,1.6,BR
 Jaylen Wells,MEM,SG,31,25.1,10.0,3.4,1.2,0.7,0.2,1.8,4.7,0.6,BR
 Aaron Gordon,DEN,PF,23,28.2,10.0,4.9,2.4,0.8,0.5,0.9,3.3,1.0,BR
 Moussa Diabate,CHA,C,25,29.6,9.8,10.2,2.2,1.1,0.9,0.0,0.0,1.8,BR
 Luguentz Dort,ATL,PF,26,25.5,9.7,3.2,1.3,1.3,0.2,1.6,4.8,0.9,BR
 Dyson Daniels,ATL,SF,28,32.5,9.3,8.3,5.9,2.9,0.4,0.3,1.7,1.5,BR
-Zaccharie Risacher,DAL,SF,27,24.2,9.3,4.4,1.1,1.0,0.8,1.0,3.4,0.9,BR
+Zaccharie Risacher,DAL,SF,28,24.4,9.6,4.3,1.2,1.0,0.9,1.0,3.4,0.9,BR
 Day'Ron Sharpe,BKN,C,28,25.8,9.1,8.0,3.9,1.2,1.2,0.3,0.9,1.6,BR
-Danny Wolf,BKN,SG,19,24.0,9.1,5.7,2.2,0.5,0.5,2.1,4.5,1.5,BR
+Danny Wolf,BKN,SG,24,24.0,9.1,5.7,2.2,0.5,0.5,2.1,4.5,1.5,BR
 Rudy Gobert,MIN,C,28,30.4,9.0,10.2,2.2,0.6,1.0,0.0,0.1,1.1,BR
 Sam Merrill,CLE,SG,24,24.9,8.9,2.7,2.2,1.1,0.3,2.1,5.2,0.5,BR
 Kingston Flemings,ATL,PG,24,25.8,8.8,3.1,5.1,0.7,0.3,0.6,2.0,2.2,BR
 Andrew Wiggins,MIA,SF,25,24.4,8.7,2.8,1.5,0.8,0.7,1.2,3.8,0.8,BR
 Josh Hart,NYK,SF,24,31.5,8.1,6.5,4.6,1.3,0.3,1.5,4.7,1.5,BR
-Isaiah Hartenstein,OKC,C,26,26.8,8.0,11.1,3.5,1.0,0.5,0.0,0.2,1.8,BR
+Isaiah Hartenstein,OKC,C,27,27.1,8.4,11.1,3.5,0.9,0.5,0.1,0.3,1.9,BR
 Max Strus,LAC,SF,22,24.5,8.0,4.1,2.7,0.6,0.0,2.0,5.5,1.1,BR
 Dennis Schroder,CHA,PG,17,24.1,7.9,2.7,4.0,0.6,0.1,0.7,2.9,2.1,BR
 Myles Turner,MIL,C,19,26.2,7.9,6.4,2.5,0.5,2.3,1.4,4.4,2.1,BR
@@ -173,8 +173,8 @@ Jake LaRavia,LAL,PF,28,26.8,7.0,4.4,2.0,1.3,0.5,1.0,2.5,1.0,BR
 Kris Dunn,LAC,SG,24,24.0,6.4,3.9,3.7,1.7,0.4,0.6,2.0,1.5,BR
 Kentavious Caldwell-Pope,PHI,SF,27,24.3,6.3,2.5,1.5,0.8,0.3,1.4,3.2,0.6,BR
 Herbert Jones,NOP,SF,25,24.9,6.0,2.9,1.6,1.3,0.3,1.0,3.2,1.3,BR
-Dean Wade,PHI,PF,15,26.6,4.7,4.4,1.7,1.1,0.5,0.9,2.7,0.3,BR
+Dean Wade,PHI,PF,17,26.1,4.6,4.2,1.8,1.1,0.5,1.0,2.6,0.4,BR
 Draymond Green,GSW,PF,21,25.9,4.1,4.6,6.0,0.9,0.7,0.6,2.0,2.7,BR
 Aday Mara,OKC,C,20,,,,,,1.7,,,,FTA
-Daniel Gafford,DAL,C,24,,,,,,1.6,,,,FTA
+Daniel Gafford,DAL,C,28,24.2,10.5,6.4,2.1,1.0,1.5,0.4,0.4,1.4,BR
 Joan Beringer,MIN,C,25,,,,,,1.4,,,,FTA
