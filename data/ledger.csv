@@ -9,8 +9,8 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,top,Devin Booker,PHX,ast,2,0.9209,Not listed,,
 2026-12-23,nba,top,Austin Reaves,LAL,pts,15,0.918,Not listed,,
 2026-12-23,nba,top,Donovan Mitchell,CLE,tpm,1,0.9178,Not listed,,
-2026-12-23,nba,top,Jayson Tatum,BOS,reb,4,0.9172,Not listed,,
-2026-12-23,nba,top,Luka Doncic,LAL,ast,4,0.9168,Questionable,,
+2026-12-23,nba,top,Jayson Tatum,BOS,reb,4,0.9172,Not listed,1,6
+2026-12-23,nba,top,Luka Doncic,LAL,ast,4,0.9168,Questionable,1,8
 2026-12-23,nba,top,Darius Garland,LAC,tpm,1,0.9152,Not listed,,
 2026-12-23,nba,top,Brandon Ingram,LAC,ast,2,0.9137,Not listed,,
 2026-12-23,nba,top,Ja Morant,POR,pts,10,0.9133,Not listed,,
@@ -23,23 +23,23 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,top,Jalen Brunson,NYK,pts,15,0.9081,Not listed,,
 2026-12-23,nba,top,Dyson Daniels,ATL,reb,4,0.908,Not listed,,
 2026-12-23,nba,top,Derrick White,BOS,ast,2,0.908,Not listed,,
-2026-12-23,nba,top,Giannis Antetokounmpo,MIA,ast,2,0.9076,Not listed,,
+2026-12-23,nba,top,Giannis Antetokounmpo,MIA,ast,2,0.9076,Not listed,1,3
 2026-12-23,nba,top,Tyrese Maxey,PHI,pts,15,0.9074,Not listed,,
 2026-12-23,nba,top,Jamal Murray,DEN,ast,2,0.9073,Not listed,,
 2026-12-23,nba,top,Joel Embiid,PHI,pts,10,0.9073,Not listed,,
-2026-12-23,nba,top,VJ Edgecombe,PHI,ast,2,0.9073,Not listed,,
+2026-12-23,nba,top,VJ Edgecombe,PHI,ast,2,0.9073,Not listed,1,3
 2026-12-23,nba,top,Tyler Herro,MIL,ast,2,0.9072,Questionable,,
 2026-12-23,nba,top,Jalen Brunson,NYK,tpm,1,0.9071,Not listed,,
 2026-12-23,nba,top,Landry Shamet,NYK,tpm,1,0.9071,Not listed,,
-2026-12-23,nba,top,Nikola Jokic,DEN,pts,15,0.9068,Not listed,,
+2026-12-23,nba,top,Nikola Jokic,DEN,pts,15,0.9068,Not listed,0,14
 2026-12-23,nba,top,Paul George,BOS,tpm,1,0.9067,Not listed,,
 2026-12-23,nba,top,LeBron James,PHI,pts,10,0.9065,Not listed,,
 2026-12-23,nba,top,AJ Dybantsa,WAS,reb,4,0.9065,Not listed,,
-2026-12-23,nba,top,Luka Doncic,LAL,tpm,2,0.9063,Questionable,,
+2026-12-23,nba,top,Luka Doncic,LAL,tpm,2,0.9063,Questionable,1,4
 2026-12-23,nba,top,Zion Williamson,NOP,pts,15,0.9063,Not listed,,
 2026-12-23,nba,top,RJ Barrett,TOR,pts,10,0.9063,Not listed,,
 2026-12-23,nba,top,Josh Hart,NYK,ast,2,0.9063,Not listed,,
-2026-12-23,nba,long,Andrew Nembhard,IND,stl,1,0.6363,Not listed,,
+2026-12-23,nba,long,Andrew Nembhard,IND,stl,1,0.6363,Not listed,1,2
 2026-12-23,nba,long,Shai Gilgeous-Alexander,OKC,blk,1,0.6068,Not listed,,
 2026-12-23,nba,long,Immanuel Quickley,TOR,stl,1,0.5993,Not listed,,
 2026-12-23,nba,long,Wendell Carter Jr.,ORL,blk,1,0.5933,Questionable,,
@@ -51,8 +51,8 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,long,Karl-Anthony Towns,NYK,blk,1,0.555,Not listed,,
 2026-12-23,nba,long,Darius Garland,LAC,stl,1,0.5541,Not listed,,
 2026-12-23,nba,long,Jabari Smith Jr.,HOU,blk,1,0.5517,Not listed,,
-2026-12-23,nba,long,Nikola Jokic,DEN,blk,1,0.5402,Not listed,,
-2026-12-23,nba,long,Bam Adebayo,MIA,stl,2,0.5395,Not listed,,
+2026-12-23,nba,long,Nikola Jokic,DEN,blk,1,0.5402,Not listed,1,1
+2026-12-23,nba,long,Bam Adebayo,MIA,stl,2,0.5395,Not listed,1,2
 2026-12-23,nba,long,Julian Champagnie,SAS,ast,2,0.5388,Not listed,,
 2026-12-23,nba,long,Jaden McDaniels,MIN,blk,1,0.5377,Not listed,,
 2026-12-23,nba,long,Landry Shamet,NYK,stl,1,0.534,Not listed,,
@@ -62,7 +62,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,long,Tyrese Maxey,PHI,reb,4,0.5155,Not listed,,
 2026-12-23,nba,long,Brandon Ingram,LAC,blk,1,0.5146,Not listed,,
 2026-12-23,nba,long,Tristan da Silva,ORL,ast,2,0.5097,Not listed,,
-2026-12-23,nba,long,Jonathan Kuminga,MIN,tpm,2,0.5085,Questionable,,
+2026-12-23,nba,long,Jonathan Kuminga,MIN,tpm,2,0.5085,Questionable,1,2
 2026-12-23,nba,long,Dylan Harper,SAS,stl,1,0.5065,Not listed,,
 2026-12-23,nba,long,Kevin Durant,HOU,blk,1,0.5064,Not listed,,
 2026-12-23,nba,long,Shai Gilgeous-Alexander,OKC,stl,1,0.506,Not listed,,
@@ -78,7 +78,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,long,Trey Murphy III,NOP,tpm,3,0.4861,Not listed,,
 2026-12-23,nba,long,Anthony Davis,WAS,blk,2,0.4846,Not listed,,
 2026-12-23,nba,long,Darius Garland,LAC,tpm,3,0.4842,Not listed,,
-2026-12-23,nba,long,Yaxel Lendeborg,GSW,blk,1,0.4818,Not listed,,
+2026-12-23,nba,long,Yaxel Lendeborg,GSW,blk,1,0.4818,Not listed,0,0
 2026-12-24,nfl,top,Nico Collins,HOU,rec,3,0.8164,Not listed,,
 2026-12-24,nfl,top,Devonta Smith,PHI,rec_yds,30,0.8109,Not listed,,
 2026-12-24,nfl,top,Devonta Smith,PHI,rec,3,0.8096,Not listed,,
