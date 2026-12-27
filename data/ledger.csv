@@ -2,7 +2,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,top,Zach LaVine,SAC,pts,10,0.9247,Not listed,1,25
 2026-12-23,nba,top,Fred VanVleet,HOU,ast,2,0.9243,Not listed,,
 2026-12-23,nba,top,Dyson Daniels,ATL,ast,2,0.9242,Not listed,1,6
-2026-12-23,nba,top,Ausar Thompson,DET,ast,2,0.9239,Not listed,,
+2026-12-23,nba,top,Ausar Thompson,DET,ast,2,0.9239,Not listed,1,2
 2026-12-23,nba,top,Donovan Mitchell,CLE,ast,2,0.9222,Not listed,1,6
 2026-12-23,nba,top,Shai Gilgeous-Alexander,OKC,ast,2,0.9219,Not listed,1,4
 2026-12-23,nba,top,Josh Giddey,CHI,ast,4,0.9219,Not listed,,
@@ -12,7 +12,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,top,Jayson Tatum,BOS,reb,4,0.9172,Not listed,1,6
 2026-12-23,nba,top,Luka Doncic,LAL,ast,4,0.9168,Questionable,1,8
 2026-12-23,nba,top,Darius Garland,LAC,tpm,1,0.9152,Not listed,,
-2026-12-23,nba,top,Brandon Ingram,LAC,ast,2,0.9137,Not listed,,
+2026-12-23,nba,top,Brandon Ingram,LAC,ast,2,0.9137,Not listed,1,6
 2026-12-23,nba,top,Ja Morant,POR,pts,10,0.9133,Not listed,,
 2026-12-23,nba,top,Trey Murphy III,NOP,tpm,1,0.9129,Not listed,1,3
 2026-12-23,nba,top,RJ Barrett,TOR,ast,2,0.911,Not listed,1,3
@@ -22,7 +22,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,top,Michael Porter Jr.,NOP,pts,10,0.9084,Not listed,1,11
 2026-12-23,nba,top,Jalen Brunson,NYK,pts,15,0.9081,Not listed,1,29
 2026-12-23,nba,top,Dyson Daniels,ATL,reb,4,0.908,Not listed,1,6
-2026-12-23,nba,top,Derrick White,BOS,ast,2,0.908,Not listed,,
+2026-12-23,nba,top,Derrick White,BOS,ast,2,0.908,Not listed,1,6
 2026-12-23,nba,top,Giannis Antetokounmpo,MIA,ast,2,0.9076,Not listed,1,3
 2026-12-23,nba,top,Tyrese Maxey,PHI,pts,15,0.9074,Not listed,1,17
 2026-12-23,nba,top,Jamal Murray,DEN,ast,2,0.9073,Not listed,1,7
@@ -32,7 +32,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,top,Jalen Brunson,NYK,tpm,1,0.9071,Not listed,1,2
 2026-12-23,nba,top,Landry Shamet,NYK,tpm,1,0.9071,Not listed,,
 2026-12-23,nba,top,Nikola Jokic,DEN,pts,15,0.9068,Not listed,0,14
-2026-12-23,nba,top,Paul George,BOS,tpm,1,0.9067,Not listed,,
+2026-12-23,nba,top,Paul George,BOS,tpm,1,0.9067,Not listed,1,3
 2026-12-23,nba,top,LeBron James,PHI,pts,10,0.9065,Not listed,,
 2026-12-23,nba,top,AJ Dybantsa,WAS,reb,4,0.9065,Not listed,1,5
 2026-12-23,nba,top,Luka Doncic,LAL,tpm,2,0.9063,Questionable,1,4
@@ -60,7 +60,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-23,nba,long,Onyeka Okongwu,ATL,stl,1,0.522,Not listed,1,1
 2026-12-23,nba,long,Ja Morant,POR,tpm,2,0.5165,Not listed,,
 2026-12-23,nba,long,Tyrese Maxey,PHI,reb,4,0.5155,Not listed,1,6
-2026-12-23,nba,long,Brandon Ingram,LAC,blk,1,0.5146,Not listed,,
+2026-12-23,nba,long,Brandon Ingram,LAC,blk,1,0.5146,Not listed,0,0
 2026-12-23,nba,long,Tristan da Silva,ORL,ast,2,0.5097,Not listed,,
 2026-12-23,nba,long,Jonathan Kuminga,MIN,tpm,2,0.5085,Questionable,1,2
 2026-12-23,nba,long,Dylan Harper,SAS,stl,1,0.5065,Not listed,0,0
@@ -109,69 +109,69 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-25,nfl,long,Luther Burden,CHI,rec,6,0.355,Not listed,,
 2026-12-25,nfl,long,Puka Nacua,LAR,rec_yds,125,0.3529,Not listed,,
 2026-12-25,nba,top,Shai Gilgeous-Alexander,OKC,ast,2,0.9227,Not listed,,
-2026-12-25,nba,top,Austin Reaves,LAL,pts,15,0.9206,Not listed,,
+2026-12-25,nba,top,Austin Reaves,LAL,pts,15,0.9206,Not listed,1,25
 2026-12-25,nba,top,Karl-Anthony Towns,NYK,reb,10,0.9095,Not listed,,
 2026-12-25,nba,top,Giannis Antetokounmpo,MIA,ast,2,0.9086,Not listed,0,1
-2026-12-25,nba,top,Jamal Murray,DEN,ast,2,0.9086,Not listed,,
-2026-12-25,nba,top,Derrick White,BOS,ast,2,0.9085,Not listed,,
+2026-12-25,nba,top,Jamal Murray,DEN,ast,2,0.9086,Not listed,1,7
+2026-12-25,nba,top,Derrick White,BOS,ast,2,0.9085,Not listed,1,2
 2026-12-25,nba,top,Jalen Brunson,NYK,pts,15,0.9085,Not listed,1,32
 2026-12-25,nba,top,LaMelo Ball,MIN,ast,2,0.9082,Not listed,,
 2026-12-25,nba,top,VJ Edgecombe,PHI,ast,2,0.908,Not listed,,
-2026-12-25,nba,top,Tyrese Maxey,PHI,pts,15,0.9079,Not listed,,
+2026-12-25,nba,top,Tyrese Maxey,PHI,pts,15,0.9079,Not listed,1,29
 2026-12-25,nba,top,Paul George,BOS,tpm,1,0.9076,Not listed,,
 2026-12-25,nba,top,Shai Gilgeous-Alexander,OKC,pts,20,0.9076,Not listed,,
 2026-12-25,nba,top,Jalen Brunson,NYK,tpm,1,0.9073,Not listed,1,1
 2026-12-25,nba,top,Josh Hart,NYK,ast,2,0.9071,Not listed,,
 2026-12-25,nba,top,OG Anunoby,NYK,pts,10,0.9065,Not listed,,
-2026-12-25,nba,top,Derrick White,BOS,tpm,1,0.9062,Not listed,,
+2026-12-25,nba,top,Derrick White,BOS,tpm,1,0.9062,Not listed,1,2
 2026-12-25,nba,top,Josh Hart,NYK,reb,4,0.9056,Not listed,,
 2026-12-25,nba,top,OG Anunoby,NYK,tpm,1,0.9055,Not listed,,
-2026-12-25,nba,top,Stephon Castle,SAS,pts,10,0.905,Not listed,,
+2026-12-25,nba,top,Stephon Castle,SAS,pts,10,0.905,Not listed,0,4
 2026-12-25,nba,top,Stephen Curry,GSW,tpm,2,0.9045,Questionable,,
 2026-12-25,nba,top,Isaiah Hartenstein,OKC,reb,6,0.9036,Not listed,,
 2026-12-25,nba,top,Jaden McDaniels,MIN,reb,4,0.9017,Not listed,,
-2026-12-25,nba,top,Davion Mitchell,MIA,pts,10,0.9001,Not listed,,
-2026-12-25,nba,top,Dylan Harper,SAS,pts,10,0.8989,Not listed,,
+2026-12-25,nba,top,Davion Mitchell,MIA,pts,10,0.9001,Not listed,0,4
+2026-12-25,nba,top,Dylan Harper,SAS,pts,10,0.8989,Not listed,0,4
 2026-12-25,nba,top,LaMelo Ball,MIN,pts,10,0.8982,Not listed,,
 2026-12-25,nba,top,Jayson Tatum,BOS,ast,4,0.8945,Not listed,,
 2026-12-25,nba,top,Karl-Anthony Towns,NYK,pts,15,0.8934,Not listed,,
-2026-12-25,nba,top,Austin Reaves,LAL,tpm,1,0.8923,Not listed,,
+2026-12-25,nba,top,Austin Reaves,LAL,tpm,1,0.8923,Not listed,1,1
 2026-12-25,nba,top,Giannis Antetokounmpo,MIA,pts,20,0.8905,Not listed,1,21
-2026-12-25,nba,top,Dylan Harper,SAS,ast,2,0.8884,Not listed,,
+2026-12-25,nba,top,Dylan Harper,SAS,ast,2,0.8884,Not listed,1,9
 2026-12-25,nba,top,VJ Edgecombe,PHI,stl,1,0.8849,Not listed,,
 2026-12-25,nba,top,Jaden McDaniels,MIN,pts,10,0.884,Not listed,,
 2026-12-25,nba,top,Yaxel Lendeborg,GSW,reb,4,0.8832,Not listed,,
 2026-12-25,nba,top,Jayson Tatum,BOS,tpm,1,0.8807,Not listed,,
-2026-12-25,nba,top,Jamal Murray,DEN,pts,15,0.8788,Not listed,,
-2026-12-25,nba,top,Stephon Castle,SAS,ast,4,0.8788,Not listed,,
-2026-12-25,nba,top,Jamal Murray,DEN,tpm,1,0.8786,Not listed,,
+2026-12-25,nba,top,Jamal Murray,DEN,pts,15,0.8788,Not listed,1,27
+2026-12-25,nba,top,Stephon Castle,SAS,ast,4,0.8788,Not listed,1,7
+2026-12-25,nba,top,Jamal Murray,DEN,tpm,1,0.8786,Not listed,1,5
 2026-12-25,nba,top,Cameron Johnson,DEN,tpm,1,0.8753,Not listed,,
-2026-12-25,nba,top,Nikola Jokic,DEN,pts,15,0.8738,Not listed,,
+2026-12-25,nba,top,Nikola Jokic,DEN,pts,15,0.8738,Not listed,1,22
 2026-12-25,nba,top,Giannis Antetokounmpo,MIA,reb,8,0.8734,Not listed,0,7
 2026-12-25,nba,long,Aaron Gordon,DEN,stl,1,0.5779,Not listed,,
 2026-12-25,nba,long,Julian Champagnie,SAS,ast,2,0.5388,Not listed,,
-2026-12-25,nba,long,Nikola Jokic,DEN,blk,1,0.5354,Not listed,,
+2026-12-25,nba,long,Nikola Jokic,DEN,blk,1,0.5354,Not listed,1,1
 2026-12-25,nba,long,Yaxel Lendeborg,GSW,blk,1,0.5191,Not listed,,
 2026-12-25,nba,long,Jaylen Brown,PHI,tpm,2,0.5112,Not listed,,
 2026-12-25,nba,long,Stephen Curry,GSW,stl,1,0.5082,Questionable,,
 2026-12-25,nba,long,OG Anunoby,NYK,blk,1,0.5068,Not listed,,
-2026-12-25,nba,long,Dylan Harper,SAS,stl,1,0.5065,Not listed,,
+2026-12-25,nba,long,Dylan Harper,SAS,stl,1,0.5065,Not listed,0,0
 2026-12-25,nba,long,Karl-Anthony Towns,NYK,stl,1,0.5053,Not listed,,
-2026-12-25,nba,long,Tyrese Maxey,PHI,reb,4,0.4999,Not listed,,
+2026-12-25,nba,long,Tyrese Maxey,PHI,reb,4,0.4999,Not listed,1,4
 2026-12-25,nba,long,Jalen Brunson,NYK,stl,1,0.4909,Not listed,0,0
 2026-12-25,nba,long,Quentin Grimes,LAL,stl,1,0.4799,Not listed,,
 2026-12-25,nba,long,Bam Adebayo,MIA,blk,1,0.4705,Not listed,0,0
 2026-12-25,nba,long,Jaden McDaniels,MIN,tpm,2,0.4661,Not listed,,
 2026-12-25,nba,long,Mikal Bridges,NYK,tpm,2,0.4641,Not listed,,
-2026-12-25,nba,long,Stephon Castle,SAS,tpm,3,0.4612,Not listed,,
+2026-12-25,nba,long,Stephon Castle,SAS,tpm,3,0.4612,Not listed,0,1
 2026-12-25,nba,long,Giannis Antetokounmpo,MIA,tpm,1,0.4606,Not listed,1,2
-2026-12-25,nba,long,Derrick White,BOS,reb,4,0.4558,Not listed,,
-2026-12-25,nba,long,Austin Reaves,LAL,tpm,3,0.4555,Not listed,,
+2026-12-25,nba,long,Derrick White,BOS,reb,4,0.4558,Not listed,1,6
+2026-12-25,nba,long,Austin Reaves,LAL,tpm,3,0.4555,Not listed,0,1
 2026-12-25,nba,long,Jaden McDaniels,MIN,stl,2,0.4547,Not listed,,
 2026-12-25,nba,long,Jaylen Brown,PHI,blk,1,0.4523,Not listed,,
 2026-12-25,nba,long,Quentin Grimes,LAL,ast,4,0.4521,Not listed,,
 2026-12-25,nba,long,Julian Champagnie,SAS,stl,1,0.452,Not listed,,
-2026-12-25,nba,long,Rudy Gobert,MIN,stl,1,0.4463,Not listed,,
+2026-12-25,nba,long,Rudy Gobert,MIN,stl,1,0.4463,Not listed,0,0
 2026-12-25,nba,long,LaMelo Ball,MIN,stl,2,0.4417,Not listed,,
 2026-12-25,nba,long,Josh Hart,NYK,tpm,2,0.4386,Not listed,,
 2026-12-25,nba,long,Shai Gilgeous-Alexander,OKC,tpm,3,0.4353,Not listed,,
@@ -181,12 +181,12 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-25,nba,long,Josh Hart,NYK,pts,10,0.4155,Not listed,,
 2026-12-25,nba,long,Jalen Brunson,NYK,tpm,3,0.415,Not listed,0,1
 2026-12-25,nba,long,Stephen Curry,GSW,tpm,6,0.4144,Questionable,,
-2026-12-25,nba,long,Davion Mitchell,MIA,blk,1,0.4088,Not listed,,
-2026-12-25,nba,long,Jamal Murray,DEN,tpm,4,0.4046,Not listed,,
+2026-12-25,nba,long,Davion Mitchell,MIA,blk,1,0.4088,Not listed,0,0
+2026-12-25,nba,long,Jamal Murray,DEN,tpm,4,0.4046,Not listed,1,5
 2026-12-25,nba,long,Aaron Gordon,DEN,blk,1,0.4039,Not listed,,
 2026-12-25,nba,long,Isaiah Hartenstein,OKC,blk,1,0.4033,Not listed,,
-2026-12-25,nba,long,Stephon Castle,SAS,blk,1,0.4028,Not listed,,
-2026-12-25,nba,long,Derrick White,BOS,blk,1,0.4011,Not listed,,
+2026-12-25,nba,long,Stephon Castle,SAS,blk,1,0.4028,Not listed,1,1
+2026-12-25,nba,long,Derrick White,BOS,blk,1,0.4011,Not listed,1,1
 2026-12-25,nba,long,Jayson Tatum,BOS,blk,1,0.4011,Not listed,,
 2026-12-26,nfl,top,Justin Jefferson,MIN,rec_yds,30,0.8636,Not listed,,
 2026-12-26,nfl,top,Stefon Diggs,WAS,rec,3,0.8493,Not listed,,
@@ -232,7 +232,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-26,nba,top,Deni Avdija,POR,pts,15,0.9023,Not listed,,
 2026-12-26,nba,top,Julius Randle,BKN,reb,4,0.9017,Not listed,,
 2026-12-26,nba,top,Anthony Black,ORL,ast,2,0.9014,Not listed,,
-2026-12-26,nba,top,Brandon Miller,CHA,tpm,1,0.9013,Not listed,,
+2026-12-26,nba,top,Brandon Miller,CHA,tpm,1,0.9013,Not listed,1,2
 2026-12-26,nba,top,Immanuel Quickley,TOR,tpm,1,0.9013,Not listed,,
 2026-12-26,nba,top,Miles Bridges,PHX,reb,4,0.9006,Not listed,,
 2026-12-26,nba,top,Cooper Flagg,DAL,reb,4,0.9005,Not listed,,
@@ -244,7 +244,7 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-26,nba,long,Dejounte Murray,PHX,tpm,1,0.6625,Not listed,,
 2026-12-26,nba,long,Darius Garland,LAC,stl,1,0.5813,Questionable,,
 2026-12-26,nba,long,Aaron Gordon,LAC,stl,1,0.5779,Not listed,,
-2026-12-26,nba,long,Wendell Carter Jr.,ORL,stl,1,0.5642,Not listed,,
+2026-12-26,nba,long,Wendell Carter Jr.,ORL,stl,1,0.5642,Not listed,0,0
 2026-12-26,nba,long,Cameron Boozer,MEM,blk,1,0.5624,Not listed,,
 2026-12-26,nba,long,Anthony Black,ORL,blk,1,0.555,Not listed,,
 2026-12-26,nba,long,Mikel Brown Jr.,BKN,stl,1,0.5542,Not listed,,
@@ -254,12 +254,12 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-26,nba,long,AJ Dybantsa,WAS,blk,1,0.5437,Not listed,,
 2026-12-26,nba,long,Aaron Nesmith,IND,stl,1,0.5422,Not listed,,
 2026-12-26,nba,long,Donovan Clingan,POR,tpm,1,0.5387,Not listed,,
-2026-12-26,nba,long,Wendell Carter Jr.,ORL,blk,1,0.5354,Not listed,,
+2026-12-26,nba,long,Wendell Carter Jr.,ORL,blk,1,0.5354,Not listed,1,2
 2026-12-26,nba,long,Cooper Flagg,DAL,tpm,2,0.5229,Not listed,,
 2026-12-26,nba,long,Lauri Markkanen,UTA,stl,1,0.5198,Not listed,,
 2026-12-26,nba,long,Ace Bailey,UTA,blk,1,0.5191,Not listed,,
 2026-12-26,nba,long,Tristan da Silva,ORL,ast,2,0.5097,Not listed,,
-2026-12-26,nba,long,Brandon Miller,CHA,blk,1,0.5042,Not listed,,
+2026-12-26,nba,long,Brandon Miller,CHA,blk,1,0.5042,Not listed,0,0
 2026-12-26,nba,long,Tristan da Silva,ORL,tpm,4,0.4989,Not listed,,
 2026-12-26,nba,long,Daniss Jenkins,DET,reb,4,0.486,Not listed,,
 2026-12-26,nba,long,Anthony Black,ORL,tpm,2,0.4768,Not listed,,
@@ -330,3 +330,83 @@ date,sport,kind,player,team,stat,mark,chance,status,result,actual
 2026-12-27,nfl,long,Chris Olave,NO,rec,8,0.3554,Not listed,,
 2026-12-27,nfl,long,Ashton Jeanty,LV,rec,7,0.3544,Not listed,,
 2026-12-27,nfl,long,Ollie Gordon,MIA,rush_att,17,0.3536,Questionable,,
+2026-12-27,nba,top,Dyson Daniels,ATL,ast,2,0.9254,Not listed,,
+2026-12-27,nba,top,Ausar Thompson,DET,ast,2,0.9249,Not listed,,
+2026-12-27,nba,top,Donovan Mitchell,CLE,ast,2,0.9233,Not listed,,
+2026-12-27,nba,top,Fred VanVleet,HOU,ast,2,0.9232,Not listed,,
+2026-12-27,nba,top,Shai Gilgeous-Alexander,OKC,ast,2,0.9231,Not listed,,
+2026-12-27,nba,top,Austin Reaves,LAL,pts,15,0.9209,Not listed,,
+2026-12-27,nba,top,Cameron Boozer,MEM,ast,2,0.9199,Not listed,,
+2026-12-27,nba,top,Donovan Mitchell,CLE,tpm,1,0.9195,Not listed,,
+2026-12-27,nba,top,Trey Murphy III,BKN,tpm,1,0.9171,Not listed,,
+2026-12-27,nba,top,Darius Garland,LAC,tpm,1,0.9153,Questionable,,
+2026-12-27,nba,top,Karl-Anthony Towns,NYK,reb,10,0.9094,Not listed,,
+2026-12-27,nba,top,Jamal Murray,DEN,ast,2,0.9088,Not listed,,
+2026-12-27,nba,top,Dyson Daniels,ATL,reb,4,0.9087,Not listed,,
+2026-12-27,nba,top,Darius Garland,LAC,pts,10,0.9086,Questionable,,
+2026-12-27,nba,top,Donovan Mitchell,CLE,pts,15,0.9085,Not listed,,
+2026-12-27,nba,top,Day'Ron Sharpe,BKN,reb,4,0.9085,Not listed,,
+2026-12-27,nba,top,LaMelo Ball,MIN,ast,2,0.9082,Not listed,,
+2026-12-27,nba,top,Tyrese Maxey,PHI,pts,15,0.9082,Not listed,,
+2026-12-27,nba,top,Zach LaVine,SAC,pts,10,0.9079,Not listed,,
+2026-12-27,nba,top,VJ Edgecombe,PHI,ast,2,0.9078,Not listed,,
+2026-12-27,nba,top,Shai Gilgeous-Alexander,OKC,pts,20,0.9077,Not listed,,
+2026-12-27,nba,top,Jalen Brunson,NYK,tpm,1,0.9075,Not listed,,
+2026-12-27,nba,top,AJ Dybantsa,WAS,reb,4,0.9074,Not listed,,
+2026-12-27,nba,top,Cam Spencer,MEM,tpm,1,0.9074,Not listed,,
+2026-12-27,nba,top,Josh Hart,NYK,ast,2,0.9074,Not listed,,
+2026-12-27,nba,top,Darius Acuff Jr.,SAC,ast,4,0.9071,Not listed,,
+2026-12-27,nba,top,Jalen Suggs,ORL,ast,2,0.9069,Not listed,,
+2026-12-27,nba,top,Zach LaVine,SAC,tpm,1,0.9065,Not listed,,
+2026-12-27,nba,top,Alperen Sengun,HOU,pts,15,0.9063,Not listed,,
+2026-12-27,nba,top,Evan Mobley,CLE,reb,4,0.9063,Not listed,,
+2026-12-27,nba,top,James Harden,CLE,ast,4,0.9062,Not listed,,
+2026-12-27,nba,top,Rui Hachimura,DEN,tpm,1,0.9061,Not listed,,
+2026-12-27,nba,top,OG Anunoby,NYK,pts,10,0.906,Not listed,,
+2026-12-27,nba,top,Darius Garland,LAC,ast,4,0.9059,Questionable,,
+2026-12-27,nba,top,Josh Hart,NYK,reb,4,0.9056,Not listed,,
+2026-12-27,nba,top,OG Anunoby,NYK,tpm,1,0.9051,Not listed,,
+2026-12-27,nba,top,James Harden,CLE,pts,10,0.9047,Not listed,,
+2026-12-27,nba,top,Stephen Curry,GSW,tpm,2,0.9045,Questionable,,
+2026-12-27,nba,top,Trae Young,WAS,pts,10,0.9045,Not listed,,
+2026-12-27,nba,top,Giannis Antetokounmpo,MIA,ast,2,0.9042,Not listed,,
+2026-12-27,nba,long,Amen Thompson,HOU,stl,1,0.6052,Not listed,,
+2026-12-27,nba,long,Alperen Sengun,HOU,blk,1,0.6002,Not listed,,
+2026-12-27,nba,long,Jared McCain,OKC,stl,1,0.5884,Not listed,,
+2026-12-27,nba,long,Rui Hachimura,DEN,stl,1,0.5865,Not listed,,
+2026-12-27,nba,long,Darius Garland,LAC,stl,1,0.5813,Questionable,,
+2026-12-27,nba,long,Aaron Gordon,LAC,stl,1,0.5779,Not listed,,
+2026-12-27,nba,long,Karl-Anthony Towns,NYK,blk,1,0.5649,Not listed,,
+2026-12-27,nba,long,Jarrett Allen,CLE,stl,1,0.5599,Not listed,,
+2026-12-27,nba,long,Anthony Black,ORL,blk,1,0.555,Not listed,,
+2026-12-27,nba,long,Mikel Brown Jr.,BKN,stl,1,0.5542,Not listed,,
+2026-12-27,nba,long,Alex Sarr,WAS,ast,2,0.5524,Not listed,,
+2026-12-27,nba,long,Nikola Jokic,DEN,blk,1,0.5487,Not listed,,
+2026-12-27,nba,long,Wendell Carter Jr.,ORL,blk,1,0.5487,Not listed,,
+2026-12-27,nba,long,Pascal Siakam,IND,stl,1,0.548,Not listed,,
+2026-12-27,nba,long,Wendell Carter Jr.,ORL,stl,1,0.548,Not listed,,
+2026-12-27,nba,long,AJ Dybantsa,WAS,blk,1,0.5437,Not listed,,
+2026-12-27,nba,long,Aaron Nesmith,IND,stl,1,0.5422,Not listed,,
+2026-12-27,nba,long,Lauri Markkanen,UTA,stl,1,0.5417,Not listed,,
+2026-12-27,nba,long,Cameron Boozer,MEM,blk,1,0.539,Not listed,,
+2026-12-27,nba,long,Donovan Clingan,POR,tpm,1,0.5387,Not listed,,
+2026-12-27,nba,long,Bam Adebayo,MIA,stl,2,0.5331,Not listed,,
+2026-12-27,nba,long,Ace Bailey,UTA,blk,1,0.5191,Not listed,,
+2026-12-27,nba,long,Tyrese Maxey,PHI,reb,4,0.5138,Not listed,,
+2026-12-27,nba,long,Yaxel Lendeborg,GSW,blk,1,0.5118,Not listed,,
+2026-12-27,nba,long,Jaylen Brown,PHI,tpm,2,0.5112,Not listed,,
+2026-12-27,nba,long,Tristan da Silva,ORL,ast,2,0.5097,Not listed,,
+2026-12-27,nba,long,Stephen Curry,GSW,stl,1,0.5082,Questionable,,
+2026-12-27,nba,long,OG Anunoby,NYK,blk,1,0.5068,Not listed,,
+2026-12-27,nba,long,Ausar Thompson,DET,stl,2,0.5064,Not listed,,
+2026-12-27,nba,long,Tristan da Silva,ORL,tpm,4,0.4989,Not listed,,
+2026-12-27,nba,long,Dylan Harper,SAS,stl,1,0.4903,Not listed,,
+2026-12-27,nba,long,Brandon Miller,CHA,blk,1,0.4894,Not listed,,
+2026-12-27,nba,long,Daniss Jenkins,DET,reb,4,0.486,Not listed,,
+2026-12-27,nba,long,Kevin Durant,HOU,blk,1,0.4839,Not listed,,
+2026-12-27,nba,long,Quentin Grimes,LAL,stl,1,0.4799,Not listed,,
+2026-12-27,nba,long,Kevin Durant,HOU,tpm,2,0.4794,Not listed,,
+2026-12-27,nba,long,Devin Vassell,SAS,stl,2,0.479,Not listed,,
+2026-12-27,nba,long,Jalen Brunson,NYK,stl,1,0.4773,Not listed,,
+2026-12-27,nba,long,Anthony Black,ORL,tpm,2,0.4768,Not listed,,
+2026-12-27,nba,long,Giannis Antetokounmpo,MIA,tpm,1,0.476,Not listed,,
